@@ -5,6 +5,7 @@ from .common import FREQ, ROOT, check_input, load_config
 
 _CFG = load_config()
 MIN_WEEKS = _CFG["min_weeks"]
+MAX_CARRIED = _CFG["max_carried_forward"]
 VERSIONS = ("itpT", "itpF")
 FIRST_ORIGIN_WEEK = _CFG["first_origin_week"]   # 4 weeks before the season starts, so an onset in W40 can be forecast
 LAST_ORIGIN_WEEK = _CFG["last_origin_week"]     # horizon 1 is then W20, the last week of the season
@@ -21,12 +22,14 @@ def load_data(target, root=ROOT):
             .reset_index(drop=True))
 
 
-def make_input(data, origin, target="ILI", version="itpT", min_weeks=MIN_WEEKS):
+def make_input(data, origin, target="ILI", version="itpT", min_weeks=MIN_WEEKS, max_carried=MAX_CARRIED):
     """
     Weekly series of every location up to `origin`, in the format of epi-tsfm.
     itpT: gaps filled by linear interpolation, each location from its first reported week.
     itpF: gaps left as NaN, all locations from the first week in the data (as epi-tsfm).
-    A location is used only if it reported the origin week and at least `min_weeks` weeks.
+    A location whose last reported week is at most `max_carried` weeks before `origin` gets its last value
+    carried forward to `origin` (as TSFM-ensemble-influcast); one lagging more is not forecast at that date.
+    A location also needs at least `min_weeks` reported weeks.
     """
     if version not in VERSIONS:
         raise ValueError(f"version must be one of {VERSIONS}")
@@ -38,12 +41,17 @@ def make_input(data, origin, target="ILI", version="itpT", min_weeks=MIN_WEEKS):
     parts = []
     for loc, g in data[data["date"] <= origin].groupby("location"):
         s = g.set_index("date")["value"].dropna()
-        if origin not in s.index or len(s) < min_weeks:
+        if s.empty or len(s) < min_weeks:
             continue
+        last = s.index.max()
+        if (origin - last).days // 7 > max_carried:
+            continue
+        last_value = s.iloc[-1]
         start = first_week if version == "itpF" else s.index.min()
         s = s.reindex(pd.date_range(start, origin, freq=FREQ))
         if version == "itpT":
             s = s.interpolate(method="linear", limit_area="inside")
+        s[s.index > last] = last_value      # weeks after the last report: last value carried forward
         parts.append(pd.DataFrame({
             "truth_date": s.index,
             "location": loc,

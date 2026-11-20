@@ -39,7 +39,8 @@ step of 1 with tables and before/after figures (set `TARGET = "ILI"` or `"ARI"`)
   The original values are kept in `value`.
 - **Model input**: `value_clean` up to the forecast date (its cleaning looks at the 4 weeks after each week), latest
   version of the data. `itpT`: all gaps interpolated, each location from its first week; `itpF`: gaps left as NaN
-  (as epi-tsfm). A location needs the forecast week and at least 52 reported weeks.
+  (as epi-tsfm). A location needs at least 52 reported weeks; if its last 1-2 weeks are missing, the last value is
+  carried forward (as TSFM-ensemble-influcast), if more are missing it is not forecast at that date.
 - **Forecasts**: horizons 1–4, 23 quantiles, hub format (as epi-tsfm); every Sunday from week 36 to week 19 of the
   finished, non-COVID seasons from 2017/18.
 

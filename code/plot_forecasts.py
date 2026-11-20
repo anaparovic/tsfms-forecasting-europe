@@ -111,7 +111,8 @@ def main():
             origins = pick_origins(avail, wanted)
             obs = data[(data["location"] == loc) & data["date"].between(start, end)]
 
-            fig, axes = plt.subplots(len(models), N_DATES, figsize=(4.6 * N_DATES, 3.5 * len(models)), sharey=True)
+            fig, axes = plt.subplots(len(models), N_DATES, figsize=(4.6 * N_DATES, 3.5 * len(models)), sharey=True,
+                                     squeeze=False)
             for i, m in enumerate(models):
                 f = fcs[m][fcs[m]["location"] == loc]
                 for j, o in enumerate(origins):

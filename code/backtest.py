@@ -38,6 +38,9 @@ def main():
 
     label = f"{args.model}_{args.version}"
     out_dir = ROOT / "model-output" / args.target.lower() / label
+    if args.locations:
+        # a run on some locations only goes to its own folder, so it does not block the full run
+        out_dir = out_dir.parent / "subsets" / f"{label}_{'-'.join(sorted(args.locations))}"
     out_dir.mkdir(parents=True, exist_ok=True)
     todo = [o for o in origins if not (out_dir / f"{o.date()}-{label}.csv").exists()]
     print(f"{label} {args.target}: {len(seasons)} seasons, {len(origins)} forecast dates, {len(todo)} to do")

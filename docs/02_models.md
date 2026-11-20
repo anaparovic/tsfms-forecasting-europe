@@ -10,7 +10,8 @@
 - `value_clean` up to the forecast date (Sunday), every location separately, with its whole history.
 - `itpT`: gaps interpolated, each location from its first reported week. `itpF`: gaps NaN, all locations from the
   first week in the data (as epi-tsfm).
-- A location is forecast only if it reported the forecast week and at least `min_weeks` (52) weeks.
+- A location is forecast only if it reported at least `min_weeks` (52) weeks and its last report is at most
+  `max_carried_forward` (2) weeks before the forecast date; the missing last weeks get the last value.
 
 ## Output
 Hub format, as epi-tsfm: `reference_date, target, horizon, target_end_date, location, output_type,

@@ -36,6 +36,7 @@ first_forecast_season: "2017/18"  # finished, non-COVID seasons from this one on
 first_origin_week: 36           # 4 weeks before the season starts, so an onset in W40 can be forecast
 last_origin_week: 19            # horizon 1 is then W20, the last week of the season
 min_weeks: 52                   # a location needs at least this many reported weeks
+max_carried_forward: 2          # a location may lag the forecast date by at most 2 weeks (last value carried forward)
 
 # TabPFN-TS: "client" = Prior Labs API (TABPFN_ACCESS_TOKEN), "local" = CPU
 tabpfn_mode: client

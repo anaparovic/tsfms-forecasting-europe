@@ -34,7 +34,7 @@ method is different on purpose:
 | long gaps (summer) | filled with 0 | itpT: interpolated / itpF: NaN |
 | data versions | A = ARI, B = ARI + historical ILI | itpT / itpF; ILI and ARI separately |
 | cleaning | interpolation of gaps of at most 2 weeks | + spike/dip rule (4 weeks before and after) |
-| location lagging behind | last value carried forward, at most 2 weeks | not forecast at that date |
+| location lagging behind | last value carried forward, at most 2 weeks | the same |
 | data | snapshot per week (`YYYY_WW`) | latest version (snapshots to do) |
 | output | Influcast format | hub format (epi-tsfm) |
 | ensemble | median of at least 2 models | none |
