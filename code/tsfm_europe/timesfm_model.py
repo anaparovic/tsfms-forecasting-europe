@@ -35,11 +35,14 @@ class TimesFMForecaster:
         # NaN are interpolated by TimesFM itself, so itpF and itpT give the same forecasts
         series = [d.loc[d["location"] == loc, "value"].to_numpy(dtype=np.float32) for loc in locations]
 
-        self._compile(d["truth_date"].nunique(), horizon)
+        # the longest series, rounded up to a multiple of the 32-week patch (as TSFM-ensemble-influcast)
+        max_len = max(len(s) for s in series)
+        self._compile(int(min(16384, int(np.ceil(max_len / 32)) * 32)), horizon)
         _, quant = self.model.forecast(horizon=horizon, inputs=series)   # (series, horizon, [mean, q0.1..q0.9])
 
-        # only q0.1-q0.9 exist: np.interp keeps the lower/upper tails equal to q0.1/q0.9 (as in epi-tsfm)
-        q_have = quant[:, :, 1:10].astype(np.float32)
+        # only q0.1-q0.9 exist: np.interp keeps the lower/upper tails equal to q0.1/q0.9 (as in epi-tsfm);
+        # sorted first, so crossing quantiles do not give a wrong interpolation (as TSFM-ensemble-influcast)
+        q_have = np.sort(quant[:, :, 1:10].astype(np.float32), axis=-1)
         origin = d["truth_date"].max()
         rows = []
         for i, loc in enumerate(locations):

@@ -2,9 +2,9 @@
 
 | model | wrapper | input versions | notes |
 |---|---|---|---|
-| Chronos-2 | `code/tsfm_europe/chronos_model.py` | itpT, itpF | 23 quantiles directly; passes the `target` column |
-| TimesFM 2.5 | `code/tsfm_europe/timesfm_model.py` | itpT, itpF | interpolates NaN itself, so itpF ≈ itpT |
-| TabPFN-TS | `code/tsfm_europe/tabpfnts_model.py` | itpT only | no NaN allowed; API (`TABPFN_ACCESS_TOKEN`) or local CPU |
+| Chronos-2 | `code/tsfm_europe/chronos_model.py` | itpT, itpF | 23 quantiles directly; only the series (no constant `target` column, unlike epi-tsfm) |
+| TimesFM 2.5 | `code/tsfm_europe/timesfm_model.py` | itpT, itpF | interpolates NaN itself, so itpF ≈ itpT; `max_context` = longest series rounded up to a multiple of 32; q0.1–q0.9 sorted, then interpolated to 23 |
+| TabPFN-TS | `code/tsfm_europe/tabpfnts_model.py` | itpT only | no NaN allowed; API (`TABPFN_ACCESS_TOKEN`) or local CPU; q0.1–q0.9 sorted, then interpolated to 23 |
 
 ## Model input (`code/tsfm_europe/data.py`, `make_input`)
 - The reported values up to the forecast date (Sunday), every location separately, with its whole history,

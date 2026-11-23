@@ -8,16 +8,14 @@ from .common import HORIZON, QUANTILES, check_input, finalize
 class ChronosForecaster:
     name = "Chronos"
 
-    def __init__(self, model_id="amazon/chronos-2", device="cpu", with_target_column=True):
+    def __init__(self, model_id="amazon/chronos-2", device="cpu"):
         self.pipeline = BaseChronosPipeline.from_pretrained(model_id, device_map=device)
-        # epi-tsfm also passes the constant text column `target`. Chronos-2 takes it as a covariate and
-        # the forecasts change (~6% on the median), so it is kept to stay comparable with epi-tsfm.
-        self.with_target_column = with_target_column
 
     def forecast(self, df, horizon=HORIZON, quantiles=QUANTILES):
         check_input(df)
-        cols = ["location", "truth_date", "value"] + (["target"] if self.with_target_column else [])
-        x = df[cols].copy()
+        # only the series (as TSFM-ensemble-influcast): epi-tsfm also passes the constant text column `target`,
+        # which Chronos-2 takes as a covariate (~6% change on the median) although it carries no information
+        x = df[["location", "truth_date", "value"]].copy()
         x["truth_date"] = pd.to_datetime(x["truth_date"])
         pred = self.pipeline.predict_df(
             x,

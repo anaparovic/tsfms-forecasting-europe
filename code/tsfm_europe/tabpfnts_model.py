@@ -54,10 +54,11 @@ class TabPFNTSForecaster:
         pred = pd.DataFrame(self.predictor.predict(train, test)).reset_index()
         pred.columns = [str(c) for c in pred.columns]
 
-        # q0.1-q0.9 -> 23 quantiles with np.interp, tails clamped (as in epi-tsfm)
+        # q0.1-q0.9 -> 23 quantiles with np.interp, tails clamped (as in epi-tsfm); the values are sorted
+        # first, so crossing quantiles do not give a wrong interpolation (as TSFM-ensemble-influcast)
         have = sorted((float(c), c) for c in pred.columns if c not in ("item_id", "timestamp", "target"))
         q_have = np.array([q for q, _ in have])
-        vals = pred[[c for _, c in have]].to_numpy(dtype=float)
+        vals = np.sort(pred[[c for _, c in have]].to_numpy(dtype=float), axis=1)
         interp = np.array([np.interp(quantiles, q_have, v) for v in vals])
 
         long = pd.DataFrame(interp, columns=list(quantiles))
