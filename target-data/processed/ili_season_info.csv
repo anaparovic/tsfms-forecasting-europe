@@ -11,7 +11,7 @@ AT,2022/23,26,33,0.79,True,True,False
 AT,2023/24,27,33,0.82,True,True,False
 AT,2024/25,27,33,0.82,True,True,False
 AT,2025/26,27,33,0.82,True,True,False
-AT,2026/27,4,34,0.12,False,False,False
+AT,2026/27,6,34,0.18,False,False,False
 BE,2014/15,33,33,1.0,True,True,False
 BE,2015/16,34,34,1.0,True,True,False
 BE,2016/17,33,33,1.0,True,True,False
@@ -24,7 +24,7 @@ BE,2022/23,33,33,1.0,True,True,False
 BE,2023/24,33,33,1.0,True,True,False
 BE,2024/25,33,33,1.0,True,True,False
 BE,2025/26,33,33,1.0,True,True,False
-BE,2026/27,4,34,0.12,False,False,False
+BE,2026/27,6,34,0.18,False,False,False
 CH,2014/15,33,33,1.0,True,True,False
 CH,2015/16,34,34,1.0,True,True,False
 CH,2016/17,33,33,1.0,True,True,False
@@ -37,7 +37,7 @@ CH,2022/23,33,33,1.0,True,True,False
 CH,2023/24,33,33,1.0,True,True,False
 CH,2024/25,33,33,1.0,True,True,False
 CH,2025/26,33,33,1.0,True,True,False
-CH,2026/27,4,34,0.12,False,False,False
+CH,2026/27,6,34,0.18,False,False,False
 CY,2014/15,33,33,1.0,True,True,False
 CY,2015/16,34,34,1.0,True,True,False
 CY,2016/17,32,33,0.97,True,True,False
@@ -63,7 +63,7 @@ CZ,2022/23,33,33,1.0,True,True,False
 CZ,2023/24,33,33,1.0,True,True,False
 CZ,2024/25,33,33,1.0,True,True,False
 CZ,2025/26,33,33,1.0,True,True,False
-CZ,2026/27,4,34,0.12,False,False,False
+CZ,2026/27,6,34,0.18,False,False,False
 DK,2014/15,32,33,0.97,True,True,False
 DK,2015/16,34,34,1.0,True,True,False
 DK,2016/17,32,33,0.97,True,True,False
@@ -76,7 +76,7 @@ DK,2022/23,33,33,1.0,True,True,False
 DK,2023/24,33,33,1.0,True,True,False
 DK,2024/25,33,33,1.0,True,True,False
 DK,2025/26,33,33,1.0,True,True,False
-DK,2026/27,4,34,0.12,False,False,False
+DK,2026/27,6,34,0.18,False,False,False
 EE,2014/15,33,33,1.0,True,True,False
 EE,2015/16,34,34,1.0,True,True,False
 EE,2016/17,33,33,1.0,True,True,False
@@ -89,7 +89,7 @@ EE,2022/23,33,33,1.0,True,True,False
 EE,2023/24,33,33,1.0,True,True,False
 EE,2024/25,31,33,0.94,True,True,False
 EE,2025/26,33,33,1.0,True,True,False
-EE,2026/27,4,34,0.12,False,False,False
+EE,2026/27,6,34,0.18,False,False,False
 ES,2014/15,33,33,1.0,True,True,False
 ES,2015/16,34,34,1.0,True,True,False
 ES,2016/17,33,33,1.0,True,True,False
@@ -102,7 +102,7 @@ ES,2022/23,0,33,0.0,False,True,False
 ES,2023/24,33,33,1.0,True,True,False
 ES,2024/25,33,33,1.0,True,True,False
 ES,2025/26,33,33,1.0,True,True,False
-ES,2026/27,4,34,0.12,False,False,False
+ES,2026/27,6,34,0.18,False,False,False
 FI,2014/15,1,33,0.03,False,True,False
 FI,2015/16,32,34,0.94,True,True,False
 FI,2016/17,32,33,0.97,True,True,False
@@ -115,7 +115,7 @@ FI,2022/23,33,33,1.0,True,True,False
 FI,2023/24,33,33,1.0,True,True,False
 FI,2024/25,33,33,1.0,True,True,False
 FI,2025/26,33,33,1.0,True,True,False
-FI,2026/27,3,34,0.09,False,False,False
+FI,2026/27,6,34,0.18,False,False,False
 FR,2014/15,28,33,0.85,True,True,False
 FR,2015/16,31,34,0.91,True,True,False
 FR,2016/17,28,33,0.85,True,True,False
@@ -141,7 +141,7 @@ GB,2022/23,31,33,0.94,True,True,False
 GB,2023/24,32,33,0.97,True,True,False
 GB,2024/25,31,33,0.94,True,True,False
 GB,2025/26,32,33,0.97,True,True,False
-GB,2026/27,1,34,0.03,False,False,False
+GB,2026/27,7,34,0.21,False,False,False
 GB-ENG,2014/15,0,33,0.0,False,True,False
 GB-ENG,2015/16,0,34,0.0,False,True,False
 GB-ENG,2016/17,0,33,0.0,False,True,False
@@ -154,7 +154,7 @@ GB-ENG,2022/23,32,33,0.97,True,True,False
 GB-ENG,2023/24,33,33,1.0,True,True,False
 GB-ENG,2024/25,33,33,1.0,True,True,False
 GB-ENG,2025/26,33,33,1.0,True,True,False
-GB-ENG,2026/27,4,34,0.12,False,False,False
+GB-ENG,2026/27,7,34,0.21,False,False,False
 GB-NIR,2014/15,0,33,0.0,False,True,False
 GB-NIR,2015/16,0,34,0.0,False,True,False
 GB-NIR,2016/17,0,33,0.0,False,True,False
@@ -167,7 +167,7 @@ GB-NIR,2022/23,32,33,0.97,True,True,False
 GB-NIR,2023/24,33,33,1.0,True,True,False
 GB-NIR,2024/25,33,33,1.0,True,True,False
 GB-NIR,2025/26,33,33,1.0,True,True,False
-GB-NIR,2026/27,4,34,0.12,False,False,False
+GB-NIR,2026/27,7,34,0.21,False,False,False
 GB-SCT,2014/15,0,33,0.0,False,True,False
 GB-SCT,2015/16,0,34,0.0,False,True,False
 GB-SCT,2016/17,0,33,0.0,False,True,False
@@ -180,7 +180,7 @@ GB-SCT,2022/23,33,33,1.0,True,True,False
 GB-SCT,2023/24,33,33,1.0,True,True,False
 GB-SCT,2024/25,33,33,1.0,True,True,False
 GB-SCT,2025/26,33,33,1.0,True,True,False
-GB-SCT,2026/27,1,34,0.03,False,False,False
+GB-SCT,2026/27,7,34,0.21,False,False,False
 GB-WLS,2014/15,0,33,0.0,False,True,False
 GB-WLS,2015/16,0,34,0.0,False,True,False
 GB-WLS,2016/17,0,33,0.0,False,True,False
@@ -193,7 +193,7 @@ GB-WLS,2022/23,33,33,1.0,True,True,False
 GB-WLS,2023/24,32,33,0.97,True,True,False
 GB-WLS,2024/25,31,33,0.94,True,True,False
 GB-WLS,2025/26,32,33,0.97,True,True,False
-GB-WLS,2026/27,4,34,0.12,False,False,False
+GB-WLS,2026/27,7,34,0.21,False,False,False
 GR,2014/15,33,33,1.0,True,True,False
 GR,2015/16,34,34,1.0,True,True,False
 GR,2016/17,33,33,1.0,True,True,False
@@ -206,7 +206,7 @@ GR,2022/23,33,33,1.0,True,True,False
 GR,2023/24,33,33,1.0,True,True,False
 GR,2024/25,33,33,1.0,True,True,False
 GR,2025/26,33,33,1.0,True,True,False
-GR,2026/27,3,34,0.09,False,False,False
+GR,2026/27,6,34,0.18,False,False,False
 HR,2014/15,33,33,1.0,True,True,False
 HR,2015/16,31,34,0.91,True,True,False
 HR,2016/17,32,33,0.97,True,True,False
@@ -232,7 +232,7 @@ HU,2022/23,33,33,1.0,True,True,False
 HU,2023/24,32,33,0.97,True,True,False
 HU,2024/25,32,33,0.97,True,True,False
 HU,2025/26,32,33,0.97,True,True,False
-HU,2026/27,4,34,0.12,False,False,False
+HU,2026/27,6,34,0.18,False,False,False
 IE,2014/15,33,33,1.0,True,True,False
 IE,2015/16,34,34,1.0,True,True,False
 IE,2016/17,33,33,1.0,True,True,False
@@ -245,7 +245,7 @@ IE,2022/23,33,33,1.0,True,True,False
 IE,2023/24,33,33,1.0,True,True,False
 IE,2024/25,33,33,1.0,True,True,False
 IE,2025/26,33,33,1.0,True,True,False
-IE,2026/27,4,34,0.12,False,False,False
+IE,2026/27,6,34,0.18,False,False,False
 IS,2014/15,29,33,0.88,True,True,False
 IS,2015/16,34,34,1.0,True,True,False
 IS,2016/17,27,33,0.82,True,True,False
@@ -258,7 +258,7 @@ IS,2022/23,32,33,0.97,True,True,False
 IS,2023/24,29,33,0.88,True,True,False
 IS,2024/25,33,33,1.0,True,True,False
 IS,2025/26,33,33,1.0,True,True,False
-IS,2026/27,4,34,0.12,False,False,False
+IS,2026/27,6,34,0.18,False,False,False
 IT,2014/15,28,33,0.85,True,True,False
 IT,2015/16,28,34,0.82,True,True,False
 IT,2016/17,28,33,0.85,True,True,False
@@ -284,7 +284,7 @@ LT,2022/23,33,33,1.0,True,True,False
 LT,2023/24,33,33,1.0,True,True,False
 LT,2024/25,33,33,1.0,True,True,False
 LT,2025/26,33,33,1.0,True,True,False
-LT,2026/27,4,34,0.12,False,False,False
+LT,2026/27,6,34,0.18,False,False,False
 LU,2014/15,33,33,1.0,True,True,False
 LU,2015/16,34,34,1.0,True,True,False
 LU,2016/17,33,33,1.0,True,True,False
@@ -297,7 +297,7 @@ LU,2022/23,33,33,1.0,True,True,False
 LU,2023/24,33,33,1.0,True,True,False
 LU,2024/25,33,33,1.0,True,True,False
 LU,2025/26,31,33,0.94,True,True,False
-LU,2026/27,4,34,0.12,False,False,False
+LU,2026/27,6,34,0.18,False,False,False
 LV,2014/15,33,33,1.0,True,True,False
 LV,2015/16,34,34,1.0,True,True,False
 LV,2016/17,33,33,1.0,True,True,False
@@ -310,7 +310,7 @@ LV,2022/23,32,33,0.97,True,True,False
 LV,2023/24,32,33,0.97,True,True,False
 LV,2024/25,33,33,1.0,True,True,False
 LV,2025/26,33,33,1.0,True,True,False
-LV,2026/27,4,34,0.12,False,False,False
+LV,2026/27,6,34,0.18,False,False,False
 MT,2014/15,31,33,0.94,True,True,False
 MT,2015/16,34,34,1.0,True,True,False
 MT,2016/17,32,33,0.97,True,True,False
@@ -323,7 +323,7 @@ MT,2022/23,32,33,0.97,True,True,False
 MT,2023/24,33,33,1.0,True,True,False
 MT,2024/25,33,33,1.0,True,True,False
 MT,2025/26,33,33,1.0,True,True,False
-MT,2026/27,4,34,0.12,False,False,False
+MT,2026/27,6,34,0.18,False,False,False
 NL,2014/15,33,33,1.0,True,True,False
 NL,2015/16,34,34,1.0,True,True,False
 NL,2016/17,33,33,1.0,True,True,False
@@ -349,7 +349,7 @@ NO,2022/23,33,33,1.0,True,True,False
 NO,2023/24,33,33,1.0,True,True,False
 NO,2024/25,33,33,1.0,True,True,False
 NO,2025/26,33,33,1.0,True,True,False
-NO,2026/27,4,34,0.12,False,False,False
+NO,2026/27,6,34,0.18,False,False,False
 PL,2014/15,33,33,1.0,True,True,False
 PL,2015/16,34,34,1.0,True,True,False
 PL,2016/17,33,33,1.0,True,True,False
@@ -362,7 +362,7 @@ PL,2022/23,33,33,1.0,True,True,False
 PL,2023/24,33,33,1.0,True,True,False
 PL,2024/25,33,33,1.0,True,True,False
 PL,2025/26,33,33,1.0,True,True,False
-PL,2026/27,0,34,0.0,False,False,False
+PL,2026/27,6,34,0.18,False,False,False
 PT,2014/15,33,33,1.0,True,True,False
 PT,2015/16,34,34,1.0,True,True,False
 PT,2016/17,33,33,1.0,True,True,False
@@ -388,7 +388,7 @@ RO,2022/23,33,33,1.0,True,True,False
 RO,2023/24,32,33,0.97,True,True,False
 RO,2024/25,31,33,0.94,True,True,False
 RO,2025/26,31,33,0.94,True,True,False
-RO,2026/27,4,34,0.12,False,False,False
+RO,2026/27,6,34,0.18,False,False,False
 SI,2014/15,33,33,1.0,True,True,False
 SI,2015/16,34,34,1.0,True,True,False
 SI,2016/17,33,33,1.0,True,True,False
@@ -401,7 +401,7 @@ SI,2022/23,33,33,1.0,True,True,False
 SI,2023/24,33,33,1.0,True,True,False
 SI,2024/25,33,33,1.0,True,True,False
 SI,2025/26,33,33,1.0,True,True,False
-SI,2026/27,4,34,0.12,False,False,False
+SI,2026/27,6,34,0.18,False,False,False
 SK,2014/15,33,33,1.0,True,True,False
 SK,2015/16,33,34,0.97,True,True,False
 SK,2016/17,33,33,1.0,True,True,False
@@ -414,4 +414,4 @@ SK,2022/23,33,33,1.0,True,True,False
 SK,2023/24,33,33,1.0,True,True,False
 SK,2024/25,33,33,1.0,True,True,False
 SK,2025/26,33,33,1.0,True,True,False
-SK,2026/27,4,34,0.12,False,False,False
+SK,2026/27,6,34,0.18,False,False,False

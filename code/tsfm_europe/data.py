@@ -2,6 +2,7 @@
 import pandas as pd
 
 from .common import FREQ, ROOT, check_input, load_config
+from .preprocess import clean_series, weekly_values
 
 _CFG = load_config()
 MIN_WEEKS = _CFG["min_weeks"]
@@ -12,19 +13,41 @@ LAST_ORIGIN_WEEK = _CFG["last_origin_week"]     # horizon 1 is then W20, the las
 
 
 def load_data(target, root=ROOT):
-    # `value_clean` (spikes capped, dips raised, gaps of at most 2 weeks filled), returned as `value`.
-    # The cleaning looks at the 4 weeks before and after each week, so the last weeks before a past
-    # origin can contain a little information from after it.
+    # the reported `value` on the regular weekly grid (NaN = not reported); make_input cleans it at every
+    # forecast date with only the weeks up to that date, so no information from after it is used
     d = pd.read_csv(f"{root}/target-data/processed/{target.lower()}.csv", parse_dates=["date"])
-    return (d[["date", "location", "value_clean"]]
-            .rename(columns={"value_clean": "value"})
+    return (d[["date", "location", "value"]]
             .sort_values(["location", "date"])
             .reset_index(drop=True))
+
+
+def snapshot_file(target, origin, root=ROOT):
+    """ERVISS data as published at a forecast date, saved by code/snapshots.py."""
+    return root / "target-data" / "snapshots" / target.lower() / f"{pd.Timestamp(origin).date()}.csv"
+
+
+def load_who(root=ROOT):
+    return pd.read_csv(root / "target-data" / "raw" / "who" / "fluid_epi.csv", low_memory=False)
+
+
+def data_at(target, origin, latest, who, root=ROOT):
+    """
+    The data a forecast at `origin` uses, and its version: the ERVISS snapshot of that date (with the latest
+    WHO FluID data, which has no snapshots) if code/snapshots.py saved one, else `latest` (from load_data).
+    """
+    f = snapshot_file(target, origin, root)
+    if _CFG["snapshots"] and f.exists():
+        erviss = pd.read_csv(f, parse_dates=["date"])
+        return weekly_values(erviss, who, target, _CFG), "snapshot"
+    return latest, "latest"
 
 
 def make_input(data, origin, target="ILI", version="itpT", min_weeks=MIN_WEEKS, max_carried=MAX_CARRIED):
     """
     Weekly series of every location up to `origin`, in the format of epi-tsfm.
+    The reported values up to `origin` are cleaned here (spikes capped, dips raised, gaps of at most 2 weeks
+    interpolated, as `value_clean`) using only the weeks up to `origin`: the last weeks are compared only
+    with the weeks before them, and a gap at the end is not interpolated.
     itpT: gaps filled by linear interpolation, each location from its first reported week.
     itpF: gaps left as NaN, all locations from the first week in the data (as epi-tsfm).
     A location whose last reported week is at most `max_carried` weeks before `origin` gets its last value
@@ -40,7 +63,7 @@ def make_input(data, origin, target="ILI", version="itpT", min_weeks=MIN_WEEKS, 
     first_week = data["date"].min()
     parts = []
     for loc, g in data[data["date"] <= origin].groupby("location"):
-        s = g.set_index("date")["value"].dropna()
+        s = clean_series(g.set_index("date")["value"], _CFG)[0].dropna()
         if s.empty or len(s) < min_weeks:
             continue
         last = s.index.max()

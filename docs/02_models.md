@@ -7,7 +7,10 @@
 | TabPFN-TS | `code/tsfm_europe/tabpfnts_model.py` | itpT only | no NaN allowed; API (`TABPFN_ACCESS_TOKEN`) or local CPU |
 
 ## Model input (`code/tsfm_europe/data.py`, `make_input`)
-- `value_clean` up to the forecast date (Sunday), every location separately, with its whole history.
+- The reported values up to the forecast date (Sunday), every location separately, with its whole history,
+  cleaned at that date with only the weeks up to it (`preprocess.clean_series`, the rules of `value_clean`):
+  the last weeks are compared only with the weeks before them, so a spike in the last week is not capped yet,
+  and a gap at the end is not interpolated (the last value is carried forward instead, see below).
 - `itpT`: gaps interpolated, each location from its first reported week. `itpF`: gaps NaN, all locations from the
   first week in the data (as epi-tsfm).
 - A location is forecast only if it reported at least `min_weeks` (52) weeks and its last report is at most

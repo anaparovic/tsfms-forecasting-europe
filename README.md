@@ -25,8 +25,10 @@ ERVISS (pyerviss) + WHO FluID ── 1 ──> target-data/raw/ ──> target-d
 | # | Step | Script | Doc |
 |---|---|---|---|
 | 1 | Download and build the weekly data | `python code/data_import.py` (`--no-download`: only rebuild) | [docs/01_data.md](docs/01_data.md) |
+| 1b | ERVISS data as published at each forecast date | `python code/snapshots.py` | [docs/03_backtest.md](docs/03_backtest.md) |
 | 2 | Retrospective forecasts of one model | `python code/backtest.py --model Chronos --target ILI` | [docs/02_models.md](docs/02_models.md) |
 | 3 | Plots of the forecasts | `python code/plot_forecasts.py --seasons 2017/18 2024/25` | [docs/03_backtest.md](docs/03_backtest.md) |
+| 4 | Baseline of the RespiCast hub, then scores (WIS, coverage), as in TSFM-ensemble-influcast | `python code/respicast.py`, `python code/score.py` | [docs/03_backtest.md](docs/03_backtest.md) |
 
 `notebooks/data_exploration.ipynb` describes the raw data, `notebooks/data_preprocessing.ipynb` explains every
 step of 1 with tables and before/after figures (set `TARGET = "ILI"` or `"ARI"`).
@@ -37,8 +39,10 @@ step of 1 with tables and before/after figures (set `TARGET = "ILI"` or `"ARI"`)
 - **Cleaning** (`value_clean`): spikes (more than 2x every week in the 4 weeks before and after) are capped at the
   highest of those weeks, dips (the mirror rule) are raised to the lowest, gaps of at most 2 weeks are interpolated.
   The original values are kept in `value`.
-- **Model input**: `value_clean` up to the forecast date (its cleaning looks at the 4 weeks after each week), latest
-  version of the data. `itpT`: all gaps interpolated, each location from its first week; `itpF`: gaps left as NaN
+- **Model input**: the reported values up to the forecast date, cleaned at every forecast date with only the weeks
+  up to it (the same rules as `value_clean`, so no information from after the forecast date). From 2023-11-19
+  the ERVISS data as published at that date (ECDC snapshots, with that date's revisions and late reports),
+  before it the latest data. `itpT`: all gaps interpolated, each location from its first week; `itpF`: gaps left as NaN
   (as epi-tsfm). A location needs at least 52 reported weeks; if its last 1-2 weeks are missing, the last value is
   carried forward (as TSFM-ensemble-influcast), if more are missing it is not forecast at that date.
 - **Forecasts**: horizons 1–4, 23 quantiles, hub format (as epi-tsfm); every Sunday from week 36 to week 19 of the

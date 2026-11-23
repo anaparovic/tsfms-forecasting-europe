@@ -1,8 +1,8 @@
 """
 Retrospective forecasts of one model: one file per forecast date in model-output/<target>/<model>_<version>/,
-for every Sunday from W36 to W19 of the finished, non-COVID seasons (config.yaml). The input is the latest
-version of the data (revisions are not taken into account). Dates that already have a file are skipped, so a
-stopped run can be restarted.
+for every Sunday from W36 to W19 of the finished, non-COVID seasons (config.yaml). The input is the ERVISS
+data as published at that date if code/snapshots.py saved it (from 2023-11-24), else the latest data. Dates
+that already have a file are skipped, so a stopped run can be restarted.
 
     python code/backtest.py --model Chronos --target ILI
 """
@@ -13,7 +13,7 @@ import pandas as pd
 
 from tsfm_europe import MODELS, get_model
 from tsfm_europe.common import ROOT, load_config
-from tsfm_europe.data import VERSIONS, forecast_origins, forecast_seasons, load_data, make_input
+from tsfm_europe.data import VERSIONS, data_at, forecast_origins, forecast_seasons, load_data, load_who, make_input
 
 
 def main():
@@ -47,17 +47,19 @@ def main():
     if not todo:
         return
 
+    who = load_who(ROOT)
     model = get_model(args.model, **({"mode": args.tabpfn_mode} if args.model == "TabPFN-TS" else {}))
     for i, origin in enumerate(todo, 1):
         start = time.time()
-        x = make_input(data, origin, args.target, args.version)
+        data_o, data_version = data_at(args.target, origin, data, who, ROOT)
+        x = make_input(data_o, origin, args.target, args.version)
         if args.locations:
             x = x[x["location"].isin(args.locations)]
             if x.empty:
                 print(f"{origin.date()}: none of {args.locations} can be forecast")
                 continue
         model.forecast(x).to_csv(out_dir / f"{origin.date()}-{label}.csv", index=False)
-        print(f"[{i}/{len(todo)}] {origin.date()}: {x['location'].nunique()} locations, "
+        print(f"[{i}/{len(todo)}] {origin.date()} ({data_version} data): {x['location'].nunique()} locations, "
               f"{time.time() - start:.0f} s", flush=True)
 
 

@@ -38,5 +38,14 @@ last_origin_week: 19            # horizon 1 is then W20, the last week of the se
 min_weeks: 52                   # a location needs at least this many reported weeks
 max_carried_forward: 2          # a location may lag the forecast date by at most 2 weeks (last value carried forward)
 
+# Data as published at each forecast date (code/snapshots.py): ECDC's weekly snapshots of ERVISS, from
+# 2023-11-24. A forecast date (Sunday) uses the data published publication_lag_days later (ECDC publishes
+# on Fridays); earlier forecast dates and the WHO FluID locations (CH, GB) use the latest data.
+snapshots: true
+publication_lag_days: 5
+
+# Scores (code/score.py): rel_wis_vs_baseline = wis / wis of this model (code/respicast.py, from 2024/25)
+baseline_model: respicast-quantileBaseline
+
 # TabPFN-TS: "client" = Prior Labs API (TABPFN_ACCESS_TOKEN), "local" = CPU
 tabpfn_mode: client

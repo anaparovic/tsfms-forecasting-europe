@@ -92,6 +92,20 @@ def regular_grid(data, first_date):
     return out[["location", "country", "source", "indicator", "age", "unit", "year_week", "date", "value"]]
 
 
+def weekly_values(erviss, who, target, cfg):
+    """
+    Reported values of all locations on the regular weekly grid (NaN = not reported), without cleaning:
+    ERVISS (the latest data or a snapshot) and WHO FluID. Columns date, location, value.
+    """
+    target = target.upper()
+    first_date = iso_sunday(f"{cfg['first_season']}-W{cfg['season_start_week']}")
+    erviss = erviss[[c for c in erviss.columns if c != "vintage"]]
+    fluid, _, _ = add_gb(fluid_regions(who, target, cfg), target, cfg)
+    fluid = fluid_to_erviss(fluid, target, erviss.columns, first_date)
+    data = regular_grid(combine(erviss, fluid), first_date)
+    return data[["date", "location", "value"]].sort_values(["location", "date"]).reset_index(drop=True)
+
+
 def add_season(d, cfg, date_col="date"):
     """`season` (e.g. "2024/25") and `season_week` (week 40 = 1); weeks outside the season get NaN."""
     start_week, end_week = cfg["season_start_week"], cfg["season_end_week"]
@@ -155,16 +169,25 @@ def fill_short_gaps(s, max_gap):
     return s.where(~to_fill, filled), to_fill
 
 
+def clean_series(s, cfg):
+    """
+    One weekly series (regular grid, NaN = not reported): spikes capped at the highest neighbour, dips raised
+    to the lowest, short gaps interpolated. Only the weeks in `s` are used, so a series cut at a forecast date
+    is cleaned without looking after it. Returns value_clean and the flags spikes, dips, imputed.
+    """
+    w, r, m = cfg["spike_window"], cfg["spike_ratio"], cfg["spike_min"]
+    spikes, cap = find_spikes(s, w, r, m)
+    dips, floor = find_dips(s, w, r, m)
+    value_clean, imputed = fill_short_gaps(s.where(~spikes, cap).where(~dips, floor), cfg["max_interpolated_gap"])
+    return value_clean, spikes, dips, imputed
+
+
 def clean(data, cfg):
     """value_clean: spikes capped at the highest neighbour, dips raised to the lowest, short gaps interpolated."""
-    w, r, m = cfg["spike_window"], cfg["spike_ratio"], cfg["spike_min"]
     parts = []
     for _, g in data.groupby("location"):
         g = g.sort_values("date").copy()
-        s = g.set_index("date")["value"]
-        spikes, cap = find_spikes(s, w, r, m)
-        dips, floor = find_dips(s, w, r, m)
-        value_clean, imputed = fill_short_gaps(s.where(~spikes, cap).where(~dips, floor), cfg["max_interpolated_gap"])
+        value_clean, spikes, dips, imputed = clean_series(g.set_index("date")["value"], cfg)
         g["value_clean"] = value_clean.to_numpy()
         g["spike_capped"] = spikes.to_numpy()
         g["dip_raised"] = dips.to_numpy()

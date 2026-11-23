@@ -19,11 +19,12 @@
 ## Still to do: weekly pipeline
 1. `code/check_new_data.py`: is there a new ERVISS week that has no forecast yet?
 2. `code/run_forecasts.py --week YYYY_WW`: forecasts of the latest week only; `code/run_weekly.py`: all steps.
-3. Data snapshots per week (`target-data/processed/YYYY_WW_<target>.csv`): the data as known that week
-   (revisions), for an honest backtest.
+3. Data snapshots per week: done for the backtest (`code/snapshots.py`, ECDC snapshots from 2023-11-24); the
+   weekly pipeline should save the data of every week in the same way.
 4. `.github/workflows/weekly-pipeline.yml`: schedule → data → 3 models in parallel → commit.
 5. Cleaning at the end of the series: the last weeks have no 4 weeks after them, so the spike/dip rule only
-   sees the past there. To check.
+   sees the past there (also in the backtest, where every forecast date is cleaned with only the weeks up to
+   it). To check.
 
 ## Differences from TSFM-ensemble-influcast
 The layout follows [TSFM-ensemble-influcast](https://github.com/sfiandrino/TSFM-ensemble-influcast), but the
@@ -35,6 +36,6 @@ method is different on purpose:
 | data versions | A = ARI, B = ARI + historical ILI | itpT / itpF; ILI and ARI separately |
 | cleaning | interpolation of gaps of at most 2 weeks | + spike/dip rule (4 weeks before and after) |
 | location lagging behind | last value carried forward, at most 2 weeks | the same |
-| data | snapshot per week (`YYYY_WW`) | latest version (snapshots to do) |
+| data | snapshot per week (`YYYY_WW`) | ECDC snapshot of each forecast date from 2023-11-24, latest data before; cleaned at every forecast date with only the weeks up to it |
 | output | Influcast format | hub format (epi-tsfm) |
 | ensemble | median of at least 2 models | none |

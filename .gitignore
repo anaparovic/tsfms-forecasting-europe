@@ -8,5 +8,10 @@ __pycache__/
 # full source files (WHO FluID of all countries, FluNet), as .influcast/ in TSFM-ensemble-influcast
 .sources/
 
+# ERVISS snapshots per forecast date (~135 MB; rebuilt by code/snapshots.py, ECDC's snapshots never change)
+target-data/snapshots/
+
 # first forecasts on the raw `value` (local only)
 model-output/ili_raw_value/
+# forecasts made with value_clean of the whole series (cleaning looked after the forecast date; local only)
+model-output/_lookahead/
