@@ -97,12 +97,20 @@ def forecast_seasons(target, root=ROOT, first_season=_CFG["first_forecast_season
 
 
 def forecast_origins(seasons, first_week=FIRST_ORIGIN_WEEK, last_week=LAST_ORIGIN_WEEK):
-    """Every Sunday from ISO week `first_week` of year y to `last_week` of y+1, for each season 'y/yy'."""
+    """
+    Every Sunday from ISO week `first_week` of year y to `last_week` of y+1, for each season 'y/yy'.
+    Season 2019/20 stops before the COVID weeks (from `covid_start`, 2020-W10): the first pandemic wave is not
+    forecast, as the COVID seasons.
+    """
+    y0, w0 = (int(p) for p in _CFG["covid_start"].split("-W"))
+    covid_start = pd.Timestamp.fromisocalendar(y0, w0, 7)
     rows = []
     for season in seasons:
         y = int(season[:4])
         start = pd.Timestamp.fromisocalendar(y, first_week, 7)
         end = pd.Timestamp.fromisocalendar(y + 1, last_week, 7)
+        if start < covid_start <= end:
+            end = covid_start - pd.Timedelta(weeks=1)
         for o in pd.date_range(start, end, freq=FREQ):
             iso = o.isocalendar()
             rows.append({"season": season, "origin": o, "year_week": f"{iso.year}-W{iso.week:02d}"})

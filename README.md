@@ -46,7 +46,7 @@ step of 1 with tables and before/after figures (set `TARGET = "ILI"` or `"ARI"`)
   (as epi-tsfm). A location needs at least 52 reported weeks; if its last 1-2 weeks are missing, the last value is
   carried forward (as TSFM-ensemble-influcast), if more are missing it is not forecast at that date.
 - **Forecasts**: horizons 1–4, 23 quantiles, hub format (as epi-tsfm); every Sunday from week 36 to week 19 of the
-  finished, non-COVID seasons from 2017/18.
+  finished, non-COVID seasons from 2017/18 (2019/20 only until 2020-W09, before the COVID weeks): 242 dates.
 
 ## Setup
 ```bash

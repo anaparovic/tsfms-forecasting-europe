@@ -14,7 +14,7 @@ season_start_week: 40
 season_end_week: 20
 valid_share: 0.5                # a season is valid if more than 50% of its weeks are reported
 covid_seasons: ["2020/21", "2021/22"]
-covid_start: "2020-W10"         # end of season 2019/20, not used
+covid_start: "2020-W10"         # end of season 2019/20 (covid_week), kept as context but not forecast
 
 # WHO FluID locations (not in ERVISS); GB = sum of the four UK regions
 fluid_countries:
