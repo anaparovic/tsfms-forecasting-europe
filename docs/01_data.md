@@ -31,8 +31,12 @@ As in TSFM-ensemble-influcast (`.influcast/`), the large source files are not ke
 ## Output: `target-data/processed/`
 | file | content |
 |---|---|
-| `<target>.csv` | location, country, source, indicator, age, unit, season, season_week, year_week, date, covid_week, value, value_clean, spike_capped, dip_raised, imputed |
+| `<target>.csv` | location, country, data_source, target, age, unit, season, season_week, year_week, truth_date, covid_week, value, value_clean, spike_capped, dip_raised, imputed |
 | `<target>_season_info.csv` | location, season, reported_weeks, season_length, share_reported, valid, finished, covid |
-| `positivity.csv` | the same for ILI and ARI |
+| `positivity.csv` | the same for ILI and ARI (date column `truth_date`) |
+
+Column names as the RespiCast target data (`target` = "ILI incidence" / "ARI incidence", `truth_date` =
+Sunday of the week, `data_source` = ERVISS / FluID); the code uses the ERVISS names (`date`, `indicator`,
+`source`) and `preprocess.to_hub` renames them when the tables are saved.
 
 These files are read by the EWS repository (`scripts/fetch_inputs.py` there): keep their names and columns.

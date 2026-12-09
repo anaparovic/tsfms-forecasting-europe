@@ -1,5 +1,6 @@
 """
 Retrospective forecasts of one model: one file per forecast date in model-output/<target>/<model>_<version>/,
+named by its RespiCast origin_date (<origin_date>-<model>_<version>.csv, origin_date = forecast date + 10 days),
 for every Sunday from W36 to W19 of the finished, non-COVID seasons (config.yaml). The input is the ERVISS
 data as published at that date if code/snapshots.py saved it (from 2023-11-24), else the latest data. Dates
 that already have a file are skipped, so a stopped run can be restarted.
@@ -12,7 +13,7 @@ import time
 import pandas as pd
 
 from tsfm_europe import MODELS, get_model
-from tsfm_europe.common import ROOT, load_config
+from tsfm_europe.common import ROOT, forecast_file, load_config
 from tsfm_europe.data import VERSIONS, data_at, forecast_origins, forecast_seasons, load_data, load_who, make_input
 
 
@@ -42,7 +43,7 @@ def main():
         # a run on some locations only goes to its own folder, so it does not block the full run
         out_dir = out_dir.parent / "subsets" / f"{label}_{'-'.join(sorted(args.locations))}"
     out_dir.mkdir(parents=True, exist_ok=True)
-    todo = [o for o in origins if not (out_dir / f"{o.date()}-{label}.csv").exists()]
+    todo = [o for o in origins if not forecast_file(out_dir, o, label).exists()]
     print(f"{label} {args.target}: {len(seasons)} seasons, {len(origins)} forecast dates, {len(todo)} to do")
     if not todo:
         return
@@ -58,7 +59,7 @@ def main():
             if x.empty:
                 print(f"{origin.date()}: none of {args.locations} can be forecast")
                 continue
-        model.forecast(x).to_csv(out_dir / f"{origin.date()}-{label}.csv", index=False)
+        model.forecast(x).to_csv(forecast_file(out_dir, origin, label), index=False)
         print(f"[{i}/{len(todo)}] {origin.date()} ({data_version} data): {x['location'].nunique()} locations, "
               f"{time.time() - start:.0f} s", flush=True)
 

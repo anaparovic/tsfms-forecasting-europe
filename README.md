@@ -1,6 +1,6 @@
 # TSFM forecasts of ILI and ARI in Europe
 
-Zero-shot 1–4 week forecasts of weekly ILI and ARI incidence for the European countries, made with three
+Zero-shot 1–8 week forecasts of weekly ILI and ARI incidence for the European countries, made with three
 time-series foundation models:
 - **Chronos-2**
 - **TimesFM 2.5**
@@ -17,7 +17,7 @@ and end) lives in [tsfms-master-thesis](https://github.com/anaparovic/tsfms-mast
 ```
 ERVISS (pyerviss) + WHO FluID ── 1 ──> target-data/raw/ ──> target-data/processed/{ili,ari}.csv, *_season_info.csv
                                                                      │
-                                                    ── 2 ──> model-output/<target>/<Model>_<version>/<date>-<Model>_<version>.csv
+                                                    ── 2 ──> model-output/<target>/<Model>_<version>/<origin_date>-<Model>_<version>.csv
                                                                      │
                                                     ── 3 ──> figures/forecasts/
 ```
@@ -37,15 +37,16 @@ step of 1 with tables and before/after figures (set `TARGET = "ILI"` or `"ARI"`)
 - **Season**: week 40 to week 20 of the next year; weeks 21-39 belong to no season.
 - **COVID**: seasons 2020/21 and 2021/22 and the weeks 2020-W10 to W20 stay in the data (`covid`, `covid_week`).
 - **Cleaning** (`value_clean`): spikes (more than 2x every week in the 4 weeks before and after) are capped at the
-  highest of those weeks, dips (the mirror rule) are raised to the lowest, gaps of at most 2 weeks are interpolated.
-  The original values are kept in `value`.
+  highest of those weeks, dips (less than 1/4 of every week in the 4 weeks before and after, all above 10 and
+  above the location's 25th percentile) are raised to the lowest, gaps of at most 2 weeks are interpolated.
+  All three only in the season weeks (W40-W20). The original values are kept in `value`.
 - **Model input**: the reported values up to the forecast date, cleaned at every forecast date with only the weeks
   up to it (the same rules as `value_clean`, so no information from after the forecast date). From 2023-11-19
   the ERVISS data as published at that date (ECDC snapshots, with that date's revisions and late reports),
   before it the latest data. `itpT`: all gaps interpolated, each location from its first week; `itpF`: gaps left as NaN
   (as epi-tsfm). A location needs at least 52 reported weeks; if its last 1-2 weeks are missing, the last value is
   carried forward (as TSFM-ensemble-influcast), if more are missing it is not forecast at that date.
-- **Forecasts**: horizons 1–4, 23 quantiles, hub format (as epi-tsfm); every Sunday from week 36 to week 19 of the
+- **Forecasts**: horizons 1–8 (RespiCast: 1–4), 23 quantiles, RespiCast format; every Sunday from week 36 to week 19 of the
   finished, non-COVID seasons from 2017/18 (2019/20 only until 2020-W09, before the COVID weeks): 242 dates.
 
 ## Setup
@@ -58,10 +59,11 @@ uv pip install --python <venv> -r requirements-models.txt
 ```
 TabPFN-TS uses the Prior Labs API (`TABPFN_ACCESS_TOKEN`) or runs on CPU (`tabpfn_mode: local`).
 
-## Later: weekly pipeline
-The layout follows a weekly pipeline (as in TSFM-ensemble-influcast): `code/check_new_data.py` (new ERVISS week?),
-`code/run_forecasts.py --week YYYY_WW` (only the latest week), `code/run_weekly.py` and
-`.github/workflows/weekly-pipeline.yml` are still to be written. See [docs/README.md](docs/README.md).
+## Weekly pipeline
+Every week from W36 to W19, GitHub Actions ([.github/workflows/weekly.yml](.github/workflows/weekly.yml)) downloads
+the new data, rebuilds `target-data/processed/`, forecasts the new week with the three models on all the historical
+data (as the backtest, in the same folders), commits and opens an issue. Locally: `python code/run_weekly.py`.
+See [docs/04_weekly.md](docs/04_weekly.md).
 
 ## Structure
 ```

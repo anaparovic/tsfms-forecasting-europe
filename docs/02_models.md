@@ -17,8 +17,10 @@
   `max_carried_forward` (2) weeks before the forecast date; the missing last weeks get the last value.
 
 ## Output
-Hub format, as epi-tsfm: `reference_date, target, horizon, target_end_date, location, output_type,
-output_type_id, value`; horizons 1–4, 23 quantiles (0.01 … 0.99). Saved values are not clipped or sorted;
+RespiCast format: `origin_date, target, target_end_date, horizon, location, output_type, output_type_id, value`,
+`target` = "ILI incidence" / "ARI incidence". `origin_date` is the RespiCast round of the same data: the
+Wednesday 10 days after the forecast date (last observed Sunday); horizon h is the week ending forecast date + 7 h
+days; horizons 1–8 (RespiCast: 1–4), 23 quantiles (0.01 … 0.99). Saved values are not clipped or sorted;
 `common.clean_quantiles` does that for scoring.
 
 ## Environment

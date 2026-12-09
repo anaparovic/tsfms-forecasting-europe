@@ -25,10 +25,12 @@ fluid_countries:
   "United Kingdom, Wales": GB-WLS
 gb_regions: [GB-ENG, GB-NIR, GB-SCT, GB-WLS]
 
-# Cleaning (value_clean)
+# Cleaning (value_clean): spikes, dips and gaps only in the season weeks (W40-W20)
 spike_window: 4                 # weeks before and after that a week is compared with
 spike_ratio: 2
 spike_min: 10
+dip_ratio: 4                    # a dip must be below 1/4 of every week around it (stricter than spikes)
+dip_level_quantile: 0.25        # and only if every week around is above this quantile of the location's series
 max_interpolated_gap: 2         # longest gap filled by interpolation
 
 # Retrospective forecasts (code/backtest.py)
@@ -43,6 +45,10 @@ max_carried_forward: 2          # a location may lag the forecast date by at mos
 # on Fridays); earlier forecast dates and the WHO FluID locations (CH, GB) use the latest data.
 snapshots: true
 publication_lag_days: 5
+
+# Weekly real-time forecasts (code/run_weekly.py, .github/workflows/weekly.yml): every week from W36 to W19,
+# with the latest data, in the same folders as the backtest. TabPFN-TS always uses itpT (it does not accept NaN).
+weekly_versions: [itpF]
 
 # Scores (code/score.py): rel_wis_vs_baseline = wis / wis of this model (code/respicast.py, from 2024/25)
 baseline_model: respicast-quantileBaseline

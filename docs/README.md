@@ -5,6 +5,7 @@
 | 1 | Download and build the weekly data | [01_data.md](01_data.md) | `code/data_import.py` |
 | 2 | Run the models | [02_models.md](02_models.md) | `code/backtest.py` |
 | 3 | Retrospective forecasts and plots | [03_backtest.md](03_backtest.md) | `code/backtest.py`, `code/plot_forecasts.py` |
+| 4 | Weekly real-time forecasts (GitHub Actions) | [04_weekly.md](04_weekly.md) | `code/run_weekly.py`, `.github/workflows/weekly.yml` |
 
 ## Code layout
 | File | Role |
@@ -14,15 +15,16 @@
 | `code/tsfm_europe/download.py` | ERVISS (pyerviss) and WHO downloads |
 | `code/tsfm_europe/preprocess.py` | weekly data of all locations and `value_clean` |
 | `code/tsfm_europe/data.py` | model input at a forecast date, seasons and forecast dates of the backtest |
+| `code/tsfm_europe/weekly.py` | weekly pipeline: forecast date of a run, window, model x version runs |
 | `code/tsfm_europe/{chronos,timesfm,tabpfnts}_model.py` | model wrappers (from epi-tsfm) |
 
-## Still to do: weekly pipeline
-1. `code/check_new_data.py`: is there a new ERVISS week that has no forecast yet?
-2. `code/run_forecasts.py --week YYYY_WW`: forecasts of the latest week only; `code/run_weekly.py`: all steps.
-3. Data snapshots per week: done for the backtest (`code/snapshots.py`, ECDC snapshots from 2023-11-24); the
-   weekly pipeline should save the data of every week in the same way.
-4. `.github/workflows/weekly-pipeline.yml`: schedule → data → 3 models in parallel → commit.
-5. Cleaning at the end of the series: the last weeks have no 4 weeks after them, so the spike/dip rule only
+## Weekly pipeline
+Done: see [04_weekly.md](04_weekly.md) (`code/check_new_data.py`, `code/run_forecasts.py`, `code/weekly_report.py`,
+`code/run_weekly.py`, `.github/workflows/weekly.yml`). The data of every week is kept in the git history (the raw
+data is committed every week) and is ECDC's snapshot of that date.
+
+## To check
+1. Cleaning at the end of the series: the last weeks have no 4 weeks after them, so the spike/dip rule only
    sees the past there (also in the backtest, where every forecast date is cleaned with only the weeks up to
    it). To check.
 

@@ -6,12 +6,23 @@ Weekly ILI / ARI data of all locations from the raw ERVISS and WHO FluID files (
 - season, season_week, covid_week; season_info (one row per location and season)
 - value_clean: spikes capped, dips raised, short gaps interpolated (the original values stay in `value`)
 - positivity (ERVISS)
+The steps use the ERVISS names (date, indicator, source); build() returns the tables with the names of the
+RespiCast hub target data (to_hub: truth_date, target "ILI incidence", data_source), as they are saved.
 """
 import numpy as np
 import pandas as pd
 
 COLUMNS = ["location", "country", "source", "indicator", "age", "unit", "season", "season_week", "year_week",
            "date", "covid_week", "value", "value_clean", "spike_capped", "dip_raised", "imputed"]
+HUB_NAMES = {"date": "truth_date", "indicator": "target", "source": "data_source"}   # as RespiCast target-data
+
+
+def to_hub(d):
+    """ERVISS names -> RespiCast names (truth_date, target 'ILI incidence', data_source), for the saved tables."""
+    d = d.rename(columns=HUB_NAMES)
+    if "target" in d:
+        d["target"] = d["target"].str.upper() + " incidence"
+    return d
 
 
 def iso_sunday(year_week):
@@ -152,33 +163,46 @@ def find_spikes(s, window, ratio, min_value):
 
 
 def find_dips(s, window, ratio, min_value):
-    """The mirror rule: a week less than 1/ratio of every week around it (all above min_value)."""
+    """The mirror rule, with its own (stricter) ratio: a week less than 1/ratio of every week around it (all above min_value)."""
     around = pd.concat([s.shift(k) for k in range(-window, window + 1) if k != 0], axis=1)
     floor = around.min(axis=1)
     has_neighbours = s.shift(1).notna() & s.shift(-1).notna()
     return (s < floor / ratio) & (floor > min_value) & has_neighbours, floor
 
 
-def fill_short_gaps(s, max_gap):
-    """Linear interpolation of gaps of at most `max_gap` weeks with data on both sides."""
+def fill_short_gaps(s, max_gap, only=None):
+    """Linear interpolation of gaps of at most `max_gap` weeks with data on both sides (only the weeks in `only`)."""
     missing = s.isna()
     gap_id = (missing != missing.shift()).cumsum()
     gap_length = missing.groupby(gap_id).transform("sum")
     filled = s.interpolate(limit_area="inside")
     to_fill = missing & (gap_length <= max_gap) & filled.notna()
+    if only is not None:
+        to_fill &= only
     return s.where(~to_fill, filled), to_fill
+
+
+def in_season(index, cfg):
+    """True for the weeks W40 to W20 of the next year (a DatetimeIndex)."""
+    week = index.isocalendar().week.to_numpy()
+    return pd.Series((week >= cfg["season_start_week"]) | (week <= cfg["season_end_week"]), index=index)
 
 
 def clean_series(s, cfg):
     """
     One weekly series (regular grid, NaN = not reported): spikes capped at the highest neighbour, dips raised
-    to the lowest, short gaps interpolated. Only the weeks in `s` are used, so a series cut at a forecast date
-    is cleaned without looking after it. Returns value_clean and the flags spikes, dips, imputed.
+    to the lowest, short gaps interpolated, all only in the season (W40-W20; the weeks around are still compared).
+    Only the weeks in `s` are used, so a series cut at a forecast date is cleaned without looking after it.
+    Returns value_clean and the flags spikes, dips, imputed.
     """
     w, r, m = cfg["spike_window"], cfg["spike_ratio"], cfg["spike_min"]
+    season = in_season(s.index, cfg)
     spikes, cap = find_spikes(s, w, r, m)
-    dips, floor = find_dips(s, w, r, m)
-    value_clean, imputed = fill_short_gaps(s.where(~spikes, cap).where(~dips, floor), cfg["max_interpolated_gap"])
+    spikes &= season
+    dips, floor = find_dips(s, w, cfg["dip_ratio"], m)
+    dips &= season & (floor > s.quantile(cfg["dip_level_quantile"]))   # not when the series is at its own low level
+    value_clean, imputed = fill_short_gaps(s.where(~spikes, cap).where(~dips, floor), cfg["max_interpolated_gap"],
+                                           only=season)
     return value_clean, spikes, dips, imputed
 
 
@@ -264,5 +288,5 @@ def build(raw_dir, target, cfg, verbose=True):
               f"4 regions, {gb_dropped} dropped")
         print(f"  spikes capped {data['spike_capped'].sum()}, dips raised {data['dip_raised'].sum()}, "
               f"weeks interpolated {data['imputed'].sum()}; all checks passed")
-    return {"data": data, "season_info": season_info, "positivity": positivity,
+    return {"data": to_hub(data), "season_info": season_info, "positivity": to_hub(positivity),
             "erviss": erviss, "who": who, "fluid": fluid, "checks": checks}

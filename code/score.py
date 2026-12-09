@@ -23,18 +23,18 @@ import argparse
 import numpy as np
 import pandas as pd
 
-from tsfm_europe.common import HORIZON, ROOT, clean_quantiles, load_config
+from tsfm_europe.common import HORIZON, ROOT, clean_quantiles, load_config, origin_date
 
 
 def final_truth(target, root=ROOT):
     """Latest reported value of every location and week (not cleaned)."""
-    d = pd.read_csv(root / "target-data" / "processed" / f"{target.lower()}.csv", parse_dates=["date"])
-    return d.dropna(subset=["value"])[["location", "date", "value"]].rename(columns={"value": "truth"})
+    d = pd.read_csv(root / "target-data" / "processed" / f"{target.lower()}.csv", parse_dates=["truth_date"])
+    return d.dropna(subset=["value"])[["location", "truth_date", "value"]].rename(columns={"value": "truth"})
 
 
 def score_file(pred, truth):
     pred = clean_quantiles(pred[pred["horizon"].between(1, HORIZON)])
-    m = pred.merge(truth, left_on=["location", "target_end_date"], right_on=["location", "date"])
+    m = pred.merge(truth, left_on=["location", "target_end_date"], right_on=["location", "truth_date"])
     if m.empty:
         return pd.DataFrame()
     q, y, x = m["output_type_id"].astype(float), m["truth"], m["value"].astype(float)
@@ -72,19 +72,20 @@ def main():
             origins = origins[origins["season"].isin(args.seasons)]
         if args.data != "all":
             origins = origins[origins["data_version"] == args.data]
-        info = origins.set_index("origin")[["season", "data_version"]]
+        origins["origin_date"] = origins["origin"].map(origin_date)
+        info = origins.set_index("origin_date")[["season", "data_version"]]
         for folder in sorted((ROOT / args.dir / target.lower()).glob("*_*")):
             model, version = folder.name.rsplit("_", 1)
             if not folder.is_dir() or version not in args.versions or (args.models and model not in args.models):
                 continue
             for f in sorted(folder.glob("*.csv")):
-                pred = pd.read_csv(f, parse_dates=["reference_date", "target_end_date"])
-                origin = pred["reference_date"].iloc[0] if len(pred) else None
+                pred = pd.read_csv(f, parse_dates=["origin_date", "target_end_date"])
+                origin = pred["origin_date"].iloc[0] if len(pred) else None
                 if origin not in info.index:
                     continue
                 s = score_file(pred, truth)
                 if len(s):
-                    rows.append(s.assign(target=target, model=model, version=version, reference_date=origin,
+                    rows.append(s.assign(target=target, model=model, version=version, origin_date=origin,
                                          season=info.loc[origin, "season"],
                                          data_version=info.loc[origin, "data_version"]))
     if not rows:
@@ -93,12 +94,12 @@ def main():
     out_dir = ROOT / "results" / "backtest"
     out_dir.mkdir(parents=True, exist_ok=True)
     scores = pd.concat(rows, ignore_index=True)[
-        ["target", "model", "version", "season", "data_version", "reference_date", "location", "horizon",
+        ["target", "model", "version", "season", "data_version", "origin_date", "location", "horizon",
          "truth", "wis", "ae_median", "cov50", "cov95"]]
     scores.to_csv(out_dir / "scores.csv", index=False)
 
     # compare on the forecasts common to all models
-    key = ["target", "location", "horizon", "reference_date"]
+    key = ["target", "location", "horizon", "origin_date"]
     n_models = scores.groupby(["model", "version"]).ngroups
     common = scores.groupby(key).filter(lambda d: len(d) == n_models)
     summary = (common.groupby(["target", "model", "version"])

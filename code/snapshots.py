@@ -17,7 +17,7 @@ import warnings
 import pandas as pd
 import pyerviss as pv
 
-from tsfm_europe.common import ROOT, load_config
+from tsfm_europe.common import ROOT, load_config, origin_date
 from tsfm_europe.data import forecast_origins, forecast_seasons, snapshot_file
 
 
@@ -50,7 +50,8 @@ def main():
             vintage = pd.read_csv(f, usecols=["vintage"], parse_dates=["vintage"])["vintage"].max()
             origins.loc[i, "data"] = f"snapshot {vintage.date()}"
         out = ROOT / "model-output" / target.lower() / "origins.csv"
-        origins[["season", "origin", "year_week", "as_of", "data"]].to_csv(out, index=False)
+        origins["origin_date"] = origins["origin"].map(origin_date)      # RespiCast round of the same data
+        origins[["season", "origin", "origin_date", "year_week", "as_of", "data"]].to_csv(out, index=False)
         n_snap = (origins["data"] != "latest").sum()
         print(f"{target}: {len(origins)} forecast dates, {n_snap} with a snapshot ({n_new} new), "
               f"{len(origins) - n_snap} with the latest data -> {out.relative_to(ROOT)}")

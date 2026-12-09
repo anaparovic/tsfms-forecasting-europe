@@ -15,7 +15,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
 
-from tsfm_europe.common import ROOT
+from tsfm_europe.common import ROOT, last_obs_date
 MODELS = ["Chronos", "TimesFM"]
 N_DATES = 5
 WEEK = pd.Timedelta(weeks=1)
@@ -26,8 +26,9 @@ def load_forecasts(target, model, version):
     files = sorted(folder.glob(f"*-{model}_{version}.csv"))
     if not files:
         raise FileNotFoundError(f"no forecasts in {folder}")
-    return pd.concat((pd.read_csv(f, parse_dates=["reference_date", "target_end_date"]) for f in files),
-                     ignore_index=True)
+    d = pd.concat((pd.read_csv(f, parse_dates=["origin_date", "target_end_date"]) for f in files), ignore_index=True)
+    d["last_obs"] = d["origin_date"].map(last_obs_date)     # the forecast date, last observed week
+    return d
 
 
 def peaks_from_data(data):
@@ -87,7 +88,8 @@ def main():
     default_models = models == MODELS
     t = args.target.lower()
 
-    data = pd.read_csv(ROOT / "target-data" / "processed" / f"{t}.csv", parse_dates=["date"])
+    data = (pd.read_csv(ROOT / "target-data" / "processed" / f"{t}.csv", parse_dates=["truth_date"])
+            .rename(columns={"truth_date": "date"}))
     events = (pd.read_csv(args.events, parse_dates=["date_onset_B", "date_peak_A", "date_end_A"]) if args.events
               else peaks_from_data(data))
     fcs = {m: load_forecasts(args.target, m, "itpT" if m == "TabPFN-TS" else args.version) for m in models}   # TabPFN-TS: itpT only
@@ -104,8 +106,8 @@ def main():
             if args.locations and loc not in args.locations:
                 continue
             wanted = wanted_dates(ev)
-            avail = set.intersection(*[set(f.loc[(f["location"] == loc) & f["reference_date"].between(start, end),
-                                                 "reference_date"]) for f in fcs.values()])
+            avail = set.intersection(*[set(f.loc[(f["location"] == loc) & f["last_obs"].between(start, end),
+                                                 "last_obs"]) for f in fcs.values()])
             if not wanted or not avail:
                 continue
             origins = pick_origins(avail, wanted)
@@ -116,7 +118,7 @@ def main():
             for i, m in enumerate(models):
                 f = fcs[m][fcs[m]["location"] == loc]
                 for j, o in enumerate(origins):
-                    plot_panel(axes[i, j], obs, f[f["reference_date"] == o], o,
+                    plot_panel(axes[i, j], obs, f[f["last_obs"] == o], o,
                                f"{m} (forecast date {o.date()})")
                     axes[i, j].set_xlim(start, end)
                 axes[i, 0].set_ylabel(f"{args.target} incidence")

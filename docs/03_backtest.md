@@ -13,7 +13,8 @@ python code/plot_forecasts.py --seasons 2017/18 2024/25 [--models Chronos TimesF
 - **Forecast dates**: every Sunday from W36 (4 weeks before the season, so an onset in W40 can be forecast) to W19
   (horizon 1 is then W20); 36 per season, except 2019/20, which stops at 2020-W09 before the COVID weeks
   (26 dates): 242 in all (`model-output/<target>/origins.csv`).
-- **Output**: `model-output/<target>/<Model>_<version>/<date>-<Model>_<version>.csv`. Dates that already have a
+- **Output**: `model-output/<target>/<Model>_<version>/<origin_date>-<Model>_<version>.csv`, named, as in
+  RespiCast, by the `origin_date` (forecast date + 10 days; `origins.csv` has both). Dates that already have a
   file are skipped, so a stopped run can be restarted. A run with `--locations` goes to
   `model-output/<target>/subsets/<Model>_<version>_<locations>/`, so it does not block the full run.
 - **Data**: the ERVISS data as published at each forecast date, with the revisions and late reports of that
@@ -40,11 +41,11 @@ TSFM-ensemble-influcast does (`code/backtest.py score` there):
   config.yaml; below 1 = better than the baseline).
 - **Baseline**: `respicast-quantileBaseline` of the European hub RespiCast-SyndromicIndicators (as
   TSFM-ensemble-influcast uses Influcast-quantileBaseline), saved by `python code/respicast.py` in
-  `model-output/<target>/respicast-quantileBaseline_hub/` in our format (version `hub`). Method: the median is
+  `model-output/<target>/respicast-quantileBaseline_hub/` as in RespiCast (version `hub`). Method: the median is
   the last data point, the intervals come from past week-to-week increments (Cramer et al. 2022, Sherratt et al.
   2023). It exists from 2024-10-23, i.e. for 67 of our forecast dates (2024/25 from 2024-10-13, 2025/26). A
-  RespiCast `origin_date` (Wednesday) is our forecast date + 10 days: it uses the same Friday publication and
-  forecasts the same weeks. Its median equals the value in our snapshot of that date for the ERVISS countries;
+  RespiCast `origin_date` (Wednesday) is our forecast date + 10 days, the `origin_date` of our files: it uses the
+  same Friday publication and forecasts the same weeks. Its median equals the value in our snapshot of that date for the ERVISS countries;
   for CH and GB it uses FluID snapshots, which we do not have (we use the latest FluID data).
   Since the summary keeps only the forecasts common to all models, scoring with the baseline restricts it to
   those dates; `--models Chronos TimesFM TabPFN-TS` scores all seasons without it.

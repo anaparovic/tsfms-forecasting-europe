@@ -1,7 +1,7 @@
 """Model input at a forecast date (origin), and the seasons and origins of the retrospective forecasts."""
 import pandas as pd
 
-from .common import FREQ, ROOT, check_input, load_config
+from .common import FREQ, ROOT, check_input, load_config, target_name
 from .preprocess import clean_series, weekly_values
 
 _CFG = load_config()
@@ -15,8 +15,8 @@ LAST_ORIGIN_WEEK = _CFG["last_origin_week"]     # horizon 1 is then W20, the las
 def load_data(target, root=ROOT):
     # the reported `value` on the regular weekly grid (NaN = not reported); make_input cleans it at every
     # forecast date with only the weeks up to that date, so no information from after it is used
-    d = pd.read_csv(f"{root}/target-data/processed/{target.lower()}.csv", parse_dates=["date"])
-    return (d[["date", "location", "value"]]
+    d = pd.read_csv(f"{root}/target-data/processed/{target.lower()}.csv", parse_dates=["truth_date"])
+    return (d.rename(columns={"truth_date": "date"})[["date", "location", "value"]]
             .sort_values(["location", "date"])
             .reset_index(drop=True))
 
@@ -78,7 +78,7 @@ def make_input(data, origin, target="ILI", version="itpT", min_weeks=MIN_WEEKS, 
         parts.append(pd.DataFrame({
             "truth_date": s.index,
             "location": loc,
-            "target": f"{target.upper()}_incidence",
+            "target": target_name(target),
             "value": s.to_numpy(dtype=float),
         }))
     if not parts:

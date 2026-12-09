@@ -1,4 +1,4 @@
-location,country,pathogen,setting,season,season_week,year_week,date,positivity,tests,detections
+location,country,pathogen,setting,season,season_week,year_week,truth_date,positivity,tests,detections
 AT,Austria,Influenza,primary care,2014/15,6,2014-W45,2014-11-09,0.0,1,0
 AT,Austria,Influenza,primary care,2014/15,7,2014-W46,2014-11-16,0.0,2,0
 AT,Austria,Influenza,primary care,2014/15,11,2014-W50,2014-12-14,18.2,11,2

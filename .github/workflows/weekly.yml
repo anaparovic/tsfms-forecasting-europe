@@ -1,0 +1,204 @@
+name: weekly
+
+# Weekly real-time forecasts of ILI and ARI (as the weekly pipeline of ISI-TriFM-Respicast):
+# download the latest ERVISS and WHO FluID data, build target-data/processed/, and if the week of the current
+# forecast date is out and not yet forecast, run the 3 TSFMs in parallel, commit everything and open an issue.
+on:
+  # ECDC publishes ERVISS on Friday (the week ending the Sunday 5 days before).
+  schedule:
+    - cron: "0 6 * * 6"    # Saturday 06:00 UTC (main run)
+    - cron: "0 6 * * 1"    # Monday 06:00 UTC (in case the data came out late)
+    - cron: "0 6 * * 2"    # Tuesday 06:00 UTC (last automatic try: issue if the data is still missing)
+  workflow_dispatch:
+    inputs:
+      origin:
+        description: "Forecast date YYYY-MM-DD, a Sunday (empty = current one)"
+        required: false
+        default: ""
+      force:
+        description: "Recompute even if the forecasts already exist"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: weekly
+  cancel-in-progress: false
+
+env:
+  PYTHON_VERSION: "3.11"
+  OMP_NUM_THREADS: "4"
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      ready: ${{ steps.check.outputs.ready }}
+      origin: ${{ steps.check.outputs.origin }}
+      origin_date: ${{ steps.check.outputs.origin_date }}
+      in_window: ${{ steps.check.outputs.in_window }}
+      already_done: ${{ steps.check.outputs.already_done }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: python -m pip install -r requirements.txt
+
+      - name: Download and build the data
+        run: python code/data_import.py
+
+      - name: Check for a new week
+        id: check
+        env:
+          ORIGIN: ${{ inputs.origin }}
+          FORCE: ${{ inputs.force && '--force' || '' }}
+        run: python code/check_new_data.py ${ORIGIN:+--origin "$ORIGIN"} $FORCE
+
+      - uses: actions/upload-artifact@v4
+        if: steps.check.outputs.ready == 'true'
+        with:
+          name: target-data
+          path: |
+            target-data/raw/
+            target-data/processed/
+
+      - name: Alert if the data is still missing
+        if: >-
+          github.event.schedule == '0 6 * * 2' && steps.check.outputs.ready != 'true'
+          && steps.check.outputs.in_window == 'true' && steps.check.outputs.already_done != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Weekly forecasts ${{ steps.check.outputs.origin }}: ERVISS data not available" \
+            --body "check_new_data.py did not find the ERVISS week ${{ steps.check.outputs.origin }} on Tuesday. Check https://erviss.org and start the workflow by hand when it is out."
+
+  models:
+    needs: prepare
+    if: needs.prepare.outputs.ready == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [Chronos, TimesFM, TabPFN-TS]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: requirements-models.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: target-data
+          path: target-data/
+
+      - name: Install dependencies
+        # CPU torch, the base packages and only the package of this model, with the versions of requirements-models.txt
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.15.0
+          case "${{ matrix.model }}" in
+            Chronos)   PKG=$(grep '^chronos-forecasting' requirements-models.txt) ;;
+            TimesFM)   PKG=$(grep '^timesfm' requirements-models.txt) ;;
+            TabPFN-TS) PKG=$(grep '^tabpfn-time-series' requirements-models.txt) ;;
+          esac
+          python -m pip install "$PKG" $(grep -E '^(pandas|numpy|pyyaml)==' requirements-models.txt)
+
+      - name: Cache model weights
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-${{ matrix.model }}-v1
+
+      - name: Run ${{ matrix.model }}
+        env:
+          TABPFN_ACCESS_TOKEN: ${{ secrets.TABPFN_ACCESS_TOKEN }}
+          FORCE: ${{ inputs.force && '--force' || '' }}
+        run: python code/run_forecasts.py --origin "${{ needs.prepare.outputs.origin }}" --models "${{ matrix.model }}" $FORCE
+
+      - name: Keep only the new files
+        if: always()
+        run: |
+          mkdir -p new-output
+          find model-output -path "*/${{ matrix.model }}_*/${{ needs.prepare.outputs.origin_date }}-*.csv" \
+            -exec cp --parents {} new-output/ \;
+          find new-output -type f
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: output-${{ matrix.model }}
+          path: new-output/
+          if-no-files-found: ignore
+
+  finish:
+    needs: [prepare, models]
+    if: always() && needs.prepare.outputs.ready == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: python -m pip install -r requirements.txt
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: target-data
+          path: target-data/
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: output-*
+          path: artifacts/
+      - name: Collect the forecasts
+        run: |
+          for d in artifacts/output-*; do
+            [ -d "$d/model-output" ] && cp -r "$d/model-output/." model-output/
+          done
+          rm -rf artifacts
+
+      - name: Report
+        id: report
+        run: |
+          set +e
+          python code/weekly_report.py --origin "${{ needs.prepare.outputs.origin }}" --summary summary.md
+          echo "status=$?" >> "$GITHUB_OUTPUT"
+          echo "" >> summary.md
+          echo "Model jobs: **${{ needs.models.result }}** - run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" >> summary.md
+          cat summary.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A target-data/raw target-data/processed model-output
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          git commit -m "Weekly forecasts ${{ needs.prepare.outputs.origin }}"
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 10
+          done
+          exit 1
+
+      - name: Open issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          O="${{ needs.prepare.outputs.origin }}"
+          if [ "${{ steps.report.outputs.status }}" = "0" ] && [ "${{ needs.models.result }}" = "success" ]; then
+            T="Weekly forecasts ${O}: done"
+          else
+            T="Weekly forecasts ${O}: CHECK - some models failed"
+          fi
+          gh issue create --title "$T" --body-file summary.md
