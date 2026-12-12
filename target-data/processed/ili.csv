@@ -628,10 +628,13 @@ AT,Austria,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W39,2026-0
 AT,Austria,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,1,2026-W40,2026-10-04,False,2177.8,2177.8,False,False,False
 AT,Austria,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,2,2026-W41,2026-10-11,False,1638.7,1638.7,False,False,False
 AT,Austria,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,3,2026-W42,2026-10-18,False,2241.6,2241.6,False,False,False
-AT,Austria,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,2779.8,2779.8,False,False,False
-AT,Austria,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,1875.7,1875.7,False,False,False
-AT,Austria,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,2077.7,2077.7,False,False,False
-AT,Austria,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+AT,Austria,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,2690.2,2690.2,False,False,False
+AT,Austria,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,1738.2,1738.2,False,False,False
+AT,Austria,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,1937.7,1937.7,False,False,False
+AT,Austria,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,3120.9,3120.9,False,False,False
+AT,Austria,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,3311.5,3311.5,False,False,False
+AT,Austria,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,3838.6,3838.6,False,False,False
+AT,Austria,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,4175.5,4175.5,False,False,False
 BE,Belgium,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,13.8,13.8,False,False,False
 BE,Belgium,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,15.2,15.2,False,False,False
 BE,Belgium,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,18.2,18.2,False,False,False
@@ -1263,8 +1266,11 @@ BE,Belgium,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,2,2026-W4
 BE,Belgium,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,3,2026-W42,2026-10-18,False,148.2,148.2,False,False,False
 BE,Belgium,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,147.8,147.8,False,False,False
 BE,Belgium,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,143.2,143.2,False,False,False
-BE,Belgium,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,100.9,100.9,False,False,False
-BE,Belgium,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+BE,Belgium,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,101.3,101.3,False,False,False
+BE,Belgium,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,157.5,157.5,False,False,False
+BE,Belgium,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,215.0,215.0,False,False,False
+BE,Belgium,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,246.1,246.1,False,False,False
+BE,Belgium,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,398.8,398.8,False,False,False
 CH,Switzerland,FluID,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,4.0,4.0,False,False,False
 CH,Switzerland,FluID,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,7.0,7.0,False,False,False
 CH,Switzerland,FluID,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,7.1,7.1,False,False,False
@@ -1897,7 +1903,10 @@ CH,Switzerland,FluID,ILI incidence,total,"per 100,000 population",2026/27,3,2026
 CH,Switzerland,FluID,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,33.5,33.5,False,False,False
 CH,Switzerland,FluID,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,31.3,31.3,False,False,False
 CH,Switzerland,FluID,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,48.8,48.8,False,False,False
-CH,Switzerland,FluID,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+CH,Switzerland,FluID,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,41.5,41.5,False,False,False
+CH,Switzerland,FluID,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,52.7,52.7,False,False,False
+CH,Switzerland,FluID,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,58.9,58.9,False,False,False
+CH,Switzerland,FluID,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,,,False,False,False
 CY,Cyprus,ERVISS,ILI incidence,total,"per 100,000 consultations",2014/15,1,2014-W40,2014-10-05,False,700.0,700.0,False,False,False
 CY,Cyprus,ERVISS,ILI incidence,total,"per 100,000 consultations",2014/15,2,2014-W41,2014-10-12,False,500.0,500.0,False,False,False
 CY,Cyprus,ERVISS,ILI incidence,total,"per 100,000 consultations",2014/15,3,2014-W42,2014-10-19,False,300.0,300.0,False,False,False
@@ -2531,6 +2540,9 @@ CY,Cyprus,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,4,2026-
 CY,Cyprus,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,5,2026-W44,2026-11-01,False,,,False,False,False
 CY,Cyprus,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,6,2026-W45,2026-11-08,False,,,False,False,False
 CY,Cyprus,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+CY,Cyprus,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,8,2026-W47,2026-11-22,False,,,False,False,False
+CY,Cyprus,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,9,2026-W48,2026-11-29,False,,,False,False,False
+CY,Cyprus,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,10,2026-W49,2026-12-06,False,,,False,False,False
 CZ,Czechia,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,16.6,16.6,False,False,False
 CZ,Czechia,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,16.3,16.3,False,False,False
 CZ,Czechia,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,18.4,18.4,False,False,False
@@ -3163,7 +3175,10 @@ CZ,Czechia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,3,2026-W4
 CZ,Czechia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,18.7,18.7,False,False,False
 CZ,Czechia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,14.4,14.4,False,False,False
 CZ,Czechia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,23.3,23.3,False,False,False
-CZ,Czechia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+CZ,Czechia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,26.5,26.5,False,False,False
+CZ,Czechia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,25.5,25.5,False,False,False
+CZ,Czechia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,35.0,35.0,False,False,False
+CZ,Czechia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,45.9,45.9,False,False,False
 DK,Denmark,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,16.3,16.3,False,False,False
 DK,Denmark,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,16.3,16.3,False,False,False
 DK,Denmark,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,34.0,34.0,False,False,False
@@ -3795,8 +3810,11 @@ DK,Denmark,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,2,2026-W4
 DK,Denmark,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,3,2026-W42,2026-10-18,False,126.2,126.2,False,False,False
 DK,Denmark,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,104.0,104.0,False,False,False
 DK,Denmark,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,84.3,84.3,False,False,False
-DK,Denmark,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,108.0,108.0,False,False,False
-DK,Denmark,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+DK,Denmark,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,110.5,110.5,False,False,False
+DK,Denmark,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,99.8,99.8,False,False,False
+DK,Denmark,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,125.8,125.8,False,False,False
+DK,Denmark,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,128.9,128.9,False,False,False
+DK,Denmark,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,107.6,107.6,False,False,False
 EE,Estonia,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,69.5,69.5,False,False,False
 EE,Estonia,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,66.9,66.9,False,False,False
 EE,Estonia,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,77.8,77.8,False,False,False
@@ -4429,7 +4447,10 @@ EE,Estonia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,3,2026-W4
 EE,Estonia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,98.6,98.6,False,False,False
 EE,Estonia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,83.3,83.3,False,False,False
 EE,Estonia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,212.3,212.3,False,False,False
-EE,Estonia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+EE,Estonia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,219.5,219.5,False,False,False
+EE,Estonia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,180.1,180.1,False,False,False
+EE,Estonia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,248.2,248.2,False,False,False
+EE,Estonia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,294.8,294.8,False,False,False
 ES,Spain,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,7.0,7.0,False,False,False
 ES,Spain,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,10.1,10.1,False,False,False
 ES,Spain,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,10.2,10.2,False,False,False
@@ -5061,8 +5082,11 @@ ES,Spain,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,2,2026-W41,
 ES,Spain,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,3,2026-W42,2026-10-18,False,18.0,18.0,False,False,False
 ES,Spain,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,19.7,19.7,False,False,False
 ES,Spain,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,19.9,19.9,False,False,False
-ES,Spain,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,20.1,20.1,False,False,False
-ES,Spain,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+ES,Spain,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,21.3,21.3,False,False,False
+ES,Spain,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,20.4,20.4,False,False,False
+ES,Spain,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,20.4,20.4,False,False,False
+ES,Spain,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,21.6,21.6,False,False,False
+ES,Spain,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,27.2,27.2,False,False,False
 FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2014/15,1,2014-W40,2014-10-05,False,,,False,False,False
 FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2014/15,2,2014-W41,2014-10-12,False,,,False,False,False
 FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2014/15,3,2014-W42,2014-10-19,False,,,False,False,False
@@ -5648,25 +5672,25 @@ FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,8,2025
 FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,9,2025-W48,2025-11-30,False,24.6,24.6,False,False,False
 FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,10,2025-W49,2025-12-07,False,49.3,49.3,False,False,False
 FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,11,2025-W50,2025-12-14,False,73.9,73.9,False,False,False
-FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,12,2025-W51,2025-12-21,False,101.6,101.6,False,False,False
+FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,12,2025-W51,2025-12-21,False,101.5,101.5,False,False,False
 FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,13,2025-W52,2025-12-28,False,128.6,128.6,False,False,False
 FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,14,2026-W01,2026-01-04,False,123.5,123.5,False,False,False
-FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,15,2026-W02,2026-01-11,False,88.9,88.9,False,False,False
+FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,15,2026-W02,2026-01-11,False,88.8,88.8,False,False,False
 FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,16,2026-W03,2026-01-18,False,80.5,80.5,False,False,False
-FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,17,2026-W04,2026-01-25,False,95.5,95.5,False,False,False
-FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,18,2026-W05,2026-02-01,False,104.2,104.2,False,False,False
-FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,19,2026-W06,2026-02-08,False,115.4,115.4,False,False,False
+FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,17,2026-W04,2026-01-25,False,95.4,95.4,False,False,False
+FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,18,2026-W05,2026-02-01,False,104.1,104.1,False,False,False
+FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,19,2026-W06,2026-02-08,False,115.3,115.3,False,False,False
 FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,20,2026-W07,2026-02-15,False,141.3,141.3,False,False,False
 FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,21,2026-W08,2026-02-22,False,142.8,142.8,False,False,False
 FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,22,2026-W09,2026-03-01,False,118.3,118.3,False,False,False
-FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,23,2026-W10,2026-03-08,False,70.3,70.3,False,False,False
-FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,24,2026-W11,2026-03-15,False,41.7,41.7,False,False,False
-FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,25,2026-W12,2026-03-22,False,28.3,28.3,False,False,False
-FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,26,2026-W13,2026-03-29,False,16.0,16.0,False,False,False
-FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,27,2026-W14,2026-04-05,False,12.4,12.4,False,False,False
-FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,28,2026-W15,2026-04-12,False,8.3,8.3,False,False,False
+FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,23,2026-W10,2026-03-08,False,70.2,70.2,False,False,False
+FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,24,2026-W11,2026-03-15,False,41.6,41.6,False,False,False
+FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,25,2026-W12,2026-03-22,False,28.2,28.2,False,False,False
+FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,26,2026-W13,2026-03-29,False,15.9,15.9,False,False,False
+FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,27,2026-W14,2026-04-05,False,12.3,12.3,False,False,False
+FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,28,2026-W15,2026-04-12,False,8.2,8.2,False,False,False
 FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,29,2026-W16,2026-04-19,False,6.0,6.0,False,False,False
-FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,30,2026-W17,2026-04-26,False,6.5,6.5,False,False,False
+FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,30,2026-W17,2026-04-26,False,6.4,6.4,False,False,False
 FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,31,2026-W18,2026-05-03,False,3.9,3.9,False,False,False
 FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,32,2026-W19,2026-05-10,False,4.7,4.7,False,False,False
 FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2025/26,33,2026-W20,2026-05-17,False,3.2,3.2,False,False,False
@@ -5691,11 +5715,14 @@ FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",,,2026-W38,202
 FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",,,2026-W39,2026-09-27,False,2.5,2.5,False,False,False
 FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,1,2026-W40,2026-10-04,False,2.8,2.8,False,False,False
 FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,2,2026-W41,2026-10-11,False,3.3,3.3,False,False,False
-FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,3,2026-W42,2026-10-18,False,5.0,5.0,False,False,False
+FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,3,2026-W42,2026-10-18,False,4.9,4.9,False,False,False
 FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,4,2026-W43,2026-10-25,False,5.4,5.4,False,False,False
-FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,5,2026-W44,2026-11-01,False,6.3,6.3,False,False,False
-FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,6,2026-W45,2026-11-08,False,6.3,6.3,False,False,False
-FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,5,2026-W44,2026-11-01,False,6.2,6.2,False,False,False
+FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,6,2026-W45,2026-11-08,False,6.2,6.2,False,False,False
+FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,7,2026-W46,2026-11-15,False,8.4,8.4,False,False,False
+FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,8,2026-W47,2026-11-22,False,11.6,11.6,False,False,False
+FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,9,2026-W48,2026-11-29,False,15.3,15.3,False,False,False
+FI,Finland,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,10,2026-W49,2026-12-06,False,28.3,28.3,False,False,False
 FR,France,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,26.0,26.0,False,False,False
 FR,France,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,35.3,35.3,False,False,False
 FR,France,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,34.0,34.0,False,False,False
@@ -6313,22 +6340,25 @@ FR,France,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W27,2026-07
 FR,France,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W28,2026-07-12,False,,,False,False,False
 FR,France,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W29,2026-07-19,False,,,False,False,False
 FR,France,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W30,2026-07-26,False,,,False,False,False
-FR,France,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W31,2026-08-02,False,,,False,False,False
-FR,France,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W32,2026-08-09,False,,,False,False,False
-FR,France,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W33,2026-08-16,False,,,False,False,False
-FR,France,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W34,2026-08-23,False,,,False,False,False
-FR,France,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W35,2026-08-30,False,,,False,False,False
-FR,France,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W36,2026-09-06,False,,,False,False,False
-FR,France,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W37,2026-09-13,False,,,False,False,False
-FR,France,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W38,2026-09-20,False,,,False,False,False
-FR,France,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W39,2026-09-27,False,,,False,False,False
-FR,France,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,1,2026-W40,2026-10-04,False,,,False,False,False
-FR,France,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,2,2026-W41,2026-10-11,False,,,False,False,False
-FR,France,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,3,2026-W42,2026-10-18,False,,,False,False,False
-FR,France,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,,,False,False,False
-FR,France,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,,,False,False,False
-FR,France,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,,,False,False,False
-FR,France,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+FR,France,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W31,2026-08-02,False,10.6,10.6,False,False,False
+FR,France,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W32,2026-08-09,False,11.9,11.9,False,False,False
+FR,France,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W33,2026-08-16,False,10.8,10.8,False,False,False
+FR,France,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W34,2026-08-23,False,19.2,19.2,False,False,False
+FR,France,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W35,2026-08-30,False,27.2,27.2,False,False,False
+FR,France,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W36,2026-09-06,False,38.5,38.5,False,False,False
+FR,France,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W37,2026-09-13,False,55.8,55.8,False,False,False
+FR,France,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W38,2026-09-20,False,77.8,77.8,False,False,False
+FR,France,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W39,2026-09-27,False,89.8,89.8,False,False,False
+FR,France,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,1,2026-W40,2026-10-04,False,95.6,95.6,False,False,False
+FR,France,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,2,2026-W41,2026-10-11,False,93.7,93.7,False,False,False
+FR,France,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,3,2026-W42,2026-10-18,False,86.0,86.0,False,False,False
+FR,France,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,85.2,85.2,False,False,False
+FR,France,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,81.5,81.5,False,False,False
+FR,France,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,80.8,80.8,False,False,False
+FR,France,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,90.3,90.3,False,False,False
+FR,France,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,124.6,124.6,False,False,False
+FR,France,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,151.5,151.5,False,False,False
+FR,France,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,190.3,190.3,False,False,False
 GB,United Kingdom (sum of regions),FluID,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,,,False,False,False
 GB,United Kingdom (sum of regions),FluID,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,,,False,False,False
 GB,United Kingdom (sum of regions),FluID,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,,,False,False,False
@@ -6961,7 +6991,10 @@ GB,United Kingdom (sum of regions),FluID,ILI incidence,total,"per 100,000 popula
 GB,United Kingdom (sum of regions),FluID,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,6.2,6.2,False,False,False
 GB,United Kingdom (sum of regions),FluID,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,6.2,6.2,False,False,False
 GB,United Kingdom (sum of regions),FluID,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,7.0,7.0,False,False,False
-GB,United Kingdom (sum of regions),FluID,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,8.3,8.3,False,False,False
+GB,United Kingdom (sum of regions),FluID,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,8.6,8.6,False,False,False
+GB,United Kingdom (sum of regions),FluID,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,12.0,12.0,False,False,False
+GB,United Kingdom (sum of regions),FluID,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,16.8,16.8,False,False,False
+GB,United Kingdom (sum of regions),FluID,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,,,False,False,False
 GB-ENG,"United Kingdom, England",FluID,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,,,False,False,False
 GB-ENG,"United Kingdom, England",FluID,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,,,False,False,False
 GB-ENG,"United Kingdom, England",FluID,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,,,False,False,False
@@ -7595,6 +7628,9 @@ GB-ENG,"United Kingdom, England",FluID,ILI incidence,total,"per 100,000 populati
 GB-ENG,"United Kingdom, England",FluID,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,6.2,6.2,False,False,False
 GB-ENG,"United Kingdom, England",FluID,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,7.3,7.3,False,False,False
 GB-ENG,"United Kingdom, England",FluID,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,9.0,9.0,False,False,False
+GB-ENG,"United Kingdom, England",FluID,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,12.7,12.7,False,False,False
+GB-ENG,"United Kingdom, England",FluID,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,18.2,18.2,False,False,False
+GB-ENG,"United Kingdom, England",FluID,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,,,False,False,False
 GB-NIR,"United Kingdom, Northern Ireland",FluID,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,,,False,False,False
 GB-NIR,"United Kingdom, Northern Ireland",FluID,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,,,False,False,False
 GB-NIR,"United Kingdom, Northern Ireland",FluID,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,,,False,False,False
@@ -8228,6 +8264,9 @@ GB-NIR,"United Kingdom, Northern Ireland",FluID,ILI incidence,total,"per 100,000
 GB-NIR,"United Kingdom, Northern Ireland",FluID,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,10.4,10.4,False,False,False
 GB-NIR,"United Kingdom, Northern Ireland",FluID,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,10.2,10.2,False,False,False
 GB-NIR,"United Kingdom, Northern Ireland",FluID,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,13.3,13.3,False,False,False
+GB-NIR,"United Kingdom, Northern Ireland",FluID,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,16.1,16.1,False,False,False
+GB-NIR,"United Kingdom, Northern Ireland",FluID,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,23.7,23.7,False,False,False
+GB-NIR,"United Kingdom, Northern Ireland",FluID,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,,,False,False,False
 GB-SCT,"United Kingdom, Scotland",FluID,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,,,False,False,False
 GB-SCT,"United Kingdom, Scotland",FluID,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,,,False,False,False
 GB-SCT,"United Kingdom, Scotland",FluID,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,,,False,False,False
@@ -8859,8 +8898,11 @@ GB-SCT,"United Kingdom, Scotland",FluID,ILI incidence,total,"per 100,000 populat
 GB-SCT,"United Kingdom, Scotland",FluID,ILI incidence,total,"per 100,000 population",2026/27,3,2026-W42,2026-10-18,False,2.4,2.4,False,False,False
 GB-SCT,"United Kingdom, Scotland",FluID,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,3.2,3.2,False,False,False
 GB-SCT,"United Kingdom, Scotland",FluID,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,4.7,4.7,False,False,False
-GB-SCT,"United Kingdom, Scotland",FluID,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,5.0,5.0,False,False,False
-GB-SCT,"United Kingdom, Scotland",FluID,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,5.1,5.1,False,False,False
+GB-SCT,"United Kingdom, Scotland",FluID,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,4.9,4.9,False,False,False
+GB-SCT,"United Kingdom, Scotland",FluID,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,6.1,6.1,False,False,False
+GB-SCT,"United Kingdom, Scotland",FluID,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,8.4,8.4,False,False,False
+GB-SCT,"United Kingdom, Scotland",FluID,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,10.1,10.1,False,False,False
+GB-SCT,"United Kingdom, Scotland",FluID,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,,,False,False,False
 GB-WLS,"United Kingdom, Wales",FluID,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,,,False,False,False
 GB-WLS,"United Kingdom, Wales",FluID,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,,,False,False,False
 GB-WLS,"United Kingdom, Wales",FluID,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,,,False,False,False
@@ -9494,6 +9536,9 @@ GB-WLS,"United Kingdom, Wales",FluID,ILI incidence,total,"per 100,000 population
 GB-WLS,"United Kingdom, Wales",FluID,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,5.4,5.4,False,False,False
 GB-WLS,"United Kingdom, Wales",FluID,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,7.4,7.4,False,False,False
 GB-WLS,"United Kingdom, Wales",FluID,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,7.1,7.1,False,False,False
+GB-WLS,"United Kingdom, Wales",FluID,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,9.6,9.6,False,False,False
+GB-WLS,"United Kingdom, Wales",FluID,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,11.0,11.0,False,False,False
+GB-WLS,"United Kingdom, Wales",FluID,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,,,False,False,False
 GR,Greece,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,321.3,321.3,False,False,False
 GR,Greece,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,326.3,326.3,False,False,False
 GR,Greece,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,347.4,347.4,False,False,False
@@ -10126,7 +10171,10 @@ GR,Greece,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,3,2026-W42
 GR,Greece,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,628.5,628.5,False,False,False
 GR,Greece,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,543.0,543.0,False,False,False
 GR,Greece,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,620.5,620.5,False,False,False
-GR,Greece,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+GR,Greece,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,748.6,748.6,False,False,False
+GR,Greece,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,615.1,615.1,False,False,False
+GR,Greece,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,621.1,621.1,False,False,False
+GR,Greece,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,643.2,643.2,False,False,False
 HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,0.0,0.0,False,False,False
 HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,0.0,0.0,False,False,False
 HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,0.0,0.0,False,False,False
@@ -10680,8 +10728,8 @@ HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",2024/25,28,2025-W
 HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",2024/25,29,2025-W16,2025-04-20,False,2.7,2.7,False,False,False
 HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",2024/25,30,2025-W17,2025-04-27,False,1.9,1.9,False,False,False
 HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",2024/25,31,2025-W18,2025-05-04,False,0.4,0.4,False,False,False
-HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",2024/25,32,2025-W19,2025-05-11,False,,0.5,False,False,True
-HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",2024/25,33,2025-W20,2025-05-18,False,0.6,0.6,False,False,False
+HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",2024/25,32,2025-W19,2025-05-11,False,,0.4,False,False,True
+HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",2024/25,33,2025-W20,2025-05-18,False,0.4,0.4,False,False,False
 HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",,,2025-W21,2025-05-25,False,0.1,0.1,False,False,False
 HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",,,2025-W22,2025-06-01,False,0.2,0.2,False,False,False
 HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",,,2025-W23,2025-06-08,False,0.3,0.3,False,False,False
@@ -10757,9 +10805,12 @@ HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,1,2026-W4
 HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,2,2026-W41,2026-10-11,False,1.8,1.8,False,False,False
 HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,3,2026-W42,2026-10-18,False,1.9,1.9,False,False,False
 HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,2.2,2.2,False,False,False
-HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,,,False,False,False
-HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,,,False,False,False
-HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,3.1,3.1,False,False,False
+HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,5.1,5.1,False,False,False
+HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,8.5,8.5,False,False,False
+HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,6.4,6.4,False,False,False
+HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,8.8,8.8,False,False,False
+HR,Croatia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,18.0,18.0,False,False,False
 HU,Hungary,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,40.4,40.4,False,False,False
 HU,Hungary,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,44.5,44.5,False,False,False
 HU,Hungary,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,50.6,50.6,False,False,False
@@ -11392,7 +11443,10 @@ HU,Hungary,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,3,2026-W4
 HU,Hungary,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,142.5,142.5,False,False,False
 HU,Hungary,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,134.4,134.4,False,False,False
 HU,Hungary,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,174.9,174.9,False,False,False
-HU,Hungary,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+HU,Hungary,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,210.9,210.9,False,False,False
+HU,Hungary,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,230.9,230.9,False,False,False
+HU,Hungary,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,265.3,265.3,False,False,False
+HU,Hungary,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,340.5,340.5,False,False,False
 IE,Ireland,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,1.9,1.9,False,False,False
 IE,Ireland,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,6.4,6.4,False,False,False
 IE,Ireland,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,4.1,4.1,False,False,False
@@ -12025,7 +12079,10 @@ IE,Ireland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,3,2026-W4
 IE,Ireland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,8.8,8.8,False,False,False
 IE,Ireland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,9.9,9.9,False,False,False
 IE,Ireland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,14.0,14.0,False,False,False
-IE,Ireland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+IE,Ireland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,11.2,11.2,False,False,False
+IE,Ireland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,14.4,14.4,False,False,False
+IE,Ireland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,24.3,24.3,False,False,False
+IE,Ireland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,30.6,30.6,False,False,False
 IS,Iceland,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,0.6,0.6,False,False,False
 IS,Iceland,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,0.6,0.6,False,False,False
 IS,Iceland,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,0.6,0.6,False,False,False
@@ -12658,7 +12715,10 @@ IS,Iceland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,3,2026-W4
 IS,Iceland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,2.3,2.3,False,False,False
 IS,Iceland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,3.8,3.8,False,False,False
 IS,Iceland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,5.6,5.6,False,False,False
-IS,Iceland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+IS,Iceland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,2.3,2.3,False,False,False
+IS,Iceland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,5.8,5.8,False,False,False
+IS,Iceland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,7.6,7.6,False,False,False
+IS,Iceland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,4.6,4.6,False,False,False
 IT,Italy,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,,,False,False,False
 IT,Italy,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,,,False,False,False
 IT,Italy,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,37.3,37.3,False,False,False
@@ -13292,6 +13352,9 @@ IT,Italy,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,
 IT,Italy,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,,,False,False,False
 IT,Italy,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,,,False,False,False
 IT,Italy,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+IT,Italy,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,,,False,False,False
+IT,Italy,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,,,False,False,False
+IT,Italy,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,,,False,False,False
 LT,Lithuania,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,0.2,0.2,False,False,False
 LT,Lithuania,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,0.2,0.2,False,False,False
 LT,Lithuania,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,0.2,0.2,False,False,False
@@ -13924,7 +13987,10 @@ LT,Lithuania,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,3,2026-
 LT,Lithuania,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,4.5,4.5,False,False,False
 LT,Lithuania,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,4.4,4.4,False,False,False
 LT,Lithuania,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,3.9,3.9,False,False,False
-LT,Lithuania,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+LT,Lithuania,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,7.4,7.4,False,False,False
+LT,Lithuania,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,12.5,12.5,False,False,False
+LT,Lithuania,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,17.9,17.9,False,False,False
+LT,Lithuania,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,36.6,36.6,False,False,False
 LU,Luxembourg,ERVISS,ILI incidence,total,"per 100,000 consultations",2014/15,1,2014-W40,2014-10-05,False,0.0,0.0,False,False,False
 LU,Luxembourg,ERVISS,ILI incidence,total,"per 100,000 consultations",2014/15,2,2014-W41,2014-10-12,False,500.0,500.0,False,False,False
 LU,Luxembourg,ERVISS,ILI incidence,total,"per 100,000 consultations",2014/15,3,2014-W42,2014-10-19,False,1100.0,1100.0,False,False,False
@@ -14557,7 +14623,10 @@ LU,Luxembourg,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,3,2
 LU,Luxembourg,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,4,2026-W43,2026-10-25,False,2100.0,2100.0,False,False,False
 LU,Luxembourg,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,5,2026-W44,2026-11-01,False,1400.0,1400.0,False,False,False
 LU,Luxembourg,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,6,2026-W45,2026-11-08,False,1300.0,1300.0,False,False,False
-LU,Luxembourg,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+LU,Luxembourg,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,7,2026-W46,2026-11-15,False,3100.0,3100.0,False,False,False
+LU,Luxembourg,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,8,2026-W47,2026-11-22,False,1700.0,1700.0,False,False,False
+LU,Luxembourg,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,9,2026-W48,2026-11-29,False,2900.0,2900.0,False,False,False
+LU,Luxembourg,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,10,2026-W49,2026-12-06,False,3500.0,3500.0,False,False,False
 LV,Latvia,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,0.0,0.0,False,False,False
 LV,Latvia,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,0.0,0.0,False,False,False
 LV,Latvia,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,0.0,0.0,False,False,False
@@ -15190,7 +15259,10 @@ LV,Latvia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,3,2026-W42
 LV,Latvia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,9.2,9.2,False,False,False
 LV,Latvia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,15.0,15.0,False,False,False
 LV,Latvia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,15.4,15.4,False,False,False
-LV,Latvia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+LV,Latvia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,29.5,29.5,False,False,False
+LV,Latvia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,12.8,12.8,False,False,False
+LV,Latvia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,40.6,40.6,False,False,False
+LV,Latvia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,59.1,59.1,False,False,False
 MT,Malta,ERVISS,ILI incidence,total,"per 100,000 consultations",2014/15,1,2014-W40,2014-10-05,False,,,False,False,False
 MT,Malta,ERVISS,ILI incidence,total,"per 100,000 consultations",2014/15,2,2014-W41,2014-10-12,False,1000.0,1000.0,False,False,False
 MT,Malta,ERVISS,ILI incidence,total,"per 100,000 consultations",2014/15,3,2014-W42,2014-10-19,False,800.0,800.0,False,False,False
@@ -15823,7 +15895,10 @@ MT,Malta,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,3,2026-W
 MT,Malta,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,4,2026-W43,2026-10-25,False,8200.0,8200.0,False,False,False
 MT,Malta,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,5,2026-W44,2026-11-01,False,5900.0,5900.0,False,False,False
 MT,Malta,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,6,2026-W45,2026-11-08,False,6200.0,6200.0,False,False,False
-MT,Malta,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+MT,Malta,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,7,2026-W46,2026-11-15,False,8600.0,8600.0,False,False,False
+MT,Malta,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,8,2026-W47,2026-11-22,False,6500.0,6500.0,False,False,False
+MT,Malta,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,9,2026-W48,2026-11-29,False,5800.0,5800.0,False,False,False
+MT,Malta,ERVISS,ILI incidence,total,"per 100,000 consultations",2026/27,10,2026-W49,2026-12-06,False,8100.0,8100.0,False,False,False
 NL,Netherlands,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,34.7,34.7,False,False,False
 NL,Netherlands,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,38.1,38.1,False,False,False
 NL,Netherlands,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,49.0,49.0,False,False,False
@@ -16457,6 +16532,9 @@ NL,Netherlands,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,202
 NL,Netherlands,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,,,False,False,False
 NL,Netherlands,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,,,False,False,False
 NL,Netherlands,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+NL,Netherlands,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,,,False,False,False
+NL,Netherlands,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,,,False,False,False
+NL,Netherlands,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,,,False,False,False
 NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,25.9,25.9,False,False,False
 NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,25.4,25.4,False,False,False
 NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,26.4,26.4,False,False,False
@@ -17026,70 +17104,73 @@ NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2025-W31,2025-08
 NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2025-W32,2025-08-10,False,8.4,8.4,False,False,False
 NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2025-W33,2025-08-17,False,9.9,9.9,False,False,False
 NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2025-W34,2025-08-24,False,12.0,12.0,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2025-W35,2025-08-31,False,17.7,17.7,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2025-W36,2025-09-07,False,19.1,19.1,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2025-W37,2025-09-14,False,19.8,19.8,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2025-W38,2025-09-21,False,19.8,19.8,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2025-W39,2025-09-28,False,20.4,20.4,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,1,2025-W40,2025-10-05,False,19.1,19.1,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,2,2025-W41,2025-10-12,False,19.1,19.1,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,3,2025-W42,2025-10-19,False,21.2,21.2,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,4,2025-W43,2025-10-26,False,23.6,23.6,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,5,2025-W44,2025-11-02,False,26.1,26.1,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,6,2025-W45,2025-11-09,False,34.1,34.1,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,7,2025-W46,2025-11-16,False,36.4,36.4,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,8,2025-W47,2025-11-23,False,47.3,47.3,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,9,2025-W48,2025-11-30,False,70.8,70.8,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,10,2025-W49,2025-12-07,False,101.4,101.4,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,11,2025-W50,2025-12-14,False,147.5,147.5,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,12,2025-W51,2025-12-21,False,166.9,166.9,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,13,2025-W52,2025-12-28,False,60.2,60.2,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,14,2026-W01,2026-01-04,False,72.1,72.1,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,15,2026-W02,2026-01-11,False,117.2,117.2,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,16,2026-W03,2026-01-18,False,90.8,90.8,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,17,2026-W04,2026-01-25,False,79.6,79.6,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,18,2026-W05,2026-02-01,False,76.6,76.6,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,19,2026-W06,2026-02-08,False,77.9,77.9,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,20,2026-W07,2026-02-15,False,77.0,77.0,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,21,2026-W08,2026-02-22,False,67.7,67.7,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,22,2026-W09,2026-03-01,False,59.4,59.4,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,23,2026-W10,2026-03-08,False,46.1,46.1,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,24,2026-W11,2026-03-15,False,35.8,35.8,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,25,2026-W12,2026-03-22,False,31.6,31.6,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,26,2026-W13,2026-03-29,False,25.8,25.8,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,27,2026-W14,2026-04-05,False,9.2,9.2,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,28,2026-W15,2026-04-12,False,16.9,16.9,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,29,2026-W16,2026-04-19,False,18.1,18.1,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,30,2026-W17,2026-04-26,False,13.9,13.9,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,31,2026-W18,2026-05-03,False,11.4,11.4,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,32,2026-W19,2026-05-10,False,11.8,11.8,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,33,2026-W20,2026-05-17,False,10.0,10.0,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W21,2026-05-24,False,12.2,12.2,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W22,2026-05-31,False,9.7,9.7,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W23,2026-06-07,False,10.5,10.5,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W24,2026-06-14,False,10.3,10.3,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W25,2026-06-21,False,9.8,9.8,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W26,2026-06-28,False,8.7,8.7,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W27,2026-07-05,False,7.0,7.0,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W28,2026-07-12,False,6.7,6.7,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2025-W35,2025-08-31,False,17.6,17.6,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2025-W36,2025-09-07,False,18.9,18.9,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2025-W37,2025-09-14,False,19.7,19.7,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2025-W38,2025-09-21,False,19.7,19.7,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2025-W39,2025-09-28,False,20.2,20.2,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,1,2025-W40,2025-10-05,False,18.9,18.9,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,2,2025-W41,2025-10-12,False,19.0,19.0,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,3,2025-W42,2025-10-19,False,21.1,21.1,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,4,2025-W43,2025-10-26,False,23.4,23.4,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,5,2025-W44,2025-11-02,False,25.9,25.9,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,6,2025-W45,2025-11-09,False,33.9,33.9,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,7,2025-W46,2025-11-16,False,36.1,36.1,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,8,2025-W47,2025-11-23,False,47.0,47.0,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,9,2025-W48,2025-11-30,False,70.3,70.3,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,10,2025-W49,2025-12-07,False,100.6,100.6,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,11,2025-W50,2025-12-14,False,146.3,146.3,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,12,2025-W51,2025-12-21,False,165.6,165.6,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,13,2025-W52,2025-12-28,False,59.7,59.7,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,14,2026-W01,2026-01-04,False,71.1,71.1,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,15,2026-W02,2026-01-11,False,115.6,115.6,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,16,2026-W03,2026-01-18,False,89.6,89.6,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,17,2026-W04,2026-01-25,False,78.5,78.5,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,18,2026-W05,2026-02-01,False,75.6,75.6,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,19,2026-W06,2026-02-08,False,76.9,76.9,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,20,2026-W07,2026-02-15,False,76.0,76.0,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,21,2026-W08,2026-02-22,False,66.8,66.8,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,22,2026-W09,2026-03-01,False,58.6,58.6,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,23,2026-W10,2026-03-08,False,45.4,45.4,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,24,2026-W11,2026-03-15,False,35.3,35.3,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,25,2026-W12,2026-03-22,False,31.2,31.2,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,26,2026-W13,2026-03-29,False,25.5,25.5,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,27,2026-W14,2026-04-05,False,9.0,9.0,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,28,2026-W15,2026-04-12,False,16.6,16.6,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,29,2026-W16,2026-04-19,False,17.9,17.9,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,30,2026-W17,2026-04-26,False,13.6,13.6,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,31,2026-W18,2026-05-03,False,11.2,11.2,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,32,2026-W19,2026-05-10,False,11.7,11.7,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2025/26,33,2026-W20,2026-05-17,False,9.7,9.7,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W21,2026-05-24,False,12.1,12.1,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W22,2026-05-31,False,9.4,9.4,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W23,2026-06-07,False,10.3,10.3,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W24,2026-06-14,False,10.2,10.2,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W25,2026-06-21,False,9.7,9.7,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W26,2026-06-28,False,8.6,8.6,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W27,2026-07-05,False,6.9,6.9,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W28,2026-07-12,False,6.6,6.6,False,False,False
 NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W29,2026-07-19,False,6.3,6.3,False,False,False
 NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W30,2026-07-26,False,6.1,6.1,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W31,2026-08-02,False,7.0,7.0,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W32,2026-08-09,False,8.1,8.1,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W33,2026-08-16,False,8.5,8.5,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W34,2026-08-23,False,9.5,9.5,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W35,2026-08-30,False,11.7,11.7,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W36,2026-09-06,False,12.9,12.9,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W37,2026-09-13,False,15.5,15.5,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W38,2026-09-20,False,15.8,15.8,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W39,2026-09-27,False,17.8,17.8,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,1,2026-W40,2026-10-04,False,17.8,17.8,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,2,2026-W41,2026-10-11,False,17.9,17.9,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,3,2026-W42,2026-10-18,False,19.1,19.1,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,22.3,22.3,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,23.7,23.7,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,22.8,22.8,False,False,False
-NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W31,2026-08-02,False,6.9,6.9,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W32,2026-08-09,False,8.0,8.0,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W33,2026-08-16,False,8.4,8.4,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W34,2026-08-23,False,9.3,9.3,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W35,2026-08-30,False,11.6,11.6,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W36,2026-09-06,False,12.8,12.8,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W37,2026-09-13,False,15.2,15.2,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W38,2026-09-20,False,15.6,15.6,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",,,2026-W39,2026-09-27,False,17.5,17.5,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,1,2026-W40,2026-10-04,False,17.5,17.5,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,2,2026-W41,2026-10-11,False,17.5,17.5,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,3,2026-W42,2026-10-18,False,18.8,18.8,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,21.8,21.8,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,23.2,23.2,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,28.1,28.1,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,34.4,34.4,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,45.9,45.9,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,60.3,60.3,False,False,False
+NO,Norway,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,67.4,67.4,False,False,False
 PL,Poland,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,300.8,300.8,False,False,False
 PL,Poland,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,320.1,320.1,False,False,False
 PL,Poland,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,366.5,366.5,False,False,False
@@ -17722,7 +17803,10 @@ PL,Poland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,3,2026-W42
 PL,Poland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,287.1,287.1,False,False,False
 PL,Poland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,296.0,296.0,False,False,False
 PL,Poland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,272.3,272.3,False,False,False
-PL,Poland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+PL,Poland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,288.1,288.1,False,False,False
+PL,Poland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,293.3,293.3,False,False,False
+PL,Poland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,297.4,297.4,False,False,False
+PL,Poland,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,324.1,324.1,False,False,False
 PT,Portugal,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,0.0,0.0,False,False,False
 PT,Portugal,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,22.6,0.0,True,False,False
 PT,Portugal,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,0.0,0.0,False,False,False
@@ -18356,6 +18440,9 @@ PT,Portugal,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W
 PT,Portugal,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,,,False,False,False
 PT,Portugal,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,,,False,False,False
 PT,Portugal,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+PT,Portugal,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,,,False,False,False
+PT,Portugal,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,,,False,False,False
+PT,Portugal,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,,,False,False,False
 RO,Romania,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,6.0,6.0,False,False,False
 RO,Romania,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,4.2,4.2,False,False,False
 RO,Romania,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,3.2,3.2,False,False,False
@@ -18885,7 +18972,7 @@ RO,Romania,ERVISS,ILI incidence,total,"per 100,000 population",2024/25,4,2024-W4
 RO,Romania,ERVISS,ILI incidence,total,"per 100,000 population",2024/25,5,2024-W44,2024-11-03,False,1.0,1.0,False,False,False
 RO,Romania,ERVISS,ILI incidence,total,"per 100,000 population",2024/25,6,2024-W45,2024-11-10,False,0.9,0.9,False,False,False
 RO,Romania,ERVISS,ILI incidence,total,"per 100,000 population",2024/25,7,2024-W46,2024-11-17,False,2.8,2.8,False,False,False
-RO,Romania,ERVISS,ILI incidence,total,"per 100,000 population",2024/25,8,2024-W47,2024-11-24,False,1.4,1.4,False,False,False
+RO,Romania,ERVISS,ILI incidence,total,"per 100,000 population",2024/25,8,2024-W47,2024-11-24,False,0.7,0.7,False,False,False
 RO,Romania,ERVISS,ILI incidence,total,"per 100,000 population",2024/25,9,2024-W48,2024-12-01,False,1.2,1.2,False,False,False
 RO,Romania,ERVISS,ILI incidence,total,"per 100,000 population",2024/25,10,2024-W49,2024-12-08,False,,1.1,False,False,True
 RO,Romania,ERVISS,ILI incidence,total,"per 100,000 population",2024/25,11,2024-W50,2024-12-15,False,,1.0,False,False,True
@@ -18988,7 +19075,10 @@ RO,Romania,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,3,2026-W4
 RO,Romania,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,2.1,2.1,False,False,False
 RO,Romania,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,2.8,2.8,False,False,False
 RO,Romania,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,1.8,1.8,False,False,False
-RO,Romania,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+RO,Romania,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,4.3,4.3,False,False,False
+RO,Romania,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,4.7,4.7,False,False,False
+RO,Romania,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,5.2,5.2,False,False,False
+RO,Romania,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,2.6,2.6,False,False,False
 SI,Slovenia,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,0.0,0.0,False,False,False
 SI,Slovenia,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,0.0,0.0,False,False,False
 SI,Slovenia,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,0.0,0.0,False,False,False
@@ -19621,7 +19711,10 @@ SI,Slovenia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,3,2026-W
 SI,Slovenia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,11.8,11.8,False,False,False
 SI,Slovenia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,2.4,2.4,False,False,False
 SI,Slovenia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,6.6,6.6,False,False,False
-SI,Slovenia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+SI,Slovenia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,5.6,5.6,False,False,False
+SI,Slovenia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,13.3,13.3,False,False,False
+SI,Slovenia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,11.2,11.2,False,False,False
+SI,Slovenia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,30.3,30.3,False,False,False
 SK,Slovakia,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,1,2014-W40,2014-10-05,False,142.4,142.4,False,False,False
 SK,Slovakia,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,2,2014-W41,2014-10-12,False,147.0,147.0,False,False,False
 SK,Slovakia,ERVISS,ILI incidence,total,"per 100,000 population",2014/15,3,2014-W42,2014-10-19,False,139.3,139.3,False,False,False
@@ -20254,4 +20347,7 @@ SK,Slovakia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,3,2026-W
 SK,Slovakia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,4,2026-W43,2026-10-25,False,159.6,159.6,False,False,False
 SK,Slovakia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,5,2026-W44,2026-11-01,False,142.2,142.2,False,False,False
 SK,Slovakia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,6,2026-W45,2026-11-08,False,182.4,182.4,False,False,False
-SK,Slovakia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,,,False,False,False
+SK,Slovakia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,7,2026-W46,2026-11-15,False,161.3,161.3,False,False,False
+SK,Slovakia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,8,2026-W47,2026-11-22,False,170.5,170.5,False,False,False
+SK,Slovakia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,9,2026-W48,2026-11-29,False,203.2,203.2,False,False,False
+SK,Slovakia,ERVISS,ILI incidence,total,"per 100,000 population",2026/27,10,2026-W49,2026-12-06,False,207.7,207.7,False,False,False
