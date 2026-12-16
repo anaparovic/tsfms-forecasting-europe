@@ -37,7 +37,7 @@ CH,2022/23,33,33,1.0,True,True,False
 CH,2023/24,33,33,1.0,True,True,False
 CH,2024/25,33,33,1.0,True,True,False
 CH,2025/26,33,33,1.0,True,True,False
-CH,2026/27,9,34,0.26,False,False,False
+CH,2026/27,10,34,0.29,False,False,False
 CY,2014/15,33,33,1.0,True,True,False
 CY,2015/16,34,34,1.0,True,True,False
 CY,2016/17,32,33,0.97,True,True,False
@@ -141,7 +141,7 @@ GB,2022/23,31,33,0.94,True,True,False
 GB,2023/24,32,33,0.97,True,True,False
 GB,2024/25,31,33,0.94,True,True,False
 GB,2025/26,32,33,0.97,True,True,False
-GB,2026/27,9,34,0.26,False,False,False
+GB,2026/27,10,34,0.29,False,False,False
 GB-ENG,2014/15,0,33,0.0,False,True,False
 GB-ENG,2015/16,0,34,0.0,False,True,False
 GB-ENG,2016/17,0,33,0.0,False,True,False
@@ -154,7 +154,7 @@ GB-ENG,2022/23,32,33,0.97,True,True,False
 GB-ENG,2023/24,33,33,1.0,True,True,False
 GB-ENG,2024/25,33,33,1.0,True,True,False
 GB-ENG,2025/26,33,33,1.0,True,True,False
-GB-ENG,2026/27,9,34,0.26,False,False,False
+GB-ENG,2026/27,10,34,0.29,False,False,False
 GB-NIR,2014/15,0,33,0.0,False,True,False
 GB-NIR,2015/16,0,34,0.0,False,True,False
 GB-NIR,2016/17,0,33,0.0,False,True,False
@@ -167,7 +167,7 @@ GB-NIR,2022/23,32,33,0.97,True,True,False
 GB-NIR,2023/24,33,33,1.0,True,True,False
 GB-NIR,2024/25,33,33,1.0,True,True,False
 GB-NIR,2025/26,33,33,1.0,True,True,False
-GB-NIR,2026/27,9,34,0.26,False,False,False
+GB-NIR,2026/27,10,34,0.29,False,False,False
 GB-SCT,2014/15,0,33,0.0,False,True,False
 GB-SCT,2015/16,0,34,0.0,False,True,False
 GB-SCT,2016/17,0,33,0.0,False,True,False
@@ -180,7 +180,7 @@ GB-SCT,2022/23,33,33,1.0,True,True,False
 GB-SCT,2023/24,33,33,1.0,True,True,False
 GB-SCT,2024/25,33,33,1.0,True,True,False
 GB-SCT,2025/26,33,33,1.0,True,True,False
-GB-SCT,2026/27,9,34,0.26,False,False,False
+GB-SCT,2026/27,10,34,0.29,False,False,False
 GB-WLS,2014/15,0,33,0.0,False,True,False
 GB-WLS,2015/16,0,34,0.0,False,True,False
 GB-WLS,2016/17,0,33,0.0,False,True,False
@@ -193,7 +193,7 @@ GB-WLS,2022/23,33,33,1.0,True,True,False
 GB-WLS,2023/24,32,33,0.97,True,True,False
 GB-WLS,2024/25,31,33,0.94,True,True,False
 GB-WLS,2025/26,32,33,0.97,True,True,False
-GB-WLS,2026/27,9,34,0.26,False,False,False
+GB-WLS,2026/27,10,34,0.29,False,False,False
 GR,2014/15,33,33,1.0,True,True,False
 GR,2015/16,34,34,1.0,True,True,False
 GR,2016/17,33,33,1.0,True,True,False

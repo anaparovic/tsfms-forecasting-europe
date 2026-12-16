@@ -1,4 +1,4 @@
-Downloaded on 2026-12-12
+Downloaded on 2026-12-16
 
 - erviss/: pyerviss (https://github.com/ngozzi/pyerviss), ILI and ARI, total age group
 - who/fluid_epi.csv: WHO FluID (VIW_FID_EPI), only the rows of Switzerland and the United Kingdom
