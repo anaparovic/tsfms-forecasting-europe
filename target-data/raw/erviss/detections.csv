@@ -1747,21 +1747,21 @@ detections,hospital,Influenza,A,Estonia,EE,2026-W38,2026-09-20,total,1,count,0.5
 detections,hospital,Influenza,untyped,Estonia,EE,2026-W38,2026-09-20,total,1,count,0.5,2
 detections,hospital,Influenza,A,Estonia,EE,2026-W39,2026-09-27,total,2,count,1.0,2
 detections,hospital,Influenza,A,Estonia,EE,2026-W40,2026-10-04,total,3,count,1.0,3
-detections,hospital,Influenza,A,Estonia,EE,2026-W41,2026-10-11,total,7,count,1.0,7
+detections,hospital,Influenza,A,Estonia,EE,2026-W41,2026-10-11,total,8,count,1.0,8
 detections,hospital,Influenza,A,Estonia,EE,2026-W42,2026-10-18,total,6,count,1.0,6
-detections,hospital,Influenza,A,Estonia,EE,2026-W43,2026-10-25,total,8,count,1.0,8
-detections,hospital,Influenza,A,Estonia,EE,2026-W44,2026-11-01,total,7,count,0.875,8
-detections,hospital,Influenza,B,Estonia,EE,2026-W44,2026-11-01,total,1,count,0.125,8
-detections,hospital,Influenza,A,Estonia,EE,2026-W45,2026-11-08,total,13,count,0.8666666666666667,15
-detections,hospital,Influenza,B,Estonia,EE,2026-W45,2026-11-08,total,2,count,0.13333333333333333,15
-detections,hospital,Influenza,A,Estonia,EE,2026-W46,2026-11-15,total,22,count,1.0,22
-detections,hospital,Influenza,A,Estonia,EE,2026-W47,2026-11-22,total,40,count,1.0,40
-detections,hospital,Influenza,A,Estonia,EE,2026-W48,2026-11-29,total,33,count,0.9166666666666666,36
-detections,hospital,Influenza,B,Estonia,EE,2026-W48,2026-11-29,total,3,count,0.08333333333333333,36
-detections,hospital,Influenza,A,Estonia,EE,2026-W49,2026-12-06,total,32,count,0.9411764705882353,34
-detections,hospital,Influenza,B,Estonia,EE,2026-W49,2026-12-06,total,2,count,0.058823529411764705,34
-detections,hospital,Influenza,A,Estonia,EE,2026-W50,2026-12-13,total,25,count,0.9615384615384616,26
-detections,hospital,Influenza,B,Estonia,EE,2026-W50,2026-12-13,total,1,count,0.038461538461538464,26
+detections,hospital,Influenza,A,Estonia,EE,2026-W43,2026-10-25,total,9,count,1.0,9
+detections,hospital,Influenza,A,Estonia,EE,2026-W44,2026-11-01,total,8,count,0.8888888888888888,9
+detections,hospital,Influenza,B,Estonia,EE,2026-W44,2026-11-01,total,1,count,0.1111111111111111,9
+detections,hospital,Influenza,A,Estonia,EE,2026-W45,2026-11-08,total,14,count,0.875,16
+detections,hospital,Influenza,B,Estonia,EE,2026-W45,2026-11-08,total,2,count,0.125,16
+detections,hospital,Influenza,A,Estonia,EE,2026-W46,2026-11-15,total,23,count,1.0,23
+detections,hospital,Influenza,A,Estonia,EE,2026-W47,2026-11-22,total,44,count,1.0,44
+detections,hospital,Influenza,A,Estonia,EE,2026-W48,2026-11-29,total,40,count,0.9302325581395349,43
+detections,hospital,Influenza,B,Estonia,EE,2026-W48,2026-11-29,total,3,count,0.06976744186046512,43
+detections,hospital,Influenza,A,Estonia,EE,2026-W49,2026-12-06,total,41,count,0.9534883720930233,43
+detections,hospital,Influenza,B,Estonia,EE,2026-W49,2026-12-06,total,2,count,0.046511627906976744,43
+detections,hospital,Influenza,A,Estonia,EE,2026-W50,2026-12-13,total,40,count,0.9302325581395349,43
+detections,hospital,Influenza,B,Estonia,EE,2026-W50,2026-12-13,total,3,count,0.06976744186046512,43
 detections,hospital,Influenza,A,Estonia,EE,2026-W51,2026-12-20,total,33,count,1.0,33
 detections,hospital,Influenza,untyped,Germany,DE,2022-W40,2022-10-09,total,7,count,1.0,7
 detections,hospital,Influenza,untyped,Germany,DE,2022-W41,2022-10-16,total,23,count,1.0,23
@@ -2678,10 +2678,10 @@ detections,hospital,Influenza,B,Ireland,IE,2026-W44,2026-11-01,total,2,count,0.2
 detections,hospital,Influenza,A,Ireland,IE,2026-W45,2026-11-08,total,14,count,1.0,14
 detections,hospital,Influenza,A,Ireland,IE,2026-W46,2026-11-15,total,10,count,0.7142857142857143,14
 detections,hospital,Influenza,B,Ireland,IE,2026-W46,2026-11-15,total,4,count,0.2857142857142857,14
-detections,hospital,Influenza,A,Ireland,IE,2026-W47,2026-11-22,total,24,count,1.0,24
-detections,hospital,Influenza,A,Ireland,IE,2026-W48,2026-11-29,total,22,count,0.7857142857142857,28
-detections,hospital,Influenza,B,Ireland,IE,2026-W48,2026-11-29,total,5,count,0.17857142857142858,28
-detections,hospital,Influenza,untyped,Ireland,IE,2026-W48,2026-11-29,total,1,count,0.03571428571428571,28
+detections,hospital,Influenza,A,Ireland,IE,2026-W47,2026-11-22,total,25,count,1.0,25
+detections,hospital,Influenza,A,Ireland,IE,2026-W48,2026-11-29,total,22,count,0.7586206896551724,29
+detections,hospital,Influenza,B,Ireland,IE,2026-W48,2026-11-29,total,6,count,0.20689655172413793,29
+detections,hospital,Influenza,untyped,Ireland,IE,2026-W48,2026-11-29,total,1,count,0.034482758620689655,29
 detections,hospital,Influenza,A,Ireland,IE,2026-W49,2026-12-06,total,18,count,0.9473684210526315,19
 detections,hospital,Influenza,B,Ireland,IE,2026-W49,2026-12-06,total,1,count,0.05263157894736842,19
 detections,hospital,Influenza,A,Ireland,IE,2026-W50,2026-12-13,total,33,count,0.9428571428571428,35
@@ -3235,8 +3235,8 @@ detections,hospital,Influenza,A,Malta,MT,2024-W52,2024-12-29,total,18,count,0.94
 detections,hospital,Influenza,B,Malta,MT,2024-W52,2024-12-29,total,1,count,0.05263157894736842,19
 detections,hospital,Influenza,A,Malta,MT,2025-W01,2025-01-05,total,20,count,0.9090909090909091,22
 detections,hospital,Influenza,B,Malta,MT,2025-W01,2025-01-05,total,2,count,0.09090909090909091,22
-detections,hospital,Influenza,A,Malta,MT,2025-W02,2025-01-12,total,25,count,0.7575757575757576,33
-detections,hospital,Influenza,B,Malta,MT,2025-W02,2025-01-12,total,8,count,0.24242424242424243,33
+detections,hospital,Influenza,A,Malta,MT,2025-W02,2025-01-12,total,25,count,0.7352941176470589,34
+detections,hospital,Influenza,B,Malta,MT,2025-W02,2025-01-12,total,9,count,0.2647058823529412,34
 detections,hospital,Influenza,A,Malta,MT,2025-W03,2025-01-19,total,18,count,0.8571428571428571,21
 detections,hospital,Influenza,B,Malta,MT,2025-W03,2025-01-19,total,3,count,0.14285714285714285,21
 detections,hospital,Influenza,A,Malta,MT,2025-W04,2025-01-26,total,18,count,0.6923076923076923,26
@@ -3332,9 +3332,9 @@ detections,hospital,Influenza,A,Malta,MT,2026-W44,2026-11-01,total,6,count,1.0,6
 detections,hospital,Influenza,A,Malta,MT,2026-W45,2026-11-08,total,7,count,1.0,7
 detections,hospital,Influenza,A,Malta,MT,2026-W46,2026-11-15,total,5,count,1.0,5
 detections,hospital,Influenza,A,Malta,MT,2026-W47,2026-11-22,total,7,count,1.0,7
-detections,hospital,Influenza,A,Malta,MT,2026-W48,2026-11-29,total,3,count,1.0,3
-detections,hospital,Influenza,A,Malta,MT,2026-W49,2026-12-06,total,9,count,1.0,9
-detections,hospital,Influenza,A,Malta,MT,2026-W50,2026-12-13,total,4,count,1.0,4
+detections,hospital,Influenza,A,Malta,MT,2026-W48,2026-11-29,total,5,count,1.0,5
+detections,hospital,Influenza,A,Malta,MT,2026-W49,2026-12-06,total,6,count,1.0,6
+detections,hospital,Influenza,A,Malta,MT,2026-W50,2026-12-13,total,6,count,1.0,6
 detections,hospital,Influenza,A,Malta,MT,2026-W51,2026-12-20,total,2,count,0.6666666666666666,3
 detections,hospital,Influenza,untyped,Malta,MT,2026-W51,2026-12-20,total,1,count,0.3333333333333333,3
 detections,hospital,Influenza,untyped,Norway,NO,2022-W27,2022-07-10,total,2,count,1.0,2
@@ -3679,7 +3679,7 @@ detections,hospital,Influenza,B,Romania,RO,2026-W47,2026-11-22,total,1,count,0.1
 detections,hospital,Influenza,A,Romania,RO,2026-W48,2026-11-29,total,1,count,0.5,2
 detections,hospital,Influenza,untyped,Romania,RO,2026-W48,2026-11-29,total,1,count,0.5,2
 detections,hospital,Influenza,A,Romania,RO,2026-W49,2026-12-06,total,15,count,1.0,15
-detections,hospital,Influenza,A,Romania,RO,2026-W50,2026-12-13,total,4,count,1.0,4
+detections,hospital,Influenza,A,Romania,RO,2026-W50,2026-12-13,total,5,count,1.0,5
 detections,hospital,Influenza,A,Romania,RO,2026-W51,2026-12-20,total,9,count,1.0,9
 detections,hospital,Influenza,A,Slovakia,SK,2022-W47,2022-11-27,total,1,count,1.0,1
 detections,hospital,Influenza,untyped,Slovakia,SK,2022-W48,2022-12-04,total,1,count,1.0,1
@@ -4126,16 +4126,16 @@ detections,hospital,Influenza,A,Spain,ES,2026-W45,2026-11-08,total,26,count,0.83
 detections,hospital,Influenza,untyped,Spain,ES,2026-W45,2026-11-08,total,5,count,0.16129032258064516,31
 detections,hospital,Influenza,A,Spain,ES,2026-W46,2026-11-15,total,41,count,0.8541666666666666,48
 detections,hospital,Influenza,untyped,Spain,ES,2026-W46,2026-11-15,total,7,count,0.14583333333333334,48
-detections,hospital,Influenza,A,Spain,ES,2026-W47,2026-11-22,total,20,count,0.6896551724137931,29
-detections,hospital,Influenza,B,Spain,ES,2026-W47,2026-11-22,total,1,count,0.034482758620689655,29
-detections,hospital,Influenza,untyped,Spain,ES,2026-W47,2026-11-22,total,8,count,0.27586206896551724,29
+detections,hospital,Influenza,A,Spain,ES,2026-W47,2026-11-22,total,21,count,0.7,30
+detections,hospital,Influenza,B,Spain,ES,2026-W47,2026-11-22,total,1,count,0.03333333333333333,30
+detections,hospital,Influenza,untyped,Spain,ES,2026-W47,2026-11-22,total,8,count,0.26666666666666666,30
 detections,hospital,Influenza,A,Spain,ES,2026-W48,2026-11-29,total,33,count,0.9166666666666666,36
 detections,hospital,Influenza,B,Spain,ES,2026-W48,2026-11-29,total,1,count,0.027777777777777776,36
 detections,hospital,Influenza,untyped,Spain,ES,2026-W48,2026-11-29,total,2,count,0.05555555555555555,36
-detections,hospital,Influenza,A,Spain,ES,2026-W49,2026-12-06,total,41,count,0.9111111111111111,45
-detections,hospital,Influenza,untyped,Spain,ES,2026-W49,2026-12-06,total,4,count,0.08888888888888889,45
-detections,hospital,Influenza,A,Spain,ES,2026-W50,2026-12-13,total,48,count,0.8727272727272727,55
-detections,hospital,Influenza,untyped,Spain,ES,2026-W50,2026-12-13,total,7,count,0.12727272727272726,55
+detections,hospital,Influenza,A,Spain,ES,2026-W49,2026-12-06,total,43,count,0.9148936170212766,47
+detections,hospital,Influenza,untyped,Spain,ES,2026-W49,2026-12-06,total,4,count,0.0851063829787234,47
+detections,hospital,Influenza,A,Spain,ES,2026-W50,2026-12-13,total,56,count,0.875,64
+detections,hospital,Influenza,untyped,Spain,ES,2026-W50,2026-12-13,total,8,count,0.125,64
 detections,hospital,Influenza,A,Spain,ES,2026-W51,2026-12-20,total,115,count,0.9504132231404959,121
 detections,hospital,Influenza,B,Spain,ES,2026-W51,2026-12-20,total,1,count,0.008264462809917356,121
 detections,hospital,Influenza,untyped,Spain,ES,2026-W51,2026-12-20,total,5,count,0.04132231404958678,121
@@ -6396,19 +6396,19 @@ detections,hospital,RSV,RSV-A,Malta,MT,2026-W01,2026-01-04,total,9,count,0.81818
 detections,hospital,RSV,RSV-B,Malta,MT,2026-W01,2026-01-04,total,2,count,0.18181818181818182,11
 detections,hospital,RSV,RSV-A,Malta,MT,2026-W02,2026-01-11,total,11,count,0.7857142857142857,14
 detections,hospital,RSV,RSV-B,Malta,MT,2026-W02,2026-01-11,total,3,count,0.21428571428571427,14
-detections,hospital,RSV,RSV-A,Malta,MT,2026-W03,2026-01-18,total,13,count,0.65,20
-detections,hospital,RSV,RSV-B,Malta,MT,2026-W03,2026-01-18,total,6,count,0.3,20
-detections,hospital,RSV,untyped,Malta,MT,2026-W03,2026-01-18,total,1,count,0.05,20
+detections,hospital,RSV,RSV-A,Malta,MT,2026-W03,2026-01-18,total,13,count,0.6190476190476191,21
+detections,hospital,RSV,RSV-B,Malta,MT,2026-W03,2026-01-18,total,7,count,0.3333333333333333,21
+detections,hospital,RSV,untyped,Malta,MT,2026-W03,2026-01-18,total,1,count,0.047619047619047616,21
 detections,hospital,RSV,RSV-A,Malta,MT,2026-W04,2026-01-25,total,16,count,0.7619047619047619,21
 detections,hospital,RSV,RSV-B,Malta,MT,2026-W04,2026-01-25,total,5,count,0.23809523809523808,21
 detections,hospital,RSV,RSV-A,Malta,MT,2026-W05,2026-02-01,total,7,count,0.5833333333333334,12
 detections,hospital,RSV,RSV-B,Malta,MT,2026-W05,2026-02-01,total,5,count,0.4166666666666667,12
-detections,hospital,RSV,RSV-A,Malta,MT,2026-W06,2026-02-08,total,12,count,0.6666666666666666,18
-detections,hospital,RSV,RSV-B,Malta,MT,2026-W06,2026-02-08,total,6,count,0.3333333333333333,18
-detections,hospital,RSV,RSV-A,Malta,MT,2026-W07,2026-02-15,total,14,count,0.6666666666666666,21
-detections,hospital,RSV,RSV-B,Malta,MT,2026-W07,2026-02-15,total,7,count,0.3333333333333333,21
-detections,hospital,RSV,RSV-A,Malta,MT,2026-W08,2026-02-22,total,8,count,0.7272727272727273,11
-detections,hospital,RSV,RSV-B,Malta,MT,2026-W08,2026-02-22,total,3,count,0.2727272727272727,11
+detections,hospital,RSV,RSV-A,Malta,MT,2026-W06,2026-02-08,total,12,count,0.631578947368421,19
+detections,hospital,RSV,RSV-B,Malta,MT,2026-W06,2026-02-08,total,7,count,0.3684210526315789,19
+detections,hospital,RSV,RSV-A,Malta,MT,2026-W07,2026-02-15,total,14,count,0.6363636363636364,22
+detections,hospital,RSV,RSV-B,Malta,MT,2026-W07,2026-02-15,total,8,count,0.36363636363636365,22
+detections,hospital,RSV,RSV-A,Malta,MT,2026-W08,2026-02-22,total,8,count,0.6666666666666666,12
+detections,hospital,RSV,RSV-B,Malta,MT,2026-W08,2026-02-22,total,4,count,0.3333333333333333,12
 detections,hospital,RSV,RSV-A,Malta,MT,2026-W09,2026-03-01,total,6,count,0.5454545454545454,11
 detections,hospital,RSV,RSV-B,Malta,MT,2026-W09,2026-03-01,total,5,count,0.45454545454545453,11
 detections,hospital,RSV,RSV-A,Malta,MT,2026-W10,2026-03-08,total,4,count,0.6666666666666666,6
@@ -7261,33 +7261,33 @@ detections,primary care,Influenza,untyped,Austria,AT,2023-W49,2023-12-10,total,0
 detections,primary care,Influenza,A,Austria,AT,2023-W50,2023-12-17,total,21,count,1.0,21
 detections,primary care,Influenza,B,Austria,AT,2023-W50,2023-12-17,total,0,count,0.0,21
 detections,primary care,Influenza,untyped,Austria,AT,2023-W50,2023-12-17,total,0,count,0.0,21
-detections,primary care,Influenza,A,Austria,AT,2023-W51,2023-12-24,total,30,count,0.967741935483871,31
-detections,primary care,Influenza,B,Austria,AT,2023-W51,2023-12-24,total,1,count,0.03225806451612903,31
-detections,primary care,Influenza,untyped,Austria,AT,2023-W51,2023-12-24,total,0,count,0.0,31
-detections,primary care,Influenza,A,Austria,AT,2023-W52,2023-12-31,total,31,count,0.96875,32
-detections,primary care,Influenza,B,Austria,AT,2023-W52,2023-12-31,total,1,count,0.03125,32
-detections,primary care,Influenza,untyped,Austria,AT,2023-W52,2023-12-31,total,0,count,0.0,32
-detections,primary care,Influenza,A,Austria,AT,2024-W01,2024-01-07,total,39,count,0.975,40
-detections,primary care,Influenza,B,Austria,AT,2024-W01,2024-01-07,total,1,count,0.025,40
-detections,primary care,Influenza,untyped,Austria,AT,2024-W01,2024-01-07,total,0,count,0.0,40
-detections,primary care,Influenza,A,Austria,AT,2024-W02,2024-01-14,total,55,count,0.9482758620689655,58
-detections,primary care,Influenza,B,Austria,AT,2024-W02,2024-01-14,total,3,count,0.05172413793103448,58
-detections,primary care,Influenza,untyped,Austria,AT,2024-W02,2024-01-14,total,0,count,0.0,58
-detections,primary care,Influenza,A,Austria,AT,2024-W03,2024-01-21,total,74,count,0.961038961038961,77
-detections,primary care,Influenza,B,Austria,AT,2024-W03,2024-01-21,total,3,count,0.03896103896103896,77
-detections,primary care,Influenza,untyped,Austria,AT,2024-W03,2024-01-21,total,0,count,0.0,77
-detections,primary care,Influenza,A,Austria,AT,2024-W04,2024-01-28,total,94,count,0.9494949494949495,99
-detections,primary care,Influenza,B,Austria,AT,2024-W04,2024-01-28,total,5,count,0.050505050505050504,99
-detections,primary care,Influenza,untyped,Austria,AT,2024-W04,2024-01-28,total,0,count,0.0,99
-detections,primary care,Influenza,A,Austria,AT,2024-W05,2024-02-04,total,108,count,0.9642857142857143,112
-detections,primary care,Influenza,B,Austria,AT,2024-W05,2024-02-04,total,4,count,0.03571428571428571,112
-detections,primary care,Influenza,untyped,Austria,AT,2024-W05,2024-02-04,total,0,count,0.0,112
-detections,primary care,Influenza,A,Austria,AT,2024-W06,2024-02-11,total,109,count,0.9396551724137931,116
-detections,primary care,Influenza,B,Austria,AT,2024-W06,2024-02-11,total,7,count,0.0603448275862069,116
-detections,primary care,Influenza,untyped,Austria,AT,2024-W06,2024-02-11,total,0,count,0.0,116
-detections,primary care,Influenza,A,Austria,AT,2024-W07,2024-02-18,total,62,count,0.8732394366197183,71
-detections,primary care,Influenza,B,Austria,AT,2024-W07,2024-02-18,total,9,count,0.1267605633802817,71
-detections,primary care,Influenza,untyped,Austria,AT,2024-W07,2024-02-18,total,0,count,0.0,71
+detections,primary care,Influenza,A,Austria,AT,2023-W51,2023-12-24,total,30,count,0.9375,32
+detections,primary care,Influenza,B,Austria,AT,2023-W51,2023-12-24,total,2,count,0.0625,32
+detections,primary care,Influenza,untyped,Austria,AT,2023-W51,2023-12-24,total,0,count,0.0,32
+detections,primary care,Influenza,A,Austria,AT,2023-W52,2023-12-31,total,31,count,0.9393939393939394,33
+detections,primary care,Influenza,B,Austria,AT,2023-W52,2023-12-31,total,2,count,0.06060606060606061,33
+detections,primary care,Influenza,untyped,Austria,AT,2023-W52,2023-12-31,total,0,count,0.0,33
+detections,primary care,Influenza,A,Austria,AT,2024-W01,2024-01-07,total,39,count,0.9512195121951219,41
+detections,primary care,Influenza,B,Austria,AT,2024-W01,2024-01-07,total,2,count,0.04878048780487805,41
+detections,primary care,Influenza,untyped,Austria,AT,2024-W01,2024-01-07,total,0,count,0.0,41
+detections,primary care,Influenza,A,Austria,AT,2024-W02,2024-01-14,total,55,count,0.9166666666666666,60
+detections,primary care,Influenza,B,Austria,AT,2024-W02,2024-01-14,total,5,count,0.08333333333333333,60
+detections,primary care,Influenza,untyped,Austria,AT,2024-W02,2024-01-14,total,0,count,0.0,60
+detections,primary care,Influenza,A,Austria,AT,2024-W03,2024-01-21,total,74,count,0.925,80
+detections,primary care,Influenza,B,Austria,AT,2024-W03,2024-01-21,total,6,count,0.075,80
+detections,primary care,Influenza,untyped,Austria,AT,2024-W03,2024-01-21,total,0,count,0.0,80
+detections,primary care,Influenza,A,Austria,AT,2024-W04,2024-01-28,total,94,count,0.9306930693069307,101
+detections,primary care,Influenza,B,Austria,AT,2024-W04,2024-01-28,total,7,count,0.06930693069306931,101
+detections,primary care,Influenza,untyped,Austria,AT,2024-W04,2024-01-28,total,0,count,0.0,101
+detections,primary care,Influenza,A,Austria,AT,2024-W05,2024-02-04,total,108,count,0.9391304347826087,115
+detections,primary care,Influenza,B,Austria,AT,2024-W05,2024-02-04,total,7,count,0.06086956521739131,115
+detections,primary care,Influenza,untyped,Austria,AT,2024-W05,2024-02-04,total,0,count,0.0,115
+detections,primary care,Influenza,A,Austria,AT,2024-W06,2024-02-11,total,109,count,0.8934426229508197,122
+detections,primary care,Influenza,B,Austria,AT,2024-W06,2024-02-11,total,13,count,0.10655737704918032,122
+detections,primary care,Influenza,untyped,Austria,AT,2024-W06,2024-02-11,total,0,count,0.0,122
+detections,primary care,Influenza,A,Austria,AT,2024-W07,2024-02-18,total,62,count,0.7848101265822784,79
+detections,primary care,Influenza,B,Austria,AT,2024-W07,2024-02-18,total,17,count,0.21518987341772153,79
+detections,primary care,Influenza,untyped,Austria,AT,2024-W07,2024-02-18,total,0,count,0.0,79
 detections,primary care,Influenza,A,Austria,AT,2024-W08,2024-02-25,total,43,count,0.7962962962962963,54
 detections,primary care,Influenza,B,Austria,AT,2024-W08,2024-02-25,total,11,count,0.2037037037037037,54
 detections,primary care,Influenza,untyped,Austria,AT,2024-W08,2024-02-25,total,0,count,0.0,54
@@ -10774,8 +10774,8 @@ detections,primary care,Influenza,A,Denmark,DK,2026-W48,2026-11-29,total,10,coun
 detections,primary care,Influenza,B,Denmark,DK,2026-W48,2026-11-29,total,2,count,0.16666666666666666,12
 detections,primary care,Influenza,A,Denmark,DK,2026-W49,2026-12-06,total,27,count,0.8709677419354839,31
 detections,primary care,Influenza,B,Denmark,DK,2026-W49,2026-12-06,total,4,count,0.12903225806451613,31
-detections,primary care,Influenza,A,Denmark,DK,2026-W50,2026-12-13,total,27,count,0.7714285714285715,35
-detections,primary care,Influenza,B,Denmark,DK,2026-W50,2026-12-13,total,8,count,0.22857142857142856,35
+detections,primary care,Influenza,A,Denmark,DK,2026-W50,2026-12-13,total,44,count,0.8148148148148148,54
+detections,primary care,Influenza,B,Denmark,DK,2026-W50,2026-12-13,total,10,count,0.18518518518518517,54
 detections,primary care,Influenza,A,Denmark,DK,2026-W51,2026-12-20,total,40,count,0.9302325581395349,43
 detections,primary care,Influenza,B,Denmark,DK,2026-W51,2026-12-20,total,3,count,0.06976744186046512,43
 detections,primary care,Influenza,A,EU/EEA,EU,2014-W26,2014-06-29,total,1,count,1.0,1
@@ -13940,12 +13940,12 @@ detections,primary care,Influenza,A,France,FR,2026-W45,2026-11-08,total,16,count
 detections,primary care,Influenza,B,France,FR,2026-W45,2026-11-08,total,0,count,0.0,16
 detections,primary care,Influenza,A,France,FR,2026-W46,2026-11-15,total,15,count,0.9375,16
 detections,primary care,Influenza,B,France,FR,2026-W46,2026-11-15,total,1,count,0.0625,16
-detections,primary care,Influenza,A,France,FR,2026-W47,2026-11-22,total,37,count,1.0,37
-detections,primary care,Influenza,B,France,FR,2026-W47,2026-11-22,total,0,count,0.0,37
+detections,primary care,Influenza,A,France,FR,2026-W47,2026-11-22,total,38,count,1.0,38
+detections,primary care,Influenza,B,France,FR,2026-W47,2026-11-22,total,0,count,0.0,38
 detections,primary care,Influenza,A,France,FR,2026-W48,2026-11-29,total,38,count,1.0,38
 detections,primary care,Influenza,B,France,FR,2026-W48,2026-11-29,total,0,count,0.0,38
-detections,primary care,Influenza,A,France,FR,2026-W49,2026-12-06,total,41,count,1.0,41
-detections,primary care,Influenza,B,France,FR,2026-W49,2026-12-06,total,0,count,0.0,41
+detections,primary care,Influenza,A,France,FR,2026-W49,2026-12-06,total,47,count,1.0,47
+detections,primary care,Influenza,B,France,FR,2026-W49,2026-12-06,total,0,count,0.0,47
 detections,primary care,Influenza,A,France,FR,2026-W50,2026-12-13,total,83,count,0.9764705882352941,85
 detections,primary care,Influenza,B,France,FR,2026-W50,2026-12-13,total,2,count,0.023529411764705882,85
 detections,primary care,Influenza,A,France,FR,2026-W51,2026-12-20,total,73,count,1.0,73
@@ -16583,12 +16583,12 @@ detections,primary care,Influenza,A,Ireland,IE,2026-W46,2026-11-15,total,15,coun
 detections,primary care,Influenza,B,Ireland,IE,2026-W46,2026-11-15,total,0,count,0.0,15
 detections,primary care,Influenza,A,Ireland,IE,2026-W47,2026-11-22,total,31,count,1.0,31
 detections,primary care,Influenza,B,Ireland,IE,2026-W47,2026-11-22,total,0,count,0.0,31
-detections,primary care,Influenza,A,Ireland,IE,2026-W48,2026-11-29,total,44,count,0.9777777777777777,45
-detections,primary care,Influenza,B,Ireland,IE,2026-W48,2026-11-29,total,1,count,0.022222222222222223,45
-detections,primary care,Influenza,A,Ireland,IE,2026-W49,2026-12-06,total,47,count,0.94,50
-detections,primary care,Influenza,B,Ireland,IE,2026-W49,2026-12-06,total,3,count,0.06,50
-detections,primary care,Influenza,A,Ireland,IE,2026-W50,2026-12-13,total,27,count,0.8709677419354839,31
-detections,primary care,Influenza,B,Ireland,IE,2026-W50,2026-12-13,total,4,count,0.12903225806451613,31
+detections,primary care,Influenza,A,Ireland,IE,2026-W48,2026-11-29,total,46,count,0.9787234042553191,47
+detections,primary care,Influenza,B,Ireland,IE,2026-W48,2026-11-29,total,1,count,0.02127659574468085,47
+detections,primary care,Influenza,A,Ireland,IE,2026-W49,2026-12-06,total,50,count,0.9433962264150944,53
+detections,primary care,Influenza,B,Ireland,IE,2026-W49,2026-12-06,total,3,count,0.05660377358490566,53
+detections,primary care,Influenza,A,Ireland,IE,2026-W50,2026-12-13,total,54,count,0.9152542372881356,59
+detections,primary care,Influenza,B,Ireland,IE,2026-W50,2026-12-13,total,5,count,0.0847457627118644,59
 detections,primary care,Influenza,A,Ireland,IE,2026-W51,2026-12-20,total,30,count,1.0,30
 detections,primary care,Influenza,B,Ireland,IE,2026-W51,2026-12-20,total,0,count,0.0,30
 detections,primary care,Influenza,A,Italy,IT,2014-W47,2014-11-23,total,1,count,1.0,1
@@ -16995,10 +16995,10 @@ detections,primary care,Influenza,A,Italy,IT,2026-W47,2026-11-22,total,15,count,
 detections,primary care,Influenza,B,Italy,IT,2026-W47,2026-11-22,total,1,count,0.0625,16
 detections,primary care,Influenza,A,Italy,IT,2026-W48,2026-11-29,total,31,count,0.96875,32
 detections,primary care,Influenza,B,Italy,IT,2026-W48,2026-11-29,total,1,count,0.03125,32
-detections,primary care,Influenza,A,Italy,IT,2026-W49,2026-12-06,total,43,count,0.8958333333333334,48
-detections,primary care,Influenza,B,Italy,IT,2026-W49,2026-12-06,total,5,count,0.10416666666666667,48
-detections,primary care,Influenza,A,Italy,IT,2026-W50,2026-12-13,total,31,count,0.9117647058823529,34
-detections,primary care,Influenza,B,Italy,IT,2026-W50,2026-12-13,total,3,count,0.08823529411764706,34
+detections,primary care,Influenza,A,Italy,IT,2026-W49,2026-12-06,total,46,count,0.9019607843137255,51
+detections,primary care,Influenza,B,Italy,IT,2026-W49,2026-12-06,total,5,count,0.09803921568627451,51
+detections,primary care,Influenza,A,Italy,IT,2026-W50,2026-12-13,total,55,count,0.9322033898305084,59
+detections,primary care,Influenza,B,Italy,IT,2026-W50,2026-12-13,total,4,count,0.06779661016949153,59
 detections,primary care,Influenza,A,Italy,IT,2026-W51,2026-12-20,total,57,count,0.8769230769230769,65
 detections,primary care,Influenza,B,Italy,IT,2026-W51,2026-12-20,total,8,count,0.12307692307692308,65
 detections,primary care,Influenza,A,Latvia,LV,2014-W52,2014-12-28,total,1,count,1.0,1
@@ -18731,9 +18731,9 @@ detections,primary care,Influenza,A,Netherlands,NL,2026-W46,2026-11-15,total,3,c
 detections,primary care,Influenza,A,Netherlands,NL,2026-W47,2026-11-22,total,7,count,0.7,10
 detections,primary care,Influenza,B,Netherlands,NL,2026-W47,2026-11-22,total,3,count,0.3,10
 detections,primary care,Influenza,A,Netherlands,NL,2026-W48,2026-11-29,total,5,count,1.0,5
-detections,primary care,Influenza,A,Netherlands,NL,2026-W49,2026-12-06,total,28,count,1.0,28
-detections,primary care,Influenza,A,Netherlands,NL,2026-W50,2026-12-13,total,17,count,0.9444444444444444,18
-detections,primary care,Influenza,B,Netherlands,NL,2026-W50,2026-12-13,total,1,count,0.05555555555555555,18
+detections,primary care,Influenza,A,Netherlands,NL,2026-W49,2026-12-06,total,29,count,1.0,29
+detections,primary care,Influenza,A,Netherlands,NL,2026-W50,2026-12-13,total,19,count,0.95,20
+detections,primary care,Influenza,B,Netherlands,NL,2026-W50,2026-12-13,total,1,count,0.05,20
 detections,primary care,Influenza,A,Netherlands,NL,2026-W51,2026-12-20,total,11,count,0.8461538461538461,13
 detections,primary care,Influenza,B,Netherlands,NL,2026-W51,2026-12-20,total,2,count,0.15384615384615385,13
 detections,primary care,Influenza,A,Norway,NO,2014-W46,2014-11-16,total,2,count,1.0,2
@@ -19533,12 +19533,12 @@ detections,primary care,Influenza,A,Norway,NO,2026-W46,2026-11-15,total,6,count,
 detections,primary care,Influenza,B,Norway,NO,2026-W46,2026-11-15,total,0,count,0.0,6
 detections,primary care,Influenza,A,Norway,NO,2026-W47,2026-11-22,total,2,count,1.0,2
 detections,primary care,Influenza,B,Norway,NO,2026-W47,2026-11-22,total,0,count,0.0,2
-detections,primary care,Influenza,A,Norway,NO,2026-W48,2026-11-29,total,8,count,1.0,8
-detections,primary care,Influenza,B,Norway,NO,2026-W48,2026-11-29,total,0,count,0.0,8
+detections,primary care,Influenza,A,Norway,NO,2026-W48,2026-11-29,total,9,count,1.0,9
+detections,primary care,Influenza,B,Norway,NO,2026-W48,2026-11-29,total,0,count,0.0,9
 detections,primary care,Influenza,A,Norway,NO,2026-W49,2026-12-06,total,10,count,1.0,10
 detections,primary care,Influenza,B,Norway,NO,2026-W49,2026-12-06,total,0,count,0.0,10
-detections,primary care,Influenza,A,Norway,NO,2026-W50,2026-12-13,total,9,count,1.0,9
-detections,primary care,Influenza,B,Norway,NO,2026-W50,2026-12-13,total,0,count,0.0,9
+detections,primary care,Influenza,A,Norway,NO,2026-W50,2026-12-13,total,10,count,1.0,10
+detections,primary care,Influenza,B,Norway,NO,2026-W50,2026-12-13,total,0,count,0.0,10
 detections,primary care,Influenza,A,Norway,NO,2026-W51,2026-12-20,total,10,count,0.9090909090909091,11
 detections,primary care,Influenza,B,Norway,NO,2026-W51,2026-12-20,total,1,count,0.09090909090909091,11
 detections,primary care,Influenza,A,Poland,PL,2015-W03,2015-01-18,total,2,count,1.0,2
@@ -20950,8 +20950,8 @@ detections,primary care,Influenza,A,Portugal,PT,2026-W48,2026-11-29,total,0,coun
 detections,primary care,Influenza,B,Portugal,PT,2026-W48,2026-11-29,total,0,count,,0
 detections,primary care,Influenza,A,Portugal,PT,2026-W49,2026-12-06,total,0,count,,0
 detections,primary care,Influenza,B,Portugal,PT,2026-W49,2026-12-06,total,0,count,,0
-detections,primary care,Influenza,A,Portugal,PT,2026-W50,2026-12-13,total,0,count,,0
-detections,primary care,Influenza,B,Portugal,PT,2026-W50,2026-12-13,total,0,count,,0
+detections,primary care,Influenza,A,Portugal,PT,2026-W50,2026-12-13,total,1,count,1.0,1
+detections,primary care,Influenza,B,Portugal,PT,2026-W50,2026-12-13,total,0,count,0.0,1
 detections,primary care,Influenza,A,Portugal,PT,2026-W51,2026-12-20,total,1,count,1.0,1
 detections,primary care,Influenza,B,Portugal,PT,2026-W51,2026-12-20,total,0,count,0.0,1
 detections,primary care,Influenza,B,Romania,RO,2014-W51,2014-12-21,total,1,count,1.0,1
@@ -23148,9 +23148,9 @@ detections,primary care,Influenza,untyped,Spain,ES,2026-W42,2026-10-18,total,2,c
 detections,primary care,Influenza,A,Spain,ES,2026-W43,2026-10-25,total,23,count,0.8214285714285714,28
 detections,primary care,Influenza,B,Spain,ES,2026-W43,2026-10-25,total,5,count,0.17857142857142858,28
 detections,primary care,Influenza,untyped,Spain,ES,2026-W43,2026-10-25,total,0,count,0.0,28
-detections,primary care,Influenza,A,Spain,ES,2026-W44,2026-11-01,total,39,count,0.8125,48
-detections,primary care,Influenza,B,Spain,ES,2026-W44,2026-11-01,total,7,count,0.14583333333333334,48
-detections,primary care,Influenza,untyped,Spain,ES,2026-W44,2026-11-01,total,2,count,0.041666666666666664,48
+detections,primary care,Influenza,A,Spain,ES,2026-W44,2026-11-01,total,40,count,0.8163265306122449,49
+detections,primary care,Influenza,B,Spain,ES,2026-W44,2026-11-01,total,7,count,0.14285714285714285,49
+detections,primary care,Influenza,untyped,Spain,ES,2026-W44,2026-11-01,total,2,count,0.04081632653061224,49
 detections,primary care,Influenza,A,Spain,ES,2026-W45,2026-11-08,total,33,count,0.9428571428571428,35
 detections,primary care,Influenza,B,Spain,ES,2026-W45,2026-11-08,total,2,count,0.05714285714285714,35
 detections,primary care,Influenza,untyped,Spain,ES,2026-W45,2026-11-08,total,0,count,0.0,35
@@ -23160,15 +23160,15 @@ detections,primary care,Influenza,untyped,Spain,ES,2026-W46,2026-11-15,total,9,c
 detections,primary care,Influenza,A,Spain,ES,2026-W47,2026-11-22,total,61,count,0.8714285714285714,70
 detections,primary care,Influenza,B,Spain,ES,2026-W47,2026-11-22,total,7,count,0.1,70
 detections,primary care,Influenza,untyped,Spain,ES,2026-W47,2026-11-22,total,2,count,0.02857142857142857,70
-detections,primary care,Influenza,A,Spain,ES,2026-W48,2026-11-29,total,57,count,0.9193548387096774,62
-detections,primary care,Influenza,B,Spain,ES,2026-W48,2026-11-29,total,2,count,0.03225806451612903,62
-detections,primary care,Influenza,untyped,Spain,ES,2026-W48,2026-11-29,total,3,count,0.04838709677419355,62
-detections,primary care,Influenza,A,Spain,ES,2026-W49,2026-12-06,total,100,count,0.819672131147541,122
-detections,primary care,Influenza,B,Spain,ES,2026-W49,2026-12-06,total,9,count,0.07377049180327869,122
-detections,primary care,Influenza,untyped,Spain,ES,2026-W49,2026-12-06,total,13,count,0.10655737704918032,122
-detections,primary care,Influenza,A,Spain,ES,2026-W50,2026-12-13,total,58,count,0.9206349206349206,63
-detections,primary care,Influenza,B,Spain,ES,2026-W50,2026-12-13,total,5,count,0.07936507936507936,63
-detections,primary care,Influenza,untyped,Spain,ES,2026-W50,2026-12-13,total,0,count,0.0,63
+detections,primary care,Influenza,A,Spain,ES,2026-W48,2026-11-29,total,63,count,0.9264705882352942,68
+detections,primary care,Influenza,B,Spain,ES,2026-W48,2026-11-29,total,2,count,0.029411764705882353,68
+detections,primary care,Influenza,untyped,Spain,ES,2026-W48,2026-11-29,total,3,count,0.04411764705882353,68
+detections,primary care,Influenza,A,Spain,ES,2026-W49,2026-12-06,total,106,count,0.828125,128
+detections,primary care,Influenza,B,Spain,ES,2026-W49,2026-12-06,total,9,count,0.0703125,128
+detections,primary care,Influenza,untyped,Spain,ES,2026-W49,2026-12-06,total,13,count,0.1015625,128
+detections,primary care,Influenza,A,Spain,ES,2026-W50,2026-12-13,total,92,count,0.9108910891089109,101
+detections,primary care,Influenza,B,Spain,ES,2026-W50,2026-12-13,total,5,count,0.04950495049504951,101
+detections,primary care,Influenza,untyped,Spain,ES,2026-W50,2026-12-13,total,4,count,0.039603960396039604,101
 detections,primary care,Influenza,A,Spain,ES,2026-W51,2026-12-20,total,227,count,0.9380165289256198,242
 detections,primary care,Influenza,B,Spain,ES,2026-W51,2026-12-20,total,13,count,0.05371900826446281,242
 detections,primary care,Influenza,untyped,Spain,ES,2026-W51,2026-12-20,total,2,count,0.008264462809917356,242
@@ -26894,9 +26894,9 @@ detections,primary care,RSV,untyped,France,FR,2026-W47,2026-11-22,total,3,count,
 detections,primary care,RSV,RSV-A,France,FR,2026-W48,2026-11-29,total,5,count,0.3125,16
 detections,primary care,RSV,RSV-B,France,FR,2026-W48,2026-11-29,total,10,count,0.625,16
 detections,primary care,RSV,untyped,France,FR,2026-W48,2026-11-29,total,1,count,0.0625,16
-detections,primary care,RSV,RSV-A,France,FR,2026-W49,2026-12-06,total,1,count,0.1,10
-detections,primary care,RSV,RSV-B,France,FR,2026-W49,2026-12-06,total,8,count,0.8,10
-detections,primary care,RSV,untyped,France,FR,2026-W49,2026-12-06,total,1,count,0.1,10
+detections,primary care,RSV,RSV-A,France,FR,2026-W49,2026-12-06,total,1,count,0.07142857142857142,14
+detections,primary care,RSV,RSV-B,France,FR,2026-W49,2026-12-06,total,9,count,0.6428571428571429,14
+detections,primary care,RSV,untyped,France,FR,2026-W49,2026-12-06,total,4,count,0.2857142857142857,14
 detections,primary care,RSV,RSV-A,France,FR,2026-W50,2026-12-13,total,1,count,0.05263157894736842,19
 detections,primary care,RSV,RSV-B,France,FR,2026-W50,2026-12-13,total,10,count,0.5263157894736842,19
 detections,primary care,RSV,untyped,France,FR,2026-W50,2026-12-13,total,8,count,0.42105263157894735,19
@@ -28267,9 +28267,9 @@ detections,primary care,RSV,untyped,Ireland,IE,2026-W48,2026-11-29,total,0,count
 detections,primary care,RSV,RSV-A,Ireland,IE,2026-W49,2026-12-06,total,5,count,0.5,10
 detections,primary care,RSV,RSV-B,Ireland,IE,2026-W49,2026-12-06,total,5,count,0.5,10
 detections,primary care,RSV,untyped,Ireland,IE,2026-W49,2026-12-06,total,0,count,0.0,10
-detections,primary care,RSV,RSV-A,Ireland,IE,2026-W50,2026-12-13,total,9,count,0.5625,16
-detections,primary care,RSV,RSV-B,Ireland,IE,2026-W50,2026-12-13,total,7,count,0.4375,16
-detections,primary care,RSV,untyped,Ireland,IE,2026-W50,2026-12-13,total,0,count,0.0,16
+detections,primary care,RSV,RSV-A,Ireland,IE,2026-W50,2026-12-13,total,11,count,0.5,22
+detections,primary care,RSV,RSV-B,Ireland,IE,2026-W50,2026-12-13,total,11,count,0.5,22
+detections,primary care,RSV,untyped,Ireland,IE,2026-W50,2026-12-13,total,0,count,0.0,22
 detections,primary care,RSV,RSV-A,Ireland,IE,2026-W51,2026-12-20,total,4,count,0.3076923076923077,13
 detections,primary care,RSV,RSV-B,Ireland,IE,2026-W51,2026-12-20,total,9,count,0.6923076923076923,13
 detections,primary care,RSV,untyped,Ireland,IE,2026-W51,2026-12-20,total,0,count,0.0,13
@@ -29313,7 +29313,7 @@ detections,primary care,RSV,RSV-A,Netherlands,NL,2026-W48,2026-11-29,total,1,cou
 detections,primary care,RSV,RSV-B,Netherlands,NL,2026-W48,2026-11-29,total,2,count,0.6666666666666666,3
 detections,primary care,RSV,RSV-A,Netherlands,NL,2026-W49,2026-12-06,total,2,count,0.6666666666666666,3
 detections,primary care,RSV,RSV-B,Netherlands,NL,2026-W49,2026-12-06,total,1,count,0.3333333333333333,3
-detections,primary care,RSV,RSV-B,Netherlands,NL,2026-W50,2026-12-13,total,7,count,1.0,7
+detections,primary care,RSV,RSV-B,Netherlands,NL,2026-W50,2026-12-13,total,8,count,1.0,8
 detections,primary care,RSV,RSV-B,Netherlands,NL,2026-W51,2026-12-20,total,2,count,1.0,2
 detections,primary care,RSV,untyped,Norway,NO,2022-W40,2022-10-09,total,0,count,,0
 detections,primary care,RSV,untyped,Norway,NO,2022-W41,2022-10-16,total,0,count,,0
@@ -30452,12 +30452,12 @@ detections,primary care,RSV,untyped,Portugal,PT,2026-W47,2026-11-22,total,0,coun
 detections,primary care,RSV,RSV-A,Portugal,PT,2026-W48,2026-11-29,total,0,count,,0
 detections,primary care,RSV,RSV-B,Portugal,PT,2026-W48,2026-11-29,total,0,count,,0
 detections,primary care,RSV,untyped,Portugal,PT,2026-W48,2026-11-29,total,0,count,,0
-detections,primary care,RSV,RSV-A,Portugal,PT,2026-W49,2026-12-06,total,1,count,0.3333333333333333,3
-detections,primary care,RSV,RSV-B,Portugal,PT,2026-W49,2026-12-06,total,2,count,0.6666666666666666,3
-detections,primary care,RSV,untyped,Portugal,PT,2026-W49,2026-12-06,total,0,count,0.0,3
-detections,primary care,RSV,RSV-A,Portugal,PT,2026-W50,2026-12-13,total,0,count,,0
-detections,primary care,RSV,RSV-B,Portugal,PT,2026-W50,2026-12-13,total,0,count,,0
-detections,primary care,RSV,untyped,Portugal,PT,2026-W50,2026-12-13,total,0,count,,0
+detections,primary care,RSV,RSV-A,Portugal,PT,2026-W49,2026-12-06,total,2,count,0.3333333333333333,6
+detections,primary care,RSV,RSV-B,Portugal,PT,2026-W49,2026-12-06,total,4,count,0.6666666666666666,6
+detections,primary care,RSV,untyped,Portugal,PT,2026-W49,2026-12-06,total,0,count,0.0,6
+detections,primary care,RSV,RSV-A,Portugal,PT,2026-W50,2026-12-13,total,0,count,0.0,2
+detections,primary care,RSV,RSV-B,Portugal,PT,2026-W50,2026-12-13,total,2,count,1.0,2
+detections,primary care,RSV,untyped,Portugal,PT,2026-W50,2026-12-13,total,0,count,0.0,2
 detections,primary care,RSV,RSV-A,Portugal,PT,2026-W51,2026-12-20,total,0,count,0.0,1
 detections,primary care,RSV,RSV-B,Portugal,PT,2026-W51,2026-12-20,total,1,count,1.0,1
 detections,primary care,RSV,untyped,Portugal,PT,2026-W51,2026-12-20,total,0,count,0.0,1
@@ -31387,16 +31387,16 @@ detections,primary care,RSV,untyped,Spain,ES,2026-W37,2026-09-13,total,0,count,,
 detections,primary care,RSV,untyped,Spain,ES,2026-W38,2026-09-20,total,0,count,,0
 detections,primary care,RSV,untyped,Spain,ES,2026-W39,2026-09-27,total,1,count,1.0,1
 detections,primary care,RSV,untyped,Spain,ES,2026-W40,2026-10-04,total,0,count,,0
-detections,primary care,RSV,untyped,Spain,ES,2026-W41,2026-10-11,total,4,count,1.0,4
+detections,primary care,RSV,untyped,Spain,ES,2026-W41,2026-10-11,total,3,count,1.0,3
 detections,primary care,RSV,untyped,Spain,ES,2026-W42,2026-10-18,total,3,count,1.0,3
 detections,primary care,RSV,untyped,Spain,ES,2026-W43,2026-10-25,total,5,count,1.0,5
 detections,primary care,RSV,untyped,Spain,ES,2026-W44,2026-11-01,total,3,count,1.0,3
 detections,primary care,RSV,untyped,Spain,ES,2026-W45,2026-11-08,total,15,count,1.0,15
 detections,primary care,RSV,untyped,Spain,ES,2026-W46,2026-11-15,total,10,count,1.0,10
 detections,primary care,RSV,untyped,Spain,ES,2026-W47,2026-11-22,total,16,count,1.0,16
-detections,primary care,RSV,untyped,Spain,ES,2026-W48,2026-11-29,total,24,count,1.0,24
-detections,primary care,RSV,untyped,Spain,ES,2026-W49,2026-12-06,total,41,count,1.0,41
-detections,primary care,RSV,untyped,Spain,ES,2026-W50,2026-12-13,total,21,count,1.0,21
+detections,primary care,RSV,untyped,Spain,ES,2026-W48,2026-11-29,total,26,count,1.0,26
+detections,primary care,RSV,untyped,Spain,ES,2026-W49,2026-12-06,total,43,count,1.0,43
+detections,primary care,RSV,untyped,Spain,ES,2026-W50,2026-12-13,total,34,count,1.0,34
 detections,primary care,RSV,untyped,Spain,ES,2026-W51,2026-12-20,total,61,count,1.0,61
 detections,primary care,RSV,RSV-A,Sweden,SE,2024-W40,2024-10-06,total,0,count,,0
 detections,primary care,RSV,RSV-B,Sweden,SE,2024-W40,2024-10-06,total,0,count,,0

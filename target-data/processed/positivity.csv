@@ -153,15 +153,15 @@ AT,Austria,Influenza,primary care,2023/24,8,2023-W47,2023-11-26,2.4,207,5
 AT,Austria,Influenza,primary care,2023/24,9,2023-W48,2023-12-03,2.7,258,7
 AT,Austria,Influenza,primary care,2023/24,10,2023-W49,2023-12-10,8.6,222,19
 AT,Austria,Influenza,primary care,2023/24,11,2023-W50,2023-12-17,7.3,289,21
-AT,Austria,Influenza,primary care,2023/24,12,2023-W51,2023-12-24,9.3,334,31
-AT,Austria,Influenza,primary care,2023/24,13,2023-W52,2023-12-31,25.4,126,32
-AT,Austria,Influenza,primary care,2023/24,14,2024-W01,2024-01-07,17.3,231,40
-AT,Austria,Influenza,primary care,2023/24,15,2024-W02,2024-01-14,18.8,309,58
-AT,Austria,Influenza,primary care,2023/24,16,2024-W03,2024-01-21,25.6,301,77
-AT,Austria,Influenza,primary care,2023/24,17,2024-W04,2024-01-28,30.8,321,99
-AT,Austria,Influenza,primary care,2023/24,18,2024-W05,2024-02-04,33.9,330,112
-AT,Austria,Influenza,primary care,2023/24,19,2024-W06,2024-02-11,34.0,341,116
-AT,Austria,Influenza,primary care,2023/24,20,2024-W07,2024-02-18,24.1,294,71
+AT,Austria,Influenza,primary care,2023/24,12,2023-W51,2023-12-24,9.6,334,32
+AT,Austria,Influenza,primary care,2023/24,13,2023-W52,2023-12-31,26.2,126,33
+AT,Austria,Influenza,primary care,2023/24,14,2024-W01,2024-01-07,17.7,231,41
+AT,Austria,Influenza,primary care,2023/24,15,2024-W02,2024-01-14,19.4,309,60
+AT,Austria,Influenza,primary care,2023/24,16,2024-W03,2024-01-21,26.6,301,80
+AT,Austria,Influenza,primary care,2023/24,17,2024-W04,2024-01-28,31.5,321,101
+AT,Austria,Influenza,primary care,2023/24,18,2024-W05,2024-02-04,34.8,330,115
+AT,Austria,Influenza,primary care,2023/24,19,2024-W06,2024-02-11,35.8,341,122
+AT,Austria,Influenza,primary care,2023/24,20,2024-W07,2024-02-18,26.9,294,79
 AT,Austria,Influenza,primary care,2023/24,21,2024-W08,2024-02-25,26.2,206,54
 AT,Austria,Influenza,primary care,2023/24,22,2024-W09,2024-03-03,13.5,171,23
 AT,Austria,Influenza,primary care,2023/24,23,2024-W10,2024-03-10,13.3,158,21
@@ -1240,8 +1240,8 @@ BE,Belgium,Influenza,primary care,2026/27,6,2026-W45,2026-11-08,22.2,9,2
 BE,Belgium,Influenza,primary care,2026/27,7,2026-W46,2026-11-15,0.0,1,0
 BE,Belgium,Influenza,primary care,2026/27,8,2026-W47,2026-11-22,100.0,1,1
 BE,Belgium,Influenza,primary care,2026/27,9,2026-W48,2026-11-29,25.0,4,1
-BE,Belgium,Influenza,primary care,2026/27,10,2026-W49,2026-12-06,33.3,3,1
-BE,Belgium,Influenza,primary care,2026/27,11,2026-W50,2026-12-13,50.0,2,1
+BE,Belgium,Influenza,primary care,2026/27,10,2026-W49,2026-12-06,66.7,3,2
+BE,Belgium,Influenza,primary care,2026/27,11,2026-W50,2026-12-13,25.0,4,1
 BE,Belgium,Influenza,primary care,2026/27,12,2026-W51,2026-12-20,0.0,3,0
 BE,Belgium,RSV,hospital,2020/21,17,2021-W03,2021-01-24,0.0,3,0
 BE,Belgium,RSV,hospital,2020/21,18,2021-W04,2021-01-31,7.1,14,1
@@ -2382,7 +2382,7 @@ BE,Belgium,SARS-CoV-2,primary care,2026/27,7,2026-W46,2026-11-15,0.0,1,0
 BE,Belgium,SARS-CoV-2,primary care,2026/27,8,2026-W47,2026-11-22,0.0,1,0
 BE,Belgium,SARS-CoV-2,primary care,2026/27,9,2026-W48,2026-11-29,25.0,4,1
 BE,Belgium,SARS-CoV-2,primary care,2026/27,10,2026-W49,2026-12-06,33.3,3,1
-BE,Belgium,SARS-CoV-2,primary care,2026/27,11,2026-W50,2026-12-13,0.0,2,0
+BE,Belgium,SARS-CoV-2,primary care,2026/27,11,2026-W50,2026-12-13,0.0,4,0
 BE,Belgium,SARS-CoV-2,primary care,2026/27,12,2026-W51,2026-12-20,66.7,3,2
 BG,Bulgaria,Influenza,hospital,2024/25,14,2025-W01,2025-01-05,75.0,4,3
 BG,Bulgaria,Influenza,hospital,2024/25,15,2025-W02,2025-01-12,68.4,19,13
@@ -7162,7 +7162,7 @@ DK,Denmark,Influenza,primary care,2026/27,7,2026-W46,2026-11-15,6.7,149,10
 DK,Denmark,Influenza,primary care,2026/27,8,2026-W47,2026-11-22,6.6,167,11
 DK,Denmark,Influenza,primary care,2026/27,9,2026-W48,2026-11-29,7.6,158,12
 DK,Denmark,Influenza,primary care,2026/27,10,2026-W49,2026-12-06,17.0,182,31
-DK,Denmark,Influenza,primary care,2026/27,11,2026-W50,2026-12-13,19.7,178,35
+DK,Denmark,Influenza,primary care,2026/27,11,2026-W50,2026-12-13,22.0,246,54
 DK,Denmark,Influenza,primary care,2026/27,12,2026-W51,2026-12-20,22.6,190,43
 DK,Denmark,RSV,hospital,,,2024-W21,2024-05-26,0.0,174,0
 DK,Denmark,RSV,hospital,,,2024-W22,2024-06-02,0.6,177,1
@@ -7632,7 +7632,7 @@ DK,Denmark,RSV,primary care,2026/27,7,2026-W46,2026-11-15,1.3,149,2
 DK,Denmark,RSV,primary care,2026/27,8,2026-W47,2026-11-22,0.6,167,1
 DK,Denmark,RSV,primary care,2026/27,9,2026-W48,2026-11-29,1.9,158,3
 DK,Denmark,RSV,primary care,2026/27,10,2026-W49,2026-12-06,1.1,182,2
-DK,Denmark,RSV,primary care,2026/27,11,2026-W50,2026-12-13,1.1,177,2
+DK,Denmark,RSV,primary care,2026/27,11,2026-W50,2026-12-13,0.8,245,2
 DK,Denmark,RSV,primary care,2026/27,12,2026-W51,2026-12-20,2.1,190,4
 DK,Denmark,SARS-CoV-2,hospital,,,2024-W21,2024-05-26,4.1,293,12
 DK,Denmark,SARS-CoV-2,hospital,,,2024-W22,2024-06-02,3.3,272,9
@@ -8077,7 +8077,7 @@ DK,Denmark,SARS-CoV-2,primary care,2026/27,7,2026-W46,2026-11-15,6.7,149,10
 DK,Denmark,SARS-CoV-2,primary care,2026/27,8,2026-W47,2026-11-22,5.4,167,9
 DK,Denmark,SARS-CoV-2,primary care,2026/27,9,2026-W48,2026-11-29,3.8,158,6
 DK,Denmark,SARS-CoV-2,primary care,2026/27,10,2026-W49,2026-12-06,7.7,182,14
-DK,Denmark,SARS-CoV-2,primary care,2026/27,11,2026-W50,2026-12-13,9.0,177,16
+DK,Denmark,SARS-CoV-2,primary care,2026/27,11,2026-W50,2026-12-13,9.4,245,23
 DK,Denmark,SARS-CoV-2,primary care,2026/27,12,2026-W51,2026-12-20,10.0,190,19
 EE,Estonia,Influenza,hospital,2020/21,1,2020-W40,2020-10-04,0.0,25,0
 EE,Estonia,Influenza,hospital,2020/21,2,2020-W41,2020-10-11,0.0,23,0
@@ -8387,22 +8387,22 @@ EE,Estonia,Influenza,hospital,,,2026-W31,2026-08-02,1.4,71,1
 EE,Estonia,Influenza,hospital,,,2026-W32,2026-08-09,0.0,79,0
 EE,Estonia,Influenza,hospital,,,2026-W33,2026-08-16,1.2,82,1
 EE,Estonia,Influenza,hospital,,,2026-W34,2026-08-23,1.4,71,1
-EE,Estonia,Influenza,hospital,,,2026-W35,2026-08-30,1.4,72,1
+EE,Estonia,Influenza,hospital,,,2026-W35,2026-08-30,1.4,73,1
 EE,Estonia,Influenza,hospital,,,2026-W36,2026-09-06,2.5,79,2
 EE,Estonia,Influenza,hospital,,,2026-W37,2026-09-13,1.0,101,1
 EE,Estonia,Influenza,hospital,,,2026-W38,2026-09-20,1.0,101,1
-EE,Estonia,Influenza,hospital,,,2026-W39,2026-09-27,1.6,125,2
+EE,Estonia,Influenza,hospital,,,2026-W39,2026-09-27,1.6,127,2
 EE,Estonia,Influenza,hospital,2026/27,1,2026-W40,2026-10-04,2.0,151,3
-EE,Estonia,Influenza,hospital,2026/27,2,2026-W41,2026-10-11,5.3,132,7
-EE,Estonia,Influenza,hospital,2026/27,3,2026-W42,2026-10-18,4.8,126,6
-EE,Estonia,Influenza,hospital,2026/27,4,2026-W43,2026-10-25,5.8,139,8
-EE,Estonia,Influenza,hospital,2026/27,5,2026-W44,2026-11-01,5.5,146,8
-EE,Estonia,Influenza,hospital,2026/27,6,2026-W45,2026-11-08,13.9,108,15
-EE,Estonia,Influenza,hospital,2026/27,7,2026-W46,2026-11-15,14.5,152,22
-EE,Estonia,Influenza,hospital,2026/27,8,2026-W47,2026-11-22,26.5,151,40
-EE,Estonia,Influenza,hospital,2026/27,9,2026-W48,2026-11-29,22.2,162,36
-EE,Estonia,Influenza,hospital,2026/27,10,2026-W49,2026-12-06,28.8,118,34
-EE,Estonia,Influenza,hospital,2026/27,11,2026-W50,2026-12-13,41.3,63,26
+EE,Estonia,Influenza,hospital,2026/27,2,2026-W41,2026-10-11,6.0,134,8
+EE,Estonia,Influenza,hospital,2026/27,3,2026-W42,2026-10-18,4.7,128,6
+EE,Estonia,Influenza,hospital,2026/27,4,2026-W43,2026-10-25,6.3,142,9
+EE,Estonia,Influenza,hospital,2026/27,5,2026-W44,2026-11-01,6.1,148,9
+EE,Estonia,Influenza,hospital,2026/27,6,2026-W45,2026-11-08,14.4,111,16
+EE,Estonia,Influenza,hospital,2026/27,7,2026-W46,2026-11-15,14.8,155,23
+EE,Estonia,Influenza,hospital,2026/27,8,2026-W47,2026-11-22,27.8,158,44
+EE,Estonia,Influenza,hospital,2026/27,9,2026-W48,2026-11-29,23.1,186,43
+EE,Estonia,Influenza,hospital,2026/27,10,2026-W49,2026-12-06,28.1,153,43
+EE,Estonia,Influenza,hospital,2026/27,11,2026-W50,2026-12-13,33.1,130,43
 EE,Estonia,Influenza,hospital,2026/27,12,2026-W51,2026-12-20,43.4,76,33
 EE,Estonia,Influenza,primary care,2014/15,3,2014-W42,2014-10-19,0.0,1,0
 EE,Estonia,Influenza,primary care,2014/15,4,2014-W43,2014-10-26,0.0,3,0
@@ -9236,22 +9236,22 @@ EE,Estonia,RSV,hospital,,,2026-W31,2026-08-02,0.0,66,0
 EE,Estonia,RSV,hospital,,,2026-W32,2026-08-09,0.0,71,0
 EE,Estonia,RSV,hospital,,,2026-W33,2026-08-16,0.0,75,0
 EE,Estonia,RSV,hospital,,,2026-W34,2026-08-23,0.0,63,0
-EE,Estonia,RSV,hospital,,,2026-W35,2026-08-30,1.5,67,1
+EE,Estonia,RSV,hospital,,,2026-W35,2026-08-30,1.5,68,1
 EE,Estonia,RSV,hospital,,,2026-W36,2026-09-06,1.3,76,1
 EE,Estonia,RSV,hospital,,,2026-W37,2026-09-13,0.0,87,0
 EE,Estonia,RSV,hospital,,,2026-W38,2026-09-20,1.2,85,1
-EE,Estonia,RSV,hospital,,,2026-W39,2026-09-27,0.0,116,0
+EE,Estonia,RSV,hospital,,,2026-W39,2026-09-27,0.0,118,0
 EE,Estonia,RSV,hospital,2026/27,1,2026-W40,2026-10-04,0.0,132,0
-EE,Estonia,RSV,hospital,2026/27,2,2026-W41,2026-10-11,0.0,111,0
-EE,Estonia,RSV,hospital,2026/27,3,2026-W42,2026-10-18,0.9,115,1
-EE,Estonia,RSV,hospital,2026/27,4,2026-W43,2026-10-25,0.9,117,1
-EE,Estonia,RSV,hospital,2026/27,5,2026-W44,2026-11-01,0.0,129,0
-EE,Estonia,RSV,hospital,2026/27,6,2026-W45,2026-11-08,2.2,93,2
-EE,Estonia,RSV,hospital,2026/27,7,2026-W46,2026-11-15,1.6,125,2
-EE,Estonia,RSV,hospital,2026/27,8,2026-W47,2026-11-22,5.3,132,7
-EE,Estonia,RSV,hospital,2026/27,9,2026-W48,2026-11-29,1.4,140,2
-EE,Estonia,RSV,hospital,2026/27,10,2026-W49,2026-12-06,1.0,102,1
-EE,Estonia,RSV,hospital,2026/27,11,2026-W50,2026-12-13,0.0,54,0
+EE,Estonia,RSV,hospital,2026/27,2,2026-W41,2026-10-11,0.0,113,0
+EE,Estonia,RSV,hospital,2026/27,3,2026-W42,2026-10-18,0.9,117,1
+EE,Estonia,RSV,hospital,2026/27,4,2026-W43,2026-10-25,0.8,120,1
+EE,Estonia,RSV,hospital,2026/27,5,2026-W44,2026-11-01,0.0,130,0
+EE,Estonia,RSV,hospital,2026/27,6,2026-W45,2026-11-08,2.1,96,2
+EE,Estonia,RSV,hospital,2026/27,7,2026-W46,2026-11-15,1.6,127,2
+EE,Estonia,RSV,hospital,2026/27,8,2026-W47,2026-11-22,5.1,137,7
+EE,Estonia,RSV,hospital,2026/27,9,2026-W48,2026-11-29,1.3,159,2
+EE,Estonia,RSV,hospital,2026/27,10,2026-W49,2026-12-06,0.7,134,1
+EE,Estonia,RSV,hospital,2026/27,11,2026-W50,2026-12-13,0.9,113,1
 EE,Estonia,RSV,hospital,2026/27,12,2026-W51,2026-12-20,1.8,56,1
 EE,Estonia,RSV,primary care,2016/17,11,2016-W50,2016-12-18,4.5,22,1
 EE,Estonia,RSV,primary care,2016/17,12,2016-W51,2016-12-25,7.1,42,3
@@ -10023,22 +10023,22 @@ EE,Estonia,SARS-CoV-2,hospital,,,2026-W31,2026-08-02,0.0,64,0
 EE,Estonia,SARS-CoV-2,hospital,,,2026-W32,2026-08-09,1.4,72,1
 EE,Estonia,SARS-CoV-2,hospital,,,2026-W33,2026-08-16,1.4,72,1
 EE,Estonia,SARS-CoV-2,hospital,,,2026-W34,2026-08-23,1.5,65,1
-EE,Estonia,SARS-CoV-2,hospital,,,2026-W35,2026-08-30,8.7,69,6
+EE,Estonia,SARS-CoV-2,hospital,,,2026-W35,2026-08-30,8.6,70,6
 EE,Estonia,SARS-CoV-2,hospital,,,2026-W36,2026-09-06,2.6,76,2
 EE,Estonia,SARS-CoV-2,hospital,,,2026-W37,2026-09-13,13.4,97,13
 EE,Estonia,SARS-CoV-2,hospital,,,2026-W38,2026-09-20,3.1,97,3
-EE,Estonia,SARS-CoV-2,hospital,,,2026-W39,2026-09-27,2.5,121,3
+EE,Estonia,SARS-CoV-2,hospital,,,2026-W39,2026-09-27,3.3,123,4
 EE,Estonia,SARS-CoV-2,hospital,2026/27,1,2026-W40,2026-10-04,6.2,146,9
-EE,Estonia,SARS-CoV-2,hospital,2026/27,2,2026-W41,2026-10-11,4.0,124,5
-EE,Estonia,SARS-CoV-2,hospital,2026/27,3,2026-W42,2026-10-18,3.3,120,4
-EE,Estonia,SARS-CoV-2,hospital,2026/27,4,2026-W43,2026-10-25,11.4,132,15
-EE,Estonia,SARS-CoV-2,hospital,2026/27,5,2026-W44,2026-11-01,14.0,143,20
-EE,Estonia,SARS-CoV-2,hospital,2026/27,6,2026-W45,2026-11-08,14.2,106,15
-EE,Estonia,SARS-CoV-2,hospital,2026/27,7,2026-W46,2026-11-15,11.3,150,17
-EE,Estonia,SARS-CoV-2,hospital,2026/27,8,2026-W47,2026-11-22,10.8,148,16
-EE,Estonia,SARS-CoV-2,hospital,2026/27,9,2026-W48,2026-11-29,13.2,159,21
-EE,Estonia,SARS-CoV-2,hospital,2026/27,10,2026-W49,2026-12-06,16.2,117,19
-EE,Estonia,SARS-CoV-2,hospital,2026/27,11,2026-W50,2026-12-13,19.4,62,12
+EE,Estonia,SARS-CoV-2,hospital,2026/27,2,2026-W41,2026-10-11,4.0,126,5
+EE,Estonia,SARS-CoV-2,hospital,2026/27,3,2026-W42,2026-10-18,3.3,121,4
+EE,Estonia,SARS-CoV-2,hospital,2026/27,4,2026-W43,2026-10-25,12.5,136,17
+EE,Estonia,SARS-CoV-2,hospital,2026/27,5,2026-W44,2026-11-01,13.8,145,20
+EE,Estonia,SARS-CoV-2,hospital,2026/27,6,2026-W45,2026-11-08,13.8,109,15
+EE,Estonia,SARS-CoV-2,hospital,2026/27,7,2026-W46,2026-11-15,11.1,153,17
+EE,Estonia,SARS-CoV-2,hospital,2026/27,8,2026-W47,2026-11-22,10.5,152,16
+EE,Estonia,SARS-CoV-2,hospital,2026/27,9,2026-W48,2026-11-29,14.4,181,26
+EE,Estonia,SARS-CoV-2,hospital,2026/27,10,2026-W49,2026-12-06,15.2,151,23
+EE,Estonia,SARS-CoV-2,hospital,2026/27,11,2026-W50,2026-12-13,18.6,129,24
 EE,Estonia,SARS-CoV-2,hospital,2026/27,12,2026-W51,2026-12-20,18.9,74,14
 EE,Estonia,SARS-CoV-2,primary care,2019/20,16,2020-W03,2020-01-19,0.0,10,0
 EE,Estonia,SARS-CoV-2,primary care,2019/20,30,2020-W17,2020-04-26,0.0,15,0
@@ -10567,17 +10567,17 @@ ES,Spain,Influenza,hospital,,,2026-W36,2026-09-06,9.1,275,25
 ES,Spain,Influenza,hospital,,,2026-W37,2026-09-13,6.5,325,21
 ES,Spain,Influenza,hospital,,,2026-W38,2026-09-20,9.9,314,31
 ES,Spain,Influenza,hospital,,,2026-W39,2026-09-27,6.2,339,21
-ES,Spain,Influenza,hospital,2026/27,1,2026-W40,2026-10-04,5.2,365,19
-ES,Spain,Influenza,hospital,2026/27,2,2026-W41,2026-10-11,3.4,358,12
-ES,Spain,Influenza,hospital,2026/27,3,2026-W42,2026-10-18,2.4,378,9
-ES,Spain,Influenza,hospital,2026/27,4,2026-W43,2026-10-25,4.9,369,18
-ES,Spain,Influenza,hospital,2026/27,5,2026-W44,2026-11-01,5.6,408,23
-ES,Spain,Influenza,hospital,2026/27,6,2026-W45,2026-11-08,6.6,469,31
-ES,Spain,Influenza,hospital,2026/27,7,2026-W46,2026-11-15,11.0,436,48
-ES,Spain,Influenza,hospital,2026/27,8,2026-W47,2026-11-22,6.9,419,29
-ES,Spain,Influenza,hospital,2026/27,9,2026-W48,2026-11-29,8.9,406,36
-ES,Spain,Influenza,hospital,2026/27,10,2026-W49,2026-12-06,10.8,415,45
-ES,Spain,Influenza,hospital,2026/27,11,2026-W50,2026-12-13,13.2,418,55
+ES,Spain,Influenza,hospital,2026/27,1,2026-W40,2026-10-04,5.2,364,19
+ES,Spain,Influenza,hospital,2026/27,2,2026-W41,2026-10-11,3.4,356,12
+ES,Spain,Influenza,hospital,2026/27,3,2026-W42,2026-10-18,2.4,376,9
+ES,Spain,Influenza,hospital,2026/27,4,2026-W43,2026-10-25,4.9,368,18
+ES,Spain,Influenza,hospital,2026/27,5,2026-W44,2026-11-01,5.7,405,23
+ES,Spain,Influenza,hospital,2026/27,6,2026-W45,2026-11-08,6.7,464,31
+ES,Spain,Influenza,hospital,2026/27,7,2026-W46,2026-11-15,11.1,434,48
+ES,Spain,Influenza,hospital,2026/27,8,2026-W47,2026-11-22,7.2,418,30
+ES,Spain,Influenza,hospital,2026/27,9,2026-W48,2026-11-29,8.9,405,36
+ES,Spain,Influenza,hospital,2026/27,10,2026-W49,2026-12-06,10.8,435,47
+ES,Spain,Influenza,hospital,2026/27,11,2026-W50,2026-12-13,13.7,467,64
 ES,Spain,Influenza,hospital,2026/27,12,2026-W51,2026-12-20,21.9,553,121
 ES,Spain,Influenza,primary care,2014/15,1,2014-W40,2014-10-05,3.7,27,1
 ES,Spain,Influenza,primary care,2014/15,2,2014-W41,2014-10-12,4.0,50,2
@@ -10994,16 +10994,16 @@ ES,Spain,Influenza,primary care,,,2026-W37,2026-09-13,10.2,402,41
 ES,Spain,Influenza,primary care,,,2026-W38,2026-09-20,8.1,583,47
 ES,Spain,Influenza,primary care,,,2026-W39,2026-09-27,3.9,665,26
 ES,Spain,Influenza,primary care,2026/27,1,2026-W40,2026-10-04,3.5,855,30
-ES,Spain,Influenza,primary care,2026/27,2,2026-W41,2026-10-11,3.6,851,31
-ES,Spain,Influenza,primary care,2026/27,3,2026-W42,2026-10-18,4.1,654,27
+ES,Spain,Influenza,primary care,2026/27,2,2026-W41,2026-10-11,3.6,850,31
+ES,Spain,Influenza,primary care,2026/27,3,2026-W42,2026-10-18,4.1,655,27
 ES,Spain,Influenza,primary care,2026/27,4,2026-W43,2026-10-25,3.4,831,28
-ES,Spain,Influenza,primary care,2026/27,5,2026-W44,2026-11-01,5.7,835,48
+ES,Spain,Influenza,primary care,2026/27,5,2026-W44,2026-11-01,5.9,836,49
 ES,Spain,Influenza,primary care,2026/27,6,2026-W45,2026-11-08,4.3,819,35
-ES,Spain,Influenza,primary care,2026/27,7,2026-W46,2026-11-15,6.5,836,54
+ES,Spain,Influenza,primary care,2026/27,7,2026-W46,2026-11-15,6.5,837,54
 ES,Spain,Influenza,primary care,2026/27,8,2026-W47,2026-11-22,8.5,821,70
-ES,Spain,Influenza,primary care,2026/27,9,2026-W48,2026-11-29,8.1,768,62
-ES,Spain,Influenza,primary care,2026/27,10,2026-W49,2026-12-06,14.2,859,122
-ES,Spain,Influenza,primary care,2026/27,11,2026-W50,2026-12-13,12.5,503,63
+ES,Spain,Influenza,primary care,2026/27,9,2026-W48,2026-11-29,8.7,782,68
+ES,Spain,Influenza,primary care,2026/27,10,2026-W49,2026-12-06,14.4,887,128
+ES,Spain,Influenza,primary care,2026/27,11,2026-W50,2026-12-13,16.7,603,101
 ES,Spain,Influenza,primary care,2026/27,12,2026-W51,2026-12-20,26.3,920,242
 ES,Spain,RSV,hospital,2022/23,1,2022-W40,2022-10-09,11.0,91,10
 ES,Spain,RSV,hospital,2022/23,2,2022-W41,2022-10-16,6.7,120,8
@@ -11213,17 +11213,17 @@ ES,Spain,RSV,hospital,,,2026-W36,2026-09-06,0.0,265,0
 ES,Spain,RSV,hospital,,,2026-W37,2026-09-13,0.0,311,0
 ES,Spain,RSV,hospital,,,2026-W38,2026-09-20,0.0,302,0
 ES,Spain,RSV,hospital,,,2026-W39,2026-09-27,0.3,331,1
-ES,Spain,RSV,hospital,2026/27,1,2026-W40,2026-10-04,0.3,358,1
-ES,Spain,RSV,hospital,2026/27,2,2026-W41,2026-10-11,1.1,351,4
-ES,Spain,RSV,hospital,2026/27,3,2026-W42,2026-10-18,0.3,366,1
-ES,Spain,RSV,hospital,2026/27,4,2026-W43,2026-10-25,0.8,368,3
-ES,Spain,RSV,hospital,2026/27,5,2026-W44,2026-11-01,1.0,402,4
-ES,Spain,RSV,hospital,2026/27,6,2026-W45,2026-11-08,1.9,462,9
-ES,Spain,RSV,hospital,2026/27,7,2026-W46,2026-11-15,1.2,432,5
+ES,Spain,RSV,hospital,2026/27,1,2026-W40,2026-10-04,0.3,357,1
+ES,Spain,RSV,hospital,2026/27,2,2026-W41,2026-10-11,1.1,350,4
+ES,Spain,RSV,hospital,2026/27,3,2026-W42,2026-10-18,0.3,364,1
+ES,Spain,RSV,hospital,2026/27,4,2026-W43,2026-10-25,0.8,367,3
+ES,Spain,RSV,hospital,2026/27,5,2026-W44,2026-11-01,1.0,399,4
+ES,Spain,RSV,hospital,2026/27,6,2026-W45,2026-11-08,2.0,457,9
+ES,Spain,RSV,hospital,2026/27,7,2026-W46,2026-11-15,1.2,430,5
 ES,Spain,RSV,hospital,2026/27,8,2026-W47,2026-11-22,2.4,416,10
-ES,Spain,RSV,hospital,2026/27,9,2026-W48,2026-11-29,4.0,404,16
-ES,Spain,RSV,hospital,2026/27,10,2026-W49,2026-12-06,7.3,410,30
-ES,Spain,RSV,hospital,2026/27,11,2026-W50,2026-12-13,9.5,401,38
+ES,Spain,RSV,hospital,2026/27,9,2026-W48,2026-11-29,4.0,403,16
+ES,Spain,RSV,hospital,2026/27,10,2026-W49,2026-12-06,7.0,430,30
+ES,Spain,RSV,hospital,2026/27,11,2026-W50,2026-12-13,8.4,452,38
 ES,Spain,RSV,hospital,2026/27,12,2026-W51,2026-12-20,6.4,543,35
 ES,Spain,RSV,primary care,2022/23,1,2022-W40,2022-10-09,0.5,556,3
 ES,Spain,RSV,primary care,2022/23,2,2022-W41,2022-10-16,3.4,566,19
@@ -11434,16 +11434,16 @@ ES,Spain,RSV,primary care,,,2026-W37,2026-09-13,0.0,398,0
 ES,Spain,RSV,primary care,,,2026-W38,2026-09-20,0.0,582,0
 ES,Spain,RSV,primary care,,,2026-W39,2026-09-27,0.2,664,1
 ES,Spain,RSV,primary care,2026/27,1,2026-W40,2026-10-04,0.0,848,0
-ES,Spain,RSV,primary care,2026/27,2,2026-W41,2026-10-11,0.5,836,4
-ES,Spain,RSV,primary care,2026/27,3,2026-W42,2026-10-18,0.5,643,3
+ES,Spain,RSV,primary care,2026/27,2,2026-W41,2026-10-11,0.4,835,3
+ES,Spain,RSV,primary care,2026/27,3,2026-W42,2026-10-18,0.5,644,3
 ES,Spain,RSV,primary care,2026/27,4,2026-W43,2026-10-25,0.6,817,5
-ES,Spain,RSV,primary care,2026/27,5,2026-W44,2026-11-01,0.4,820,3
+ES,Spain,RSV,primary care,2026/27,5,2026-W44,2026-11-01,0.4,821,3
 ES,Spain,RSV,primary care,2026/27,6,2026-W45,2026-11-08,1.9,802,15
-ES,Spain,RSV,primary care,2026/27,7,2026-W46,2026-11-15,1.2,811,10
+ES,Spain,RSV,primary care,2026/27,7,2026-W46,2026-11-15,1.2,812,10
 ES,Spain,RSV,primary care,2026/27,8,2026-W47,2026-11-22,2.1,776,16
-ES,Spain,RSV,primary care,2026/27,9,2026-W48,2026-11-29,3.3,726,24
-ES,Spain,RSV,primary care,2026/27,10,2026-W49,2026-12-06,5.0,818,41
-ES,Spain,RSV,primary care,2026/27,11,2026-W50,2026-12-13,4.6,453,21
+ES,Spain,RSV,primary care,2026/27,9,2026-W48,2026-11-29,3.4,761,26
+ES,Spain,RSV,primary care,2026/27,10,2026-W49,2026-12-06,5.0,863,43
+ES,Spain,RSV,primary care,2026/27,11,2026-W50,2026-12-13,5.7,594,34
 ES,Spain,RSV,primary care,2026/27,12,2026-W51,2026-12-20,6.9,884,61
 ES,Spain,SARS-CoV-2,hospital,2022/23,1,2022-W40,2022-10-09,22.5,102,23
 ES,Spain,SARS-CoV-2,hospital,2022/23,2,2022-W41,2022-10-16,19.8,131,26
@@ -11653,17 +11653,17 @@ ES,Spain,SARS-CoV-2,hospital,,,2026-W36,2026-09-06,9.8,275,27
 ES,Spain,SARS-CoV-2,hospital,,,2026-W37,2026-09-13,13.2,326,43
 ES,Spain,SARS-CoV-2,hospital,,,2026-W38,2026-09-20,14.0,314,44
 ES,Spain,SARS-CoV-2,hospital,,,2026-W39,2026-09-27,18.3,339,62
-ES,Spain,SARS-CoV-2,hospital,2026/27,1,2026-W40,2026-10-04,23.3,365,85
-ES,Spain,SARS-CoV-2,hospital,2026/27,2,2026-W41,2026-10-11,21.2,359,76
-ES,Spain,SARS-CoV-2,hospital,2026/27,3,2026-W42,2026-10-18,21.1,380,80
-ES,Spain,SARS-CoV-2,hospital,2026/27,4,2026-W43,2026-10-25,13.5,370,50
-ES,Spain,SARS-CoV-2,hospital,2026/27,5,2026-W44,2026-11-01,14.0,406,57
-ES,Spain,SARS-CoV-2,hospital,2026/27,6,2026-W45,2026-11-08,9.6,469,45
-ES,Spain,SARS-CoV-2,hospital,2026/27,7,2026-W46,2026-11-15,8.3,435,36
-ES,Spain,SARS-CoV-2,hospital,2026/27,8,2026-W47,2026-11-22,6.7,421,28
-ES,Spain,SARS-CoV-2,hospital,2026/27,9,2026-W48,2026-11-29,5.2,406,21
-ES,Spain,SARS-CoV-2,hospital,2026/27,10,2026-W49,2026-12-06,4.8,415,20
-ES,Spain,SARS-CoV-2,hospital,2026/27,11,2026-W50,2026-12-13,6.9,418,29
+ES,Spain,SARS-CoV-2,hospital,2026/27,1,2026-W40,2026-10-04,23.4,364,85
+ES,Spain,SARS-CoV-2,hospital,2026/27,2,2026-W41,2026-10-11,21.3,357,76
+ES,Spain,SARS-CoV-2,hospital,2026/27,3,2026-W42,2026-10-18,21.2,378,80
+ES,Spain,SARS-CoV-2,hospital,2026/27,4,2026-W43,2026-10-25,13.6,369,50
+ES,Spain,SARS-CoV-2,hospital,2026/27,5,2026-W44,2026-11-01,14.1,403,57
+ES,Spain,SARS-CoV-2,hospital,2026/27,6,2026-W45,2026-11-08,9.7,464,45
+ES,Spain,SARS-CoV-2,hospital,2026/27,7,2026-W46,2026-11-15,8.3,433,36
+ES,Spain,SARS-CoV-2,hospital,2026/27,8,2026-W47,2026-11-22,6.7,420,28
+ES,Spain,SARS-CoV-2,hospital,2026/27,9,2026-W48,2026-11-29,5.2,405,21
+ES,Spain,SARS-CoV-2,hospital,2026/27,10,2026-W49,2026-12-06,5.1,435,22
+ES,Spain,SARS-CoV-2,hospital,2026/27,11,2026-W50,2026-12-13,7.3,468,34
 ES,Spain,SARS-CoV-2,hospital,2026/27,12,2026-W51,2026-12-20,4.9,550,27
 ES,Spain,SARS-CoV-2,primary care,2022/23,1,2022-W40,2022-10-09,10.8,586,63
 ES,Spain,SARS-CoV-2,primary care,2022/23,2,2022-W41,2022-10-16,13.4,613,82
@@ -11874,16 +11874,16 @@ ES,Spain,SARS-CoV-2,primary care,,,2026-W37,2026-09-13,19.0,401,76
 ES,Spain,SARS-CoV-2,primary care,,,2026-W38,2026-09-20,26.2,584,153
 ES,Spain,SARS-CoV-2,primary care,,,2026-W39,2026-09-27,25.9,664,172
 ES,Spain,SARS-CoV-2,primary care,2026/27,1,2026-W40,2026-10-04,23.1,854,197
-ES,Spain,SARS-CoV-2,primary care,2026/27,2,2026-W41,2026-10-11,19.0,851,162
-ES,Spain,SARS-CoV-2,primary care,2026/27,3,2026-W42,2026-10-18,17.4,654,114
+ES,Spain,SARS-CoV-2,primary care,2026/27,2,2026-W41,2026-10-11,19.1,850,162
+ES,Spain,SARS-CoV-2,primary care,2026/27,3,2026-W42,2026-10-18,17.4,655,114
 ES,Spain,SARS-CoV-2,primary care,2026/27,4,2026-W43,2026-10-25,11.2,831,93
-ES,Spain,SARS-CoV-2,primary care,2026/27,5,2026-W44,2026-11-01,11.7,835,98
+ES,Spain,SARS-CoV-2,primary care,2026/27,5,2026-W44,2026-11-01,11.7,836,98
 ES,Spain,SARS-CoV-2,primary care,2026/27,6,2026-W45,2026-11-08,8.6,818,70
-ES,Spain,SARS-CoV-2,primary care,2026/27,7,2026-W46,2026-11-15,7.8,836,65
+ES,Spain,SARS-CoV-2,primary care,2026/27,7,2026-W46,2026-11-15,7.9,837,66
 ES,Spain,SARS-CoV-2,primary care,2026/27,8,2026-W47,2026-11-22,6.5,820,53
-ES,Spain,SARS-CoV-2,primary care,2026/27,9,2026-W48,2026-11-29,5.5,768,42
-ES,Spain,SARS-CoV-2,primary care,2026/27,10,2026-W49,2026-12-06,4.3,859,37
-ES,Spain,SARS-CoV-2,primary care,2026/27,11,2026-W50,2026-12-13,4.4,503,22
+ES,Spain,SARS-CoV-2,primary care,2026/27,9,2026-W48,2026-11-29,5.8,782,45
+ES,Spain,SARS-CoV-2,primary care,2026/27,10,2026-W49,2026-12-06,4.4,887,39
+ES,Spain,SARS-CoV-2,primary care,2026/27,11,2026-W50,2026-12-13,5.3,603,32
 ES,Spain,SARS-CoV-2,primary care,2026/27,12,2026-W51,2026-12-20,3.6,920,33
 FI,Finland,Influenza,primary care,2014/15,1,2014-W40,2014-10-05,0.0,8,0
 FI,Finland,Influenza,primary care,2014/15,2,2014-W41,2014-10-12,0.0,3,0
@@ -13050,9 +13050,9 @@ FR,France,Influenza,primary care,2026/27,4,2026-W43,2026-10-25,2.2,181,4
 FR,France,Influenza,primary care,2026/27,5,2026-W44,2026-11-01,6.7,149,10
 FR,France,Influenza,primary care,2026/27,6,2026-W45,2026-11-08,7.7,207,16
 FR,France,Influenza,primary care,2026/27,7,2026-W46,2026-11-15,7.5,213,16
-FR,France,Influenza,primary care,2026/27,8,2026-W47,2026-11-22,14.9,249,37
-FR,France,Influenza,primary care,2026/27,9,2026-W48,2026-11-29,13.5,281,38
-FR,France,Influenza,primary care,2026/27,10,2026-W49,2026-12-06,17.4,235,41
+FR,France,Influenza,primary care,2026/27,8,2026-W47,2026-11-22,15.2,250,38
+FR,France,Influenza,primary care,2026/27,9,2026-W48,2026-11-29,13.4,284,38
+FR,France,Influenza,primary care,2026/27,10,2026-W49,2026-12-06,17.1,275,47
 FR,France,Influenza,primary care,2026/27,11,2026-W50,2026-12-13,25.9,328,85
 FR,France,Influenza,primary care,2026/27,12,2026-W51,2026-12-20,32.0,228,73
 FR,France,RSV,primary care,2016/17,1,2016-W40,2016-10-09,0.0,39,0
@@ -13471,9 +13471,9 @@ FR,France,RSV,primary care,2026/27,4,2026-W43,2026-10-25,1.1,181,2
 FR,France,RSV,primary care,2026/27,5,2026-W44,2026-11-01,1.3,149,2
 FR,France,RSV,primary care,2026/27,6,2026-W45,2026-11-08,1.4,207,3
 FR,France,RSV,primary care,2026/27,7,2026-W46,2026-11-15,0.9,213,2
-FR,France,RSV,primary care,2026/27,8,2026-W47,2026-11-22,2.0,249,5
-FR,France,RSV,primary care,2026/27,9,2026-W48,2026-11-29,5.7,281,16
-FR,France,RSV,primary care,2026/27,10,2026-W49,2026-12-06,4.3,235,10
+FR,France,RSV,primary care,2026/27,8,2026-W47,2026-11-22,2.0,250,5
+FR,France,RSV,primary care,2026/27,9,2026-W48,2026-11-29,5.6,284,16
+FR,France,RSV,primary care,2026/27,10,2026-W49,2026-12-06,5.1,275,14
 FR,France,RSV,primary care,2026/27,11,2026-W50,2026-12-13,5.8,328,19
 FR,France,RSV,primary care,2026/27,12,2026-W51,2026-12-20,9.6,228,22
 FR,France,SARS-CoV-2,primary care,,,2020-W32,2020-08-09,0.0,4,0
@@ -13771,9 +13771,9 @@ FR,France,SARS-CoV-2,primary care,2026/27,4,2026-W43,2026-10-25,17.1,181,31
 FR,France,SARS-CoV-2,primary care,2026/27,5,2026-W44,2026-11-01,14.8,149,22
 FR,France,SARS-CoV-2,primary care,2026/27,6,2026-W45,2026-11-08,19.3,207,40
 FR,France,SARS-CoV-2,primary care,2026/27,7,2026-W46,2026-11-15,28.6,213,61
-FR,France,SARS-CoV-2,primary care,2026/27,8,2026-W47,2026-11-22,22.9,249,57
-FR,France,SARS-CoV-2,primary care,2026/27,9,2026-W48,2026-11-29,17.8,281,50
-FR,France,SARS-CoV-2,primary care,2026/27,10,2026-W49,2026-12-06,22.1,235,52
+FR,France,SARS-CoV-2,primary care,2026/27,8,2026-W47,2026-11-22,22.8,250,57
+FR,France,SARS-CoV-2,primary care,2026/27,9,2026-W48,2026-11-29,18.0,284,51
+FR,France,SARS-CoV-2,primary care,2026/27,10,2026-W49,2026-12-06,22.2,275,61
 FR,France,SARS-CoV-2,primary care,2026/27,11,2026-W50,2026-12-13,19.5,328,64
 FR,France,SARS-CoV-2,primary care,2026/27,12,2026-W51,2026-12-20,14.5,228,33
 GR,Greece,Influenza,hospital,2023/24,16,2024-W03,2024-01-21,22.4,49,11
@@ -14236,7 +14236,7 @@ GR,Greece,Influenza,primary care,2026/27,6,2026-W45,2026-11-08,8.6,70,6
 GR,Greece,Influenza,primary care,2026/27,7,2026-W46,2026-11-15,12.3,114,14
 GR,Greece,Influenza,primary care,2026/27,8,2026-W47,2026-11-22,8.3,84,7
 GR,Greece,Influenza,primary care,2026/27,9,2026-W48,2026-11-29,11.2,98,11
-GR,Greece,Influenza,primary care,2026/27,10,2026-W49,2026-12-06,15.5,97,15
+GR,Greece,Influenza,primary care,2026/27,10,2026-W49,2026-12-06,14.0,107,15
 GR,Greece,Influenza,primary care,2026/27,11,2026-W50,2026-12-13,34.3,137,47
 GR,Greece,Influenza,primary care,2026/27,12,2026-W51,2026-12-20,36.8,185,68
 GR,Greece,RSV,hospital,2023/24,16,2024-W03,2024-01-21,16.3,49,8
@@ -14615,7 +14615,7 @@ GR,Greece,RSV,primary care,2026/27,6,2026-W45,2026-11-08,0.0,70,0
 GR,Greece,RSV,primary care,2026/27,7,2026-W46,2026-11-15,0.0,114,0
 GR,Greece,RSV,primary care,2026/27,8,2026-W47,2026-11-22,0.0,84,0
 GR,Greece,RSV,primary care,2026/27,9,2026-W48,2026-11-29,0.0,98,0
-GR,Greece,RSV,primary care,2026/27,10,2026-W49,2026-12-06,0.0,97,0
+GR,Greece,RSV,primary care,2026/27,10,2026-W49,2026-12-06,0.0,107,0
 GR,Greece,RSV,primary care,2026/27,11,2026-W50,2026-12-13,0.0,137,0
 GR,Greece,RSV,primary care,2026/27,12,2026-W51,2026-12-20,0.5,185,1
 GR,Greece,SARS-CoV-2,hospital,2023/24,16,2024-W03,2024-01-21,8.2,49,4
@@ -15034,9 +15034,9 @@ GR,Greece,SARS-CoV-2,primary care,2026/27,4,2026-W43,2026-10-25,7.9,89,7
 GR,Greece,SARS-CoV-2,primary care,2026/27,5,2026-W44,2026-11-01,20.6,68,14
 GR,Greece,SARS-CoV-2,primary care,2026/27,6,2026-W45,2026-11-08,14.3,70,10
 GR,Greece,SARS-CoV-2,primary care,2026/27,7,2026-W46,2026-11-15,28.1,114,32
-GR,Greece,SARS-CoV-2,primary care,2026/27,8,2026-W47,2026-11-22,8.3,84,7
-GR,Greece,SARS-CoV-2,primary care,2026/27,9,2026-W48,2026-11-29,14.3,98,14
-GR,Greece,SARS-CoV-2,primary care,2026/27,10,2026-W49,2026-12-06,14.4,97,14
+GR,Greece,SARS-CoV-2,primary care,2026/27,8,2026-W47,2026-11-22,6.0,84,5
+GR,Greece,SARS-CoV-2,primary care,2026/27,9,2026-W48,2026-11-29,20.4,98,20
+GR,Greece,SARS-CoV-2,primary care,2026/27,10,2026-W49,2026-12-06,16.8,107,18
 GR,Greece,SARS-CoV-2,primary care,2026/27,11,2026-W50,2026-12-13,20.4,137,28
 GR,Greece,SARS-CoV-2,primary care,2026/27,12,2026-W51,2026-12-20,18.4,185,34
 HR,Croatia,Influenza,hospital,2020/21,19,2021-W05,2021-02-07,0.0,104,0
@@ -16509,11 +16509,11 @@ IE,Ireland,Influenza,hospital,,,2026-W39,2026-09-27,6.0,84,5
 IE,Ireland,Influenza,hospital,2026/27,1,2026-W40,2026-10-04,3.8,53,2
 IE,Ireland,Influenza,hospital,2026/27,2,2026-W41,2026-10-11,4.9,81,4
 IE,Ireland,Influenza,hospital,2026/27,3,2026-W42,2026-10-18,8.8,57,5
-IE,Ireland,Influenza,hospital,2026/27,4,2026-W43,2026-10-25,8.0,87,7
+IE,Ireland,Influenza,hospital,2026/27,4,2026-W43,2026-10-25,8.1,86,7
 IE,Ireland,Influenza,hospital,2026/27,5,2026-W44,2026-11-01,11.4,70,8
 IE,Ireland,Influenza,hospital,2026/27,6,2026-W45,2026-11-08,16.1,87,14
-IE,Ireland,Influenza,hospital,2026/27,7,2026-W46,2026-11-15,12.4,97,12
-IE,Ireland,Influenza,hospital,2026/27,8,2026-W47,2026-11-22,22.4,107,24
+IE,Ireland,Influenza,hospital,2026/27,7,2026-W46,2026-11-15,12.6,95,12
+IE,Ireland,Influenza,hospital,2026/27,8,2026-W47,2026-11-22,23.4,107,25
 IE,Ireland,Influenza,hospital,2026/27,9,2026-W48,2026-11-29,21.0,124,26
 IE,Ireland,Influenza,hospital,2026/27,10,2026-W49,2026-12-06,15.2,125,19
 IE,Ireland,Influenza,hospital,2026/27,11,2026-W50,2026-12-13,24.1,145,35
@@ -17051,9 +17051,9 @@ IE,Ireland,Influenza,primary care,2026/27,5,2026-W44,2026-11-01,11.9,109,13
 IE,Ireland,Influenza,primary care,2026/27,6,2026-W45,2026-11-08,15.7,153,24
 IE,Ireland,Influenza,primary care,2026/27,7,2026-W46,2026-11-15,9.3,162,15
 IE,Ireland,Influenza,primary care,2026/27,8,2026-W47,2026-11-22,14.6,212,31
-IE,Ireland,Influenza,primary care,2026/27,9,2026-W48,2026-11-29,21.1,213,45
-IE,Ireland,Influenza,primary care,2026/27,10,2026-W49,2026-12-06,23.6,212,50
-IE,Ireland,Influenza,primary care,2026/27,11,2026-W50,2026-12-13,22.8,136,31
+IE,Ireland,Influenza,primary care,2026/27,9,2026-W48,2026-11-29,21.9,215,47
+IE,Ireland,Influenza,primary care,2026/27,10,2026-W49,2026-12-06,24.5,216,53
+IE,Ireland,Influenza,primary care,2026/27,11,2026-W50,2026-12-13,24.7,239,59
 IE,Ireland,Influenza,primary care,2026/27,12,2026-W51,2026-12-20,21.9,137,30
 IE,Ireland,RSV,hospital,2021/22,14,2022-W01,2022-01-09,0.0,15,0
 IE,Ireland,RSV,hospital,2021/22,15,2022-W02,2022-01-16,0.0,9,0
@@ -17305,10 +17305,10 @@ IE,Ireland,RSV,hospital,,,2026-W39,2026-09-27,0.0,84,0
 IE,Ireland,RSV,hospital,2026/27,1,2026-W40,2026-10-04,1.9,53,1
 IE,Ireland,RSV,hospital,2026/27,2,2026-W41,2026-10-11,2.5,81,2
 IE,Ireland,RSV,hospital,2026/27,3,2026-W42,2026-10-18,3.5,57,2
-IE,Ireland,RSV,hospital,2026/27,4,2026-W43,2026-10-25,4.6,87,4
+IE,Ireland,RSV,hospital,2026/27,4,2026-W43,2026-10-25,4.7,86,4
 IE,Ireland,RSV,hospital,2026/27,5,2026-W44,2026-11-01,4.3,70,3
 IE,Ireland,RSV,hospital,2026/27,6,2026-W45,2026-11-08,5.7,87,5
-IE,Ireland,RSV,hospital,2026/27,7,2026-W46,2026-11-15,10.3,97,10
+IE,Ireland,RSV,hospital,2026/27,7,2026-W46,2026-11-15,10.5,95,10
 IE,Ireland,RSV,hospital,2026/27,8,2026-W47,2026-11-22,17.9,106,19
 IE,Ireland,RSV,hospital,2026/27,9,2026-W48,2026-11-29,23.4,124,29
 IE,Ireland,RSV,hospital,2026/27,10,2026-W49,2026-12-06,28.0,125,35
@@ -17765,9 +17765,9 @@ IE,Ireland,RSV,primary care,2026/27,5,2026-W44,2026-11-01,2.8,109,3
 IE,Ireland,RSV,primary care,2026/27,6,2026-W45,2026-11-08,2.0,153,3
 IE,Ireland,RSV,primary care,2026/27,7,2026-W46,2026-11-15,2.5,162,4
 IE,Ireland,RSV,primary care,2026/27,8,2026-W47,2026-11-22,2.4,212,5
-IE,Ireland,RSV,primary care,2026/27,9,2026-W48,2026-11-29,5.2,213,11
-IE,Ireland,RSV,primary care,2026/27,10,2026-W49,2026-12-06,4.7,212,10
-IE,Ireland,RSV,primary care,2026/27,11,2026-W50,2026-12-13,11.8,136,16
+IE,Ireland,RSV,primary care,2026/27,9,2026-W48,2026-11-29,5.1,215,11
+IE,Ireland,RSV,primary care,2026/27,10,2026-W49,2026-12-06,4.6,216,10
+IE,Ireland,RSV,primary care,2026/27,11,2026-W50,2026-12-13,9.2,239,22
 IE,Ireland,RSV,primary care,2026/27,12,2026-W51,2026-12-20,9.5,137,13
 IE,Ireland,SARS-CoV-2,hospital,2021/22,14,2022-W01,2022-01-09,62.5,16,10
 IE,Ireland,SARS-CoV-2,hospital,2021/22,15,2022-W02,2022-01-16,55.6,9,5
@@ -18019,10 +18019,10 @@ IE,Ireland,SARS-CoV-2,hospital,,,2026-W39,2026-09-27,6.0,84,5
 IE,Ireland,SARS-CoV-2,hospital,2026/27,1,2026-W40,2026-10-04,15.1,53,8
 IE,Ireland,SARS-CoV-2,hospital,2026/27,2,2026-W41,2026-10-11,9.9,81,8
 IE,Ireland,SARS-CoV-2,hospital,2026/27,3,2026-W42,2026-10-18,10.5,57,6
-IE,Ireland,SARS-CoV-2,hospital,2026/27,4,2026-W43,2026-10-25,5.7,87,5
+IE,Ireland,SARS-CoV-2,hospital,2026/27,4,2026-W43,2026-10-25,5.8,86,5
 IE,Ireland,SARS-CoV-2,hospital,2026/27,5,2026-W44,2026-11-01,8.6,70,6
 IE,Ireland,SARS-CoV-2,hospital,2026/27,6,2026-W45,2026-11-08,6.9,87,6
-IE,Ireland,SARS-CoV-2,hospital,2026/27,7,2026-W46,2026-11-15,7.2,97,7
+IE,Ireland,SARS-CoV-2,hospital,2026/27,7,2026-W46,2026-11-15,7.4,95,7
 IE,Ireland,SARS-CoV-2,hospital,2026/27,8,2026-W47,2026-11-22,3.8,106,4
 IE,Ireland,SARS-CoV-2,hospital,2026/27,9,2026-W48,2026-11-29,6.5,124,8
 IE,Ireland,SARS-CoV-2,hospital,2026/27,10,2026-W49,2026-12-06,6.4,125,8
@@ -18237,9 +18237,9 @@ IE,Ireland,SARS-CoV-2,primary care,2026/27,5,2026-W44,2026-11-01,11.0,109,12
 IE,Ireland,SARS-CoV-2,primary care,2026/27,6,2026-W45,2026-11-08,9.8,153,15
 IE,Ireland,SARS-CoV-2,primary care,2026/27,7,2026-W46,2026-11-15,8.6,162,14
 IE,Ireland,SARS-CoV-2,primary care,2026/27,8,2026-W47,2026-11-22,9.4,212,20
-IE,Ireland,SARS-CoV-2,primary care,2026/27,9,2026-W48,2026-11-29,6.1,213,13
-IE,Ireland,SARS-CoV-2,primary care,2026/27,10,2026-W49,2026-12-06,10.8,212,23
-IE,Ireland,SARS-CoV-2,primary care,2026/27,11,2026-W50,2026-12-13,6.6,136,9
+IE,Ireland,SARS-CoV-2,primary care,2026/27,9,2026-W48,2026-11-29,6.0,215,13
+IE,Ireland,SARS-CoV-2,primary care,2026/27,10,2026-W49,2026-12-06,10.6,216,23
+IE,Ireland,SARS-CoV-2,primary care,2026/27,11,2026-W50,2026-12-13,7.9,239,19
 IE,Ireland,SARS-CoV-2,primary care,2026/27,12,2026-W51,2026-12-20,5.8,137,8
 IS,Iceland,Influenza,hospital,2024/25,1,2024-W40,2024-10-06,0.0,4,0
 IS,Iceland,Influenza,hospital,2024/25,2,2024-W41,2024-10-13,0.0,2,0
@@ -18791,8 +18791,8 @@ IT,Italy,Influenza,primary care,2026/27,6,2026-W45,2026-11-08,6.0,84,5
 IT,Italy,Influenza,primary care,2026/27,7,2026-W46,2026-11-15,5.5,128,7
 IT,Italy,Influenza,primary care,2026/27,8,2026-W47,2026-11-22,9.2,173,16
 IT,Italy,Influenza,primary care,2026/27,9,2026-W48,2026-11-29,15.0,214,32
-IT,Italy,Influenza,primary care,2026/27,10,2026-W49,2026-12-06,14.2,338,48
-IT,Italy,Influenza,primary care,2026/27,11,2026-W50,2026-12-13,28.1,121,34
+IT,Italy,Influenza,primary care,2026/27,10,2026-W49,2026-12-06,14.9,342,51
+IT,Italy,Influenza,primary care,2026/27,11,2026-W50,2026-12-13,20.5,288,59
 IT,Italy,Influenza,primary care,2026/27,12,2026-W51,2026-12-20,28.0,232,65
 IT,Italy,RSV,primary care,2024/25,7,2024-W46,2024-11-17,0.5,189,1
 IT,Italy,RSV,primary care,2024/25,8,2024-W47,2024-11-24,1.6,250,4
@@ -18847,7 +18847,7 @@ IT,Italy,RSV,primary care,2026/27,6,2026-W45,2026-11-08,1.2,84,1
 IT,Italy,RSV,primary care,2026/27,7,2026-W46,2026-11-15,1.6,128,2
 IT,Italy,RSV,primary care,2026/27,8,2026-W47,2026-11-22,0.6,173,1
 IT,Italy,RSV,primary care,2026/27,9,2026-W48,2026-11-29,0.5,214,1
-IT,Italy,RSV,primary care,2026/27,10,2026-W49,2026-12-06,0.6,338,2
+IT,Italy,RSV,primary care,2026/27,10,2026-W49,2026-12-06,0.6,342,2
 IT,Italy,RSV,primary care,2026/27,12,2026-W51,2026-12-20,0.9,232,2
 IT,Italy,SARS-CoV-2,primary care,2020/21,7,2020-W46,2020-11-15,37.5,16,6
 IT,Italy,SARS-CoV-2,primary care,2020/21,8,2020-W47,2020-11-22,36.4,22,8
@@ -18996,8 +18996,8 @@ IT,Italy,SARS-CoV-2,primary care,2026/27,6,2026-W45,2026-11-08,6.0,84,5
 IT,Italy,SARS-CoV-2,primary care,2026/27,7,2026-W46,2026-11-15,9.4,128,12
 IT,Italy,SARS-CoV-2,primary care,2026/27,8,2026-W47,2026-11-22,11.0,173,19
 IT,Italy,SARS-CoV-2,primary care,2026/27,9,2026-W48,2026-11-29,16.8,214,36
-IT,Italy,SARS-CoV-2,primary care,2026/27,10,2026-W49,2026-12-06,13.0,338,44
-IT,Italy,SARS-CoV-2,primary care,2026/27,11,2026-W50,2026-12-13,14.9,121,18
+IT,Italy,SARS-CoV-2,primary care,2026/27,10,2026-W49,2026-12-06,14.0,342,48
+IT,Italy,SARS-CoV-2,primary care,2026/27,11,2026-W50,2026-12-13,11.8,288,34
 IT,Italy,SARS-CoV-2,primary care,2026/27,12,2026-W51,2026-12-20,18.1,232,42
 LT,Lithuania,Influenza,hospital,2022/23,26,2023-W13,2023-04-02,36.4,11,4
 LT,Lithuania,Influenza,hospital,2022/23,27,2023-W14,2023-04-09,26.7,15,4
@@ -21520,7 +21520,7 @@ MT,Malta,Influenza,hospital,2022/23,15,2023-W02,2023-01-15,11.1,36,4
 MT,Malta,Influenza,hospital,2022/23,16,2023-W03,2023-01-22,3.4,29,1
 MT,Malta,Influenza,hospital,2022/23,17,2023-W04,2023-01-29,6.5,31,2
 MT,Malta,Influenza,hospital,2022/23,18,2023-W05,2023-02-05,6.2,32,2
-MT,Malta,Influenza,hospital,2022/23,19,2023-W06,2023-02-12,9.1,44,4
+MT,Malta,Influenza,hospital,2022/23,19,2023-W06,2023-02-12,8.9,45,4
 MT,Malta,Influenza,hospital,2022/23,20,2023-W07,2023-02-19,13.5,52,7
 MT,Malta,Influenza,hospital,2022/23,21,2023-W08,2023-02-26,8.2,49,4
 MT,Malta,Influenza,hospital,2022/23,22,2023-W09,2023-03-05,7.5,40,3
@@ -21535,7 +21535,7 @@ MT,Malta,Influenza,hospital,2022/23,30,2023-W17,2023-04-30,2.9,34,1
 MT,Malta,Influenza,hospital,2022/23,31,2023-W18,2023-05-07,3.3,30,1
 MT,Malta,Influenza,hospital,2022/23,32,2023-W19,2023-05-14,0.0,20,0
 MT,Malta,Influenza,hospital,2022/23,33,2023-W20,2023-05-21,0.0,34,0
-MT,Malta,Influenza,hospital,,,2023-W21,2023-05-28,0.0,24,0
+MT,Malta,Influenza,hospital,,,2023-W21,2023-05-28,0.0,23,0
 MT,Malta,Influenza,hospital,,,2023-W22,2023-06-04,0.0,40,0
 MT,Malta,Influenza,hospital,,,2023-W23,2023-06-11,0.0,31,0
 MT,Malta,Influenza,hospital,,,2023-W24,2023-06-18,0.0,30,0
@@ -21577,7 +21577,7 @@ MT,Malta,Influenza,hospital,2023/24,20,2024-W07,2024-02-18,20.8,53,11
 MT,Malta,Influenza,hospital,2023/24,21,2024-W08,2024-02-25,2.0,49,1
 MT,Malta,Influenza,hospital,2023/24,22,2024-W09,2024-03-03,2.6,39,1
 MT,Malta,Influenza,hospital,2023/24,23,2024-W10,2024-03-10,7.5,40,3
-MT,Malta,Influenza,hospital,2023/24,24,2024-W11,2024-03-17,6.5,46,3
+MT,Malta,Influenza,hospital,2023/24,24,2024-W11,2024-03-17,6.4,47,3
 MT,Malta,Influenza,hospital,2023/24,25,2024-W12,2024-03-24,2.3,43,1
 MT,Malta,Influenza,hospital,2023/24,26,2024-W13,2024-03-31,2.3,44,1
 MT,Malta,Influenza,hospital,2023/24,27,2024-W14,2024-04-07,0.0,62,0
@@ -21590,7 +21590,7 @@ MT,Malta,Influenza,hospital,2023/24,33,2024-W20,2024-05-19,4.3,47,2
 MT,Malta,Influenza,hospital,,,2024-W21,2024-05-26,2.1,48,1
 MT,Malta,Influenza,hospital,,,2024-W22,2024-06-02,0.0,29,0
 MT,Malta,Influenza,hospital,,,2024-W23,2024-06-09,0.0,52,0
-MT,Malta,Influenza,hospital,,,2024-W24,2024-06-16,5.6,36,2
+MT,Malta,Influenza,hospital,,,2024-W24,2024-06-16,5.4,37,2
 MT,Malta,Influenza,hospital,,,2024-W25,2024-06-23,2.2,45,1
 MT,Malta,Influenza,hospital,,,2024-W26,2024-06-30,8.9,45,4
 MT,Malta,Influenza,hospital,,,2024-W27,2024-07-07,8.9,56,5
@@ -21720,7 +21720,7 @@ MT,Malta,Influenza,hospital,2026/27,7,2026-W46,2026-11-15,12.8,39,5
 MT,Malta,Influenza,hospital,2026/27,8,2026-W47,2026-11-22,30.4,23,7
 MT,Malta,Influenza,hospital,2026/27,9,2026-W48,2026-11-29,27.3,11,3
 MT,Malta,Influenza,hospital,2026/27,10,2026-W49,2026-12-06,37.5,16,6
-MT,Malta,Influenza,hospital,2026/27,11,2026-W50,2026-12-13,25.0,16,4
+MT,Malta,Influenza,hospital,2026/27,11,2026-W50,2026-12-13,25.0,24,6
 MT,Malta,Influenza,hospital,2026/27,12,2026-W51,2026-12-20,7.7,39,3
 MT,Malta,Influenza,primary care,2014/15,15,2015-W02,2015-01-11,66.7,3,2
 MT,Malta,Influenza,primary care,2014/15,16,2015-W03,2015-01-18,100.0,1,1
@@ -21840,7 +21840,7 @@ MT,Malta,RSV,hospital,2022/23,15,2023-W02,2023-01-15,11.1,36,4
 MT,Malta,RSV,hospital,2022/23,16,2023-W03,2023-01-22,27.6,29,8
 MT,Malta,RSV,hospital,2022/23,17,2023-W04,2023-01-29,19.4,31,6
 MT,Malta,RSV,hospital,2022/23,18,2023-W05,2023-02-05,0.0,32,0
-MT,Malta,RSV,hospital,2022/23,19,2023-W06,2023-02-12,0.0,44,0
+MT,Malta,RSV,hospital,2022/23,19,2023-W06,2023-02-12,2.2,45,1
 MT,Malta,RSV,hospital,2022/23,20,2023-W07,2023-02-19,0.0,52,0
 MT,Malta,RSV,hospital,2022/23,21,2023-W08,2023-02-26,2.0,49,1
 MT,Malta,RSV,hospital,2022/23,22,2023-W09,2023-03-05,2.5,40,1
@@ -21855,7 +21855,7 @@ MT,Malta,RSV,hospital,2022/23,30,2023-W17,2023-04-30,0.0,34,0
 MT,Malta,RSV,hospital,2022/23,31,2023-W18,2023-05-07,0.0,30,0
 MT,Malta,RSV,hospital,2022/23,32,2023-W19,2023-05-14,0.0,20,0
 MT,Malta,RSV,hospital,2022/23,33,2023-W20,2023-05-21,8.8,34,3
-MT,Malta,RSV,hospital,,,2023-W21,2023-05-28,16.7,24,4
+MT,Malta,RSV,hospital,,,2023-W21,2023-05-28,17.4,23,4
 MT,Malta,RSV,hospital,,,2023-W22,2023-06-04,2.5,40,1
 MT,Malta,RSV,hospital,,,2023-W23,2023-06-11,3.2,31,1
 MT,Malta,RSV,hospital,,,2023-W24,2023-06-18,3.3,30,1
@@ -21897,7 +21897,7 @@ MT,Malta,RSV,hospital,2023/24,20,2024-W07,2024-02-18,1.9,53,1
 MT,Malta,RSV,hospital,2023/24,21,2024-W08,2024-02-25,4.1,49,2
 MT,Malta,RSV,hospital,2023/24,22,2024-W09,2024-03-03,2.6,39,1
 MT,Malta,RSV,hospital,2023/24,23,2024-W10,2024-03-10,2.5,40,1
-MT,Malta,RSV,hospital,2023/24,24,2024-W11,2024-03-17,0.0,46,0
+MT,Malta,RSV,hospital,2023/24,24,2024-W11,2024-03-17,0.0,47,0
 MT,Malta,RSV,hospital,2023/24,25,2024-W12,2024-03-24,0.0,43,0
 MT,Malta,RSV,hospital,2023/24,26,2024-W13,2024-03-31,0.0,44,0
 MT,Malta,RSV,hospital,2023/24,27,2024-W14,2024-04-07,0.0,62,0
@@ -21910,7 +21910,7 @@ MT,Malta,RSV,hospital,2023/24,33,2024-W20,2024-05-19,0.0,47,0
 MT,Malta,RSV,hospital,,,2024-W21,2024-05-26,0.0,48,0
 MT,Malta,RSV,hospital,,,2024-W22,2024-06-02,0.0,29,0
 MT,Malta,RSV,hospital,,,2024-W23,2024-06-09,0.0,52,0
-MT,Malta,RSV,hospital,,,2024-W24,2024-06-16,0.0,36,0
+MT,Malta,RSV,hospital,,,2024-W24,2024-06-16,0.0,37,0
 MT,Malta,RSV,hospital,,,2024-W25,2024-06-23,0.0,45,0
 MT,Malta,RSV,hospital,,,2024-W26,2024-06-30,0.0,45,0
 MT,Malta,RSV,hospital,,,2024-W27,2024-07-07,0.0,56,0
@@ -21991,24 +21991,24 @@ MT,Malta,RSV,hospital,2025/26,10,2025-W49,2025-12-07,15.1,53,8
 MT,Malta,RSV,hospital,2025/26,11,2025-W50,2025-12-14,13.8,80,11
 MT,Malta,RSV,hospital,2025/26,12,2025-W51,2025-12-21,11.3,97,11
 MT,Malta,RSV,hospital,2025/26,13,2025-W52,2025-12-28,11.9,101,12
-MT,Malta,RSV,hospital,2025/26,14,2026-W01,2026-01-04,2.3,86,2
-MT,Malta,RSV,hospital,2025/26,15,2026-W02,2026-01-11,4.7,64,3
-MT,Malta,RSV,hospital,2025/26,16,2026-W03,2026-01-18,11.9,59,7
-MT,Malta,RSV,hospital,2025/26,17,2026-W04,2026-01-25,7.2,69,5
-MT,Malta,RSV,hospital,2025/26,18,2026-W05,2026-02-01,11.1,45,5
-MT,Malta,RSV,hospital,2025/26,19,2026-W06,2026-02-08,11.1,54,6
-MT,Malta,RSV,hospital,2025/26,20,2026-W07,2026-02-15,10.9,64,7
-MT,Malta,RSV,hospital,2025/26,21,2026-W08,2026-02-22,8.1,37,3
-MT,Malta,RSV,hospital,2025/26,22,2026-W09,2026-03-01,11.1,45,5
-MT,Malta,RSV,hospital,2025/26,23,2026-W10,2026-03-08,4.1,49,2
-MT,Malta,RSV,hospital,2025/26,24,2026-W11,2026-03-15,3.1,32,1
-MT,Malta,RSV,hospital,2025/26,25,2026-W12,2026-03-22,1.9,53,1
-MT,Malta,RSV,hospital,2025/26,26,2026-W13,2026-03-29,0.0,52,0
+MT,Malta,RSV,hospital,2025/26,14,2026-W01,2026-01-04,12.8,86,11
+MT,Malta,RSV,hospital,2025/26,15,2026-W02,2026-01-11,21.9,64,14
+MT,Malta,RSV,hospital,2025/26,16,2026-W03,2026-01-18,33.9,59,20
+MT,Malta,RSV,hospital,2025/26,17,2026-W04,2026-01-25,30.4,69,21
+MT,Malta,RSV,hospital,2025/26,18,2026-W05,2026-02-01,26.7,45,12
+MT,Malta,RSV,hospital,2025/26,19,2026-W06,2026-02-08,33.3,54,18
+MT,Malta,RSV,hospital,2025/26,20,2026-W07,2026-02-15,32.8,64,21
+MT,Malta,RSV,hospital,2025/26,21,2026-W08,2026-02-22,29.7,37,11
+MT,Malta,RSV,hospital,2025/26,22,2026-W09,2026-03-01,24.4,45,11
+MT,Malta,RSV,hospital,2025/26,23,2026-W10,2026-03-08,12.2,49,6
+MT,Malta,RSV,hospital,2025/26,24,2026-W11,2026-03-15,12.5,32,4
+MT,Malta,RSV,hospital,2025/26,25,2026-W12,2026-03-22,5.7,53,3
+MT,Malta,RSV,hospital,2025/26,26,2026-W13,2026-03-29,9.6,52,5
 MT,Malta,RSV,hospital,2025/26,27,2026-W14,2026-04-05,3.4,29,1
 MT,Malta,RSV,hospital,2025/26,28,2026-W15,2026-04-12,0.0,25,0
 MT,Malta,RSV,hospital,2025/26,29,2026-W16,2026-04-19,0.0,36,0
 MT,Malta,RSV,hospital,2025/26,30,2026-W17,2026-04-26,0.0,18,0
-MT,Malta,RSV,hospital,2025/26,31,2026-W18,2026-05-03,5.0,20,1
+MT,Malta,RSV,hospital,2025/26,31,2026-W18,2026-05-03,10.0,20,2
 MT,Malta,RSV,hospital,2025/26,32,2026-W19,2026-05-10,0.0,24,0
 MT,Malta,RSV,hospital,2025/26,33,2026-W20,2026-05-17,0.0,19,0
 MT,Malta,RSV,hospital,,,2026-W21,2026-05-24,0.0,29,0
@@ -22040,7 +22040,7 @@ MT,Malta,RSV,hospital,2026/27,7,2026-W46,2026-11-15,0.0,39,0
 MT,Malta,RSV,hospital,2026/27,8,2026-W47,2026-11-22,0.0,23,0
 MT,Malta,RSV,hospital,2026/27,9,2026-W48,2026-11-29,0.0,11,0
 MT,Malta,RSV,hospital,2026/27,10,2026-W49,2026-12-06,0.0,16,0
-MT,Malta,RSV,hospital,2026/27,11,2026-W50,2026-12-13,0.0,16,0
+MT,Malta,RSV,hospital,2026/27,11,2026-W50,2026-12-13,0.0,24,0
 MT,Malta,RSV,hospital,2026/27,12,2026-W51,2026-12-20,7.7,39,3
 MT,Malta,SARS-CoV-2,hospital,2020/21,19,2021-W05,2021-02-07,67.6,34,23
 MT,Malta,SARS-CoV-2,hospital,2020/21,20,2021-W06,2021-02-14,73.5,34,25
@@ -22162,7 +22162,7 @@ MT,Malta,SARS-CoV-2,hospital,2022/23,30,2023-W17,2023-04-30,0.0,35,0
 MT,Malta,SARS-CoV-2,hospital,2022/23,31,2023-W18,2023-05-07,6.7,30,2
 MT,Malta,SARS-CoV-2,hospital,2022/23,32,2023-W19,2023-05-14,5.0,20,1
 MT,Malta,SARS-CoV-2,hospital,2022/23,33,2023-W20,2023-05-21,2.9,35,1
-MT,Malta,SARS-CoV-2,hospital,,,2023-W21,2023-05-28,8.0,25,2
+MT,Malta,SARS-CoV-2,hospital,,,2023-W21,2023-05-28,8.3,24,2
 MT,Malta,SARS-CoV-2,hospital,,,2023-W22,2023-06-04,5.4,37,2
 MT,Malta,SARS-CoV-2,hospital,,,2023-W23,2023-06-11,10.3,29,3
 MT,Malta,SARS-CoV-2,hospital,,,2023-W24,2023-06-18,6.7,30,2
@@ -22204,7 +22204,7 @@ MT,Malta,SARS-CoV-2,hospital,2023/24,20,2024-W07,2024-02-18,0.0,52,0
 MT,Malta,SARS-CoV-2,hospital,2023/24,21,2024-W08,2024-02-25,2.0,49,1
 MT,Malta,SARS-CoV-2,hospital,2023/24,22,2024-W09,2024-03-03,0.0,39,0
 MT,Malta,SARS-CoV-2,hospital,2023/24,23,2024-W10,2024-03-10,0.0,39,0
-MT,Malta,SARS-CoV-2,hospital,2023/24,24,2024-W11,2024-03-17,0.0,42,0
+MT,Malta,SARS-CoV-2,hospital,2023/24,24,2024-W11,2024-03-17,0.0,43,0
 MT,Malta,SARS-CoV-2,hospital,2023/24,25,2024-W12,2024-03-24,0.0,42,0
 MT,Malta,SARS-CoV-2,hospital,2023/24,26,2024-W13,2024-03-31,0.0,44,0
 MT,Malta,SARS-CoV-2,hospital,2023/24,27,2024-W14,2024-04-07,1.6,62,1
@@ -22347,7 +22347,7 @@ MT,Malta,SARS-CoV-2,hospital,2026/27,7,2026-W46,2026-11-15,10.5,38,4
 MT,Malta,SARS-CoV-2,hospital,2026/27,8,2026-W47,2026-11-22,8.7,23,2
 MT,Malta,SARS-CoV-2,hospital,2026/27,9,2026-W48,2026-11-29,9.1,11,1
 MT,Malta,SARS-CoV-2,hospital,2026/27,10,2026-W49,2026-12-06,6.2,16,1
-MT,Malta,SARS-CoV-2,hospital,2026/27,11,2026-W50,2026-12-13,6.2,16,1
+MT,Malta,SARS-CoV-2,hospital,2026/27,11,2026-W50,2026-12-13,4.2,24,1
 MT,Malta,SARS-CoV-2,hospital,2026/27,12,2026-W51,2026-12-20,5.3,38,2
 MT,Malta,SARS-CoV-2,primary care,2023/24,4,2023-W43,2023-10-29,12.5,8,1
 NL,Netherlands,Influenza,primary care,2014/15,1,2014-W40,2014-10-05,0.0,6,0
@@ -22945,8 +22945,8 @@ NL,Netherlands,Influenza,primary care,2026/27,6,2026-W45,2026-11-08,3.6,55,2
 NL,Netherlands,Influenza,primary care,2026/27,7,2026-W46,2026-11-15,6.4,47,3
 NL,Netherlands,Influenza,primary care,2026/27,8,2026-W47,2026-11-22,13.2,68,9
 NL,Netherlands,Influenza,primary care,2026/27,9,2026-W48,2026-11-29,7.7,65,5
-NL,Netherlands,Influenza,primary care,2026/27,10,2026-W49,2026-12-06,30.1,93,28
-NL,Netherlands,Influenza,primary care,2026/27,11,2026-W50,2026-12-13,20.0,85,17
+NL,Netherlands,Influenza,primary care,2026/27,10,2026-W49,2026-12-06,30.5,95,29
+NL,Netherlands,Influenza,primary care,2026/27,11,2026-W50,2026-12-13,19.0,105,20
 NL,Netherlands,Influenza,primary care,2026/27,12,2026-W51,2026-12-20,20.0,65,13
 NL,Netherlands,RSV,primary care,2016/17,1,2016-W40,2016-10-09,9.1,11,1
 NL,Netherlands,RSV,primary care,2016/17,2,2016-W41,2016-10-16,0.0,7,0
@@ -23458,8 +23458,8 @@ NL,Netherlands,RSV,primary care,2026/27,6,2026-W45,2026-11-08,0.0,55,0
 NL,Netherlands,RSV,primary care,2026/27,7,2026-W46,2026-11-15,2.1,47,1
 NL,Netherlands,RSV,primary care,2026/27,8,2026-W47,2026-11-22,4.4,68,3
 NL,Netherlands,RSV,primary care,2026/27,9,2026-W48,2026-11-29,4.6,65,3
-NL,Netherlands,RSV,primary care,2026/27,10,2026-W49,2026-12-06,3.2,93,3
-NL,Netherlands,RSV,primary care,2026/27,11,2026-W50,2026-12-13,8.2,85,7
+NL,Netherlands,RSV,primary care,2026/27,10,2026-W49,2026-12-06,3.2,95,3
+NL,Netherlands,RSV,primary care,2026/27,11,2026-W50,2026-12-13,7.6,105,8
 NL,Netherlands,RSV,primary care,2026/27,12,2026-W51,2026-12-20,3.1,65,2
 NL,Netherlands,SARS-CoV-2,primary care,2019/20,19,2020-W06,2020-02-09,0.0,70,0
 NL,Netherlands,SARS-CoV-2,primary care,2019/20,20,2020-W07,2020-02-16,0.0,92,0
@@ -23817,8 +23817,8 @@ NL,Netherlands,SARS-CoV-2,primary care,2026/27,6,2026-W45,2026-11-08,10.9,55,6
 NL,Netherlands,SARS-CoV-2,primary care,2026/27,7,2026-W46,2026-11-15,8.5,47,4
 NL,Netherlands,SARS-CoV-2,primary care,2026/27,8,2026-W47,2026-11-22,11.8,68,8
 NL,Netherlands,SARS-CoV-2,primary care,2026/27,9,2026-W48,2026-11-29,13.8,65,9
-NL,Netherlands,SARS-CoV-2,primary care,2026/27,10,2026-W49,2026-12-06,20.4,93,19
-NL,Netherlands,SARS-CoV-2,primary care,2026/27,11,2026-W50,2026-12-13,20.0,85,17
+NL,Netherlands,SARS-CoV-2,primary care,2026/27,10,2026-W49,2026-12-06,21.1,95,20
+NL,Netherlands,SARS-CoV-2,primary care,2026/27,11,2026-W50,2026-12-13,23.8,105,25
 NL,Netherlands,SARS-CoV-2,primary care,2026/27,12,2026-W51,2026-12-20,12.3,65,8
 NO,Norway,Influenza,hospital,,,2022-W25,2022-06-26,0.0,1470,0
 NO,Norway,Influenza,hospital,,,2022-W26,2022-07-03,0.0,1437,0
@@ -24487,9 +24487,9 @@ NO,Norway,Influenza,primary care,2026/27,5,2026-W44,2026-11-01,8.3,24,2
 NO,Norway,Influenza,primary care,2026/27,6,2026-W45,2026-11-08,4.0,25,1
 NO,Norway,Influenza,primary care,2026/27,7,2026-W46,2026-11-15,23.1,26,6
 NO,Norway,Influenza,primary care,2026/27,8,2026-W47,2026-11-22,7.7,26,2
-NO,Norway,Influenza,primary care,2026/27,9,2026-W48,2026-11-29,20.0,40,8
+NO,Norway,Influenza,primary care,2026/27,9,2026-W48,2026-11-29,22.5,40,9
 NO,Norway,Influenza,primary care,2026/27,10,2026-W49,2026-12-06,20.4,49,10
-NO,Norway,Influenza,primary care,2026/27,11,2026-W50,2026-12-13,17.3,52,9
+NO,Norway,Influenza,primary care,2026/27,11,2026-W50,2026-12-13,18.5,54,10
 NO,Norway,Influenza,primary care,2026/27,12,2026-W51,2026-12-20,14.9,74,11
 NO,Norway,RSV,hospital,,,2024-W27,2024-07-07,0.0,598,0
 NO,Norway,RSV,hospital,,,2024-W28,2024-07-14,0.0,575,0
@@ -24836,7 +24836,7 @@ NO,Norway,RSV,primary care,2026/27,7,2026-W46,2026-11-15,0.0,26,0
 NO,Norway,RSV,primary care,2026/27,8,2026-W47,2026-11-22,0.0,26,0
 NO,Norway,RSV,primary care,2026/27,9,2026-W48,2026-11-29,0.0,40,0
 NO,Norway,RSV,primary care,2026/27,10,2026-W49,2026-12-06,0.0,49,0
-NO,Norway,RSV,primary care,2026/27,11,2026-W50,2026-12-13,0.0,52,0
+NO,Norway,RSV,primary care,2026/27,11,2026-W50,2026-12-13,0.0,54,0
 NO,Norway,RSV,primary care,2026/27,12,2026-W51,2026-12-20,0.0,74,0
 NO,Norway,SARS-CoV-2,primary care,2020/21,6,2020-W45,2020-11-08,33.3,3,1
 NO,Norway,SARS-CoV-2,primary care,2020/21,7,2020-W46,2020-11-15,0.0,7,0
@@ -26418,9 +26418,9 @@ PT,Portugal,Influenza,primary care,2026/27,5,2026-W44,2026-11-01,0.0,17,0
 PT,Portugal,Influenza,primary care,2026/27,6,2026-W45,2026-11-08,0.0,15,0
 PT,Portugal,Influenza,primary care,2026/27,7,2026-W46,2026-11-15,0.0,19,0
 PT,Portugal,Influenza,primary care,2026/27,8,2026-W47,2026-11-22,0.0,19,0
-PT,Portugal,Influenza,primary care,2026/27,9,2026-W48,2026-11-29,0.0,14,0
-PT,Portugal,Influenza,primary care,2026/27,10,2026-W49,2026-12-06,0.0,9,0
-PT,Portugal,Influenza,primary care,2026/27,11,2026-W50,2026-12-13,6.2,0,0
+PT,Portugal,Influenza,primary care,2026/27,9,2026-W48,2026-11-29,0.0,15,0
+PT,Portugal,Influenza,primary care,2026/27,10,2026-W49,2026-12-06,0.0,14,0
+PT,Portugal,Influenza,primary care,2026/27,11,2026-W50,2026-12-13,6.2,16,1
 PT,Portugal,Influenza,primary care,2026/27,12,2026-W51,2026-12-20,20.0,5,1
 PT,Portugal,RSV,primary care,2020/21,3,2020-W42,2020-10-18,0.0,2,0
 PT,Portugal,RSV,primary care,2020/21,4,2020-W43,2020-10-25,0.0,9,0
@@ -26680,9 +26680,9 @@ PT,Portugal,RSV,primary care,2026/27,5,2026-W44,2026-11-01,0.0,17,0
 PT,Portugal,RSV,primary care,2026/27,6,2026-W45,2026-11-08,0.0,15,0
 PT,Portugal,RSV,primary care,2026/27,7,2026-W46,2026-11-15,5.3,19,1
 PT,Portugal,RSV,primary care,2026/27,8,2026-W47,2026-11-22,0.0,19,0
-PT,Portugal,RSV,primary care,2026/27,9,2026-W48,2026-11-29,0.0,14,0
-PT,Portugal,RSV,primary care,2026/27,10,2026-W49,2026-12-06,33.3,9,3
-PT,Portugal,RSV,primary care,2026/27,11,2026-W50,2026-12-13,12.5,0,0
+PT,Portugal,RSV,primary care,2026/27,9,2026-W48,2026-11-29,0.0,15,0
+PT,Portugal,RSV,primary care,2026/27,10,2026-W49,2026-12-06,42.9,14,6
+PT,Portugal,RSV,primary care,2026/27,11,2026-W50,2026-12-13,12.5,16,2
 PT,Portugal,RSV,primary care,2026/27,12,2026-W51,2026-12-20,20.0,5,1
 PT,Portugal,SARS-CoV-2,primary care,2020/21,3,2020-W42,2020-10-18,0.0,2,0
 PT,Portugal,SARS-CoV-2,primary care,2020/21,4,2020-W43,2020-10-25,0.0,9,0
@@ -26941,9 +26941,9 @@ PT,Portugal,SARS-CoV-2,primary care,2026/27,5,2026-W44,2026-11-01,11.8,17,2
 PT,Portugal,SARS-CoV-2,primary care,2026/27,6,2026-W45,2026-11-08,26.7,15,4
 PT,Portugal,SARS-CoV-2,primary care,2026/27,7,2026-W46,2026-11-15,15.8,19,3
 PT,Portugal,SARS-CoV-2,primary care,2026/27,8,2026-W47,2026-11-22,0.0,19,0
-PT,Portugal,SARS-CoV-2,primary care,2026/27,9,2026-W48,2026-11-29,0.0,14,0
-PT,Portugal,SARS-CoV-2,primary care,2026/27,10,2026-W49,2026-12-06,0.0,9,0
-PT,Portugal,SARS-CoV-2,primary care,2026/27,11,2026-W50,2026-12-13,18.8,0,0
+PT,Portugal,SARS-CoV-2,primary care,2026/27,9,2026-W48,2026-11-29,0.0,15,0
+PT,Portugal,SARS-CoV-2,primary care,2026/27,10,2026-W49,2026-12-06,7.1,14,1
+PT,Portugal,SARS-CoV-2,primary care,2026/27,11,2026-W50,2026-12-13,18.8,16,3
 PT,Portugal,SARS-CoV-2,primary care,2026/27,12,2026-W51,2026-12-20,0.0,5,0
 RO,Romania,Influenza,hospital,2021/22,7,2021-W46,2021-11-21,0.0,7,0
 RO,Romania,Influenza,hospital,2021/22,8,2021-W47,2021-11-28,0.0,8,0
@@ -27094,7 +27094,7 @@ RO,Romania,Influenza,hospital,2026/27,7,2026-W46,2026-11-15,13.3,15,2
 RO,Romania,Influenza,hospital,2026/27,8,2026-W47,2026-11-22,33.3,15,5
 RO,Romania,Influenza,hospital,2026/27,9,2026-W48,2026-11-29,5.6,18,1
 RO,Romania,Influenza,hospital,2026/27,10,2026-W49,2026-12-06,47.1,17,8
-RO,Romania,Influenza,hospital,2026/27,11,2026-W50,2026-12-13,20.0,20,4
+RO,Romania,Influenza,hospital,2026/27,11,2026-W50,2026-12-13,22.7,22,5
 RO,Romania,Influenza,hospital,2026/27,12,2026-W51,2026-12-20,39.1,23,9
 RO,Romania,Influenza,primary care,2014/15,12,2014-W51,2014-12-21,25.0,4,1
 RO,Romania,Influenza,primary care,2014/15,14,2015-W01,2015-01-04,11.1,9,1
@@ -27361,7 +27361,7 @@ RO,Romania,RSV,hospital,2026/27,7,2026-W46,2026-11-15,0.0,15,0
 RO,Romania,RSV,hospital,2026/27,8,2026-W47,2026-11-22,0.0,15,0
 RO,Romania,RSV,hospital,2026/27,9,2026-W48,2026-11-29,0.0,18,0
 RO,Romania,RSV,hospital,2026/27,10,2026-W49,2026-12-06,0.0,17,0
-RO,Romania,RSV,hospital,2026/27,11,2026-W50,2026-12-13,0.0,20,0
+RO,Romania,RSV,hospital,2026/27,11,2026-W50,2026-12-13,0.0,22,0
 RO,Romania,RSV,hospital,2026/27,12,2026-W51,2026-12-20,0.0,23,0
 RO,Romania,RSV,primary care,2026/27,1,2026-W40,2026-10-04,0.0,15,0
 RO,Romania,RSV,primary care,2026/27,2,2026-W41,2026-10-11,0.0,11,0
@@ -27524,7 +27524,7 @@ RO,Romania,SARS-CoV-2,hospital,2026/27,7,2026-W46,2026-11-15,0.0,15,0
 RO,Romania,SARS-CoV-2,hospital,2026/27,8,2026-W47,2026-11-22,13.3,15,2
 RO,Romania,SARS-CoV-2,hospital,2026/27,9,2026-W48,2026-11-29,5.6,18,1
 RO,Romania,SARS-CoV-2,hospital,2026/27,10,2026-W49,2026-12-06,0.0,17,0
-RO,Romania,SARS-CoV-2,hospital,2026/27,11,2026-W50,2026-12-13,5.0,20,1
+RO,Romania,SARS-CoV-2,hospital,2026/27,11,2026-W50,2026-12-13,4.5,22,1
 RO,Romania,SARS-CoV-2,hospital,2026/27,12,2026-W51,2026-12-20,0.0,22,0
 SE,Sweden,Influenza,primary care,2014/15,1,2014-W40,2014-10-05,0.0,17,0
 SE,Sweden,Influenza,primary care,2014/15,2,2014-W41,2014-10-12,0.0,21,0
@@ -28783,7 +28783,7 @@ SI,Slovenia,Influenza,primary care,2026/27,7,2026-W46,2026-11-15,10.3,58,6
 SI,Slovenia,Influenza,primary care,2026/27,8,2026-W47,2026-11-22,14.3,49,7
 SI,Slovenia,Influenza,primary care,2026/27,9,2026-W48,2026-11-29,8.6,58,5
 SI,Slovenia,Influenza,primary care,2026/27,10,2026-W49,2026-12-06,18.2,55,10
-SI,Slovenia,Influenza,primary care,2026/27,11,2026-W50,2026-12-13,16.9,59,10
+SI,Slovenia,Influenza,primary care,2026/27,11,2026-W50,2026-12-13,16.7,60,10
 SI,Slovenia,Influenza,primary care,2026/27,12,2026-W51,2026-12-20,35.7,56,20
 SI,Slovenia,RSV,primary care,2016/17,1,2016-W40,2016-10-09,0.0,3,0
 SI,Slovenia,RSV,primary care,2016/17,2,2016-W41,2016-10-16,0.0,6,0
@@ -29243,7 +29243,7 @@ SI,Slovenia,RSV,primary care,2026/27,7,2026-W46,2026-11-15,0.0,58,0
 SI,Slovenia,RSV,primary care,2026/27,8,2026-W47,2026-11-22,0.0,49,0
 SI,Slovenia,RSV,primary care,2026/27,9,2026-W48,2026-11-29,0.0,58,0
 SI,Slovenia,RSV,primary care,2026/27,10,2026-W49,2026-12-06,0.0,55,0
-SI,Slovenia,RSV,primary care,2026/27,11,2026-W50,2026-12-13,0.0,59,0
+SI,Slovenia,RSV,primary care,2026/27,11,2026-W50,2026-12-13,0.0,60,0
 SI,Slovenia,RSV,primary care,2026/27,12,2026-W51,2026-12-20,0.0,56,0
 SI,Slovenia,SARS-CoV-2,primary care,2020/21,11,2020-W50,2020-12-13,33.3,3,1
 SI,Slovenia,SARS-CoV-2,primary care,2020/21,12,2020-W51,2020-12-20,40.0,5,2
@@ -29556,7 +29556,7 @@ SI,Slovenia,SARS-CoV-2,primary care,2026/27,7,2026-W46,2026-11-15,10.3,58,6
 SI,Slovenia,SARS-CoV-2,primary care,2026/27,8,2026-W47,2026-11-22,16.3,49,8
 SI,Slovenia,SARS-CoV-2,primary care,2026/27,9,2026-W48,2026-11-29,17.2,58,10
 SI,Slovenia,SARS-CoV-2,primary care,2026/27,10,2026-W49,2026-12-06,10.9,55,6
-SI,Slovenia,SARS-CoV-2,primary care,2026/27,11,2026-W50,2026-12-13,20.3,59,12
+SI,Slovenia,SARS-CoV-2,primary care,2026/27,11,2026-W50,2026-12-13,20.0,60,12
 SI,Slovenia,SARS-CoV-2,primary care,2026/27,12,2026-W51,2026-12-20,23.2,56,13
 SK,Slovakia,Influenza,hospital,2022/23,8,2022-W47,2022-11-27,50.0,2,1
 SK,Slovakia,Influenza,hospital,2022/23,9,2022-W48,2022-12-04,33.3,3,1
@@ -29868,8 +29868,8 @@ SK,Slovakia,Influenza,primary care,2026/27,6,2026-W45,2026-11-08,0.0,26,0
 SK,Slovakia,Influenza,primary care,2026/27,7,2026-W46,2026-11-15,1.4,71,1
 SK,Slovakia,Influenza,primary care,2026/27,8,2026-W47,2026-11-22,0.0,69,0
 SK,Slovakia,Influenza,primary care,2026/27,9,2026-W48,2026-11-29,8.2,49,4
-SK,Slovakia,Influenza,primary care,2026/27,10,2026-W49,2026-12-06,2.4,41,1
-SK,Slovakia,Influenza,primary care,2026/27,11,2026-W50,2026-12-13,25.6,39,10
+SK,Slovakia,Influenza,primary care,2026/27,10,2026-W49,2026-12-06,2.3,43,1
+SK,Slovakia,Influenza,primary care,2026/27,11,2026-W50,2026-12-13,15.1,73,11
 SK,Slovakia,Influenza,primary care,2026/27,12,2026-W51,2026-12-20,23.2,56,13
 SK,Slovakia,RSV,hospital,2022/23,8,2022-W47,2022-11-27,50.0,2,1
 SK,Slovakia,RSV,hospital,2022/23,9,2022-W48,2022-12-04,33.3,3,1
@@ -30123,8 +30123,8 @@ SK,Slovakia,RSV,primary care,2026/27,6,2026-W45,2026-11-08,0.0,17,0
 SK,Slovakia,RSV,primary care,2026/27,7,2026-W46,2026-11-15,0.0,56,0
 SK,Slovakia,RSV,primary care,2026/27,8,2026-W47,2026-11-22,0.0,59,0
 SK,Slovakia,RSV,primary care,2026/27,9,2026-W48,2026-11-29,0.0,35,0
-SK,Slovakia,RSV,primary care,2026/27,10,2026-W49,2026-12-06,0.0,34,0
-SK,Slovakia,RSV,primary care,2026/27,11,2026-W50,2026-12-13,0.0,33,0
+SK,Slovakia,RSV,primary care,2026/27,10,2026-W49,2026-12-06,0.0,36,0
+SK,Slovakia,RSV,primary care,2026/27,11,2026-W50,2026-12-13,0.0,61,0
 SK,Slovakia,RSV,primary care,2026/27,12,2026-W51,2026-12-20,2.3,44,1
 SK,Slovakia,SARS-CoV-2,hospital,2022/23,8,2022-W47,2022-11-27,0.0,2,0
 SK,Slovakia,SARS-CoV-2,hospital,2022/23,9,2022-W48,2022-12-04,66.7,3,2
@@ -30426,6 +30426,6 @@ SK,Slovakia,SARS-CoV-2,primary care,2026/27,6,2026-W45,2026-11-08,6.7,15,1
 SK,Slovakia,SARS-CoV-2,primary care,2026/27,7,2026-W46,2026-11-15,2.6,38,1
 SK,Slovakia,SARS-CoV-2,primary care,2026/27,8,2026-W47,2026-11-22,13.9,36,5
 SK,Slovakia,SARS-CoV-2,primary care,2026/27,9,2026-W48,2026-11-29,42.9,28,12
-SK,Slovakia,SARS-CoV-2,primary care,2026/27,10,2026-W49,2026-12-06,82.6,23,19
-SK,Slovakia,SARS-CoV-2,primary care,2026/27,11,2026-W50,2026-12-13,47.6,21,10
+SK,Slovakia,SARS-CoV-2,primary care,2026/27,10,2026-W49,2026-12-06,79.2,24,19
+SK,Slovakia,SARS-CoV-2,primary care,2026/27,11,2026-W50,2026-12-13,28.2,39,11
 SK,Slovakia,SARS-CoV-2,primary care,2026/27,12,2026-W51,2026-12-20,57.1,35,20

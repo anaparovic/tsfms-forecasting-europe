@@ -1409,22 +1409,22 @@ positivity,hospital,Influenza,Estonia,EE,2026-W31,2026-08-02,total,1.4,%,71,1
 positivity,hospital,Influenza,Estonia,EE,2026-W32,2026-08-09,total,0.0,%,79,0
 positivity,hospital,Influenza,Estonia,EE,2026-W33,2026-08-16,total,1.2,%,82,1
 positivity,hospital,Influenza,Estonia,EE,2026-W34,2026-08-23,total,1.4,%,71,1
-positivity,hospital,Influenza,Estonia,EE,2026-W35,2026-08-30,total,1.4,%,72,1
+positivity,hospital,Influenza,Estonia,EE,2026-W35,2026-08-30,total,1.4,%,73,1
 positivity,hospital,Influenza,Estonia,EE,2026-W36,2026-09-06,total,2.5,%,79,2
 positivity,hospital,Influenza,Estonia,EE,2026-W37,2026-09-13,total,1.0,%,101,1
 positivity,hospital,Influenza,Estonia,EE,2026-W38,2026-09-20,total,1.0,%,101,1
-positivity,hospital,Influenza,Estonia,EE,2026-W39,2026-09-27,total,1.6,%,125,2
+positivity,hospital,Influenza,Estonia,EE,2026-W39,2026-09-27,total,1.6,%,127,2
 positivity,hospital,Influenza,Estonia,EE,2026-W40,2026-10-04,total,2.0,%,151,3
-positivity,hospital,Influenza,Estonia,EE,2026-W41,2026-10-11,total,5.3,%,132,7
-positivity,hospital,Influenza,Estonia,EE,2026-W42,2026-10-18,total,4.8,%,126,6
-positivity,hospital,Influenza,Estonia,EE,2026-W43,2026-10-25,total,5.8,%,139,8
-positivity,hospital,Influenza,Estonia,EE,2026-W44,2026-11-01,total,5.5,%,146,8
-positivity,hospital,Influenza,Estonia,EE,2026-W45,2026-11-08,total,13.9,%,108,15
-positivity,hospital,Influenza,Estonia,EE,2026-W46,2026-11-15,total,14.5,%,152,22
-positivity,hospital,Influenza,Estonia,EE,2026-W47,2026-11-22,total,26.5,%,151,40
-positivity,hospital,Influenza,Estonia,EE,2026-W48,2026-11-29,total,22.2,%,162,36
-positivity,hospital,Influenza,Estonia,EE,2026-W49,2026-12-06,total,28.8,%,118,34
-positivity,hospital,Influenza,Estonia,EE,2026-W50,2026-12-13,total,41.3,%,63,26
+positivity,hospital,Influenza,Estonia,EE,2026-W41,2026-10-11,total,6.0,%,134,8
+positivity,hospital,Influenza,Estonia,EE,2026-W42,2026-10-18,total,4.7,%,128,6
+positivity,hospital,Influenza,Estonia,EE,2026-W43,2026-10-25,total,6.3,%,142,9
+positivity,hospital,Influenza,Estonia,EE,2026-W44,2026-11-01,total,6.1,%,148,9
+positivity,hospital,Influenza,Estonia,EE,2026-W45,2026-11-08,total,14.4,%,111,16
+positivity,hospital,Influenza,Estonia,EE,2026-W46,2026-11-15,total,14.8,%,155,23
+positivity,hospital,Influenza,Estonia,EE,2026-W47,2026-11-22,total,27.8,%,158,44
+positivity,hospital,Influenza,Estonia,EE,2026-W48,2026-11-29,total,23.1,%,186,43
+positivity,hospital,Influenza,Estonia,EE,2026-W49,2026-12-06,total,28.1,%,153,43
+positivity,hospital,Influenza,Estonia,EE,2026-W50,2026-12-13,total,33.1,%,130,43
 positivity,hospital,Influenza,Estonia,EE,2026-W51,2026-12-20,total,43.4,%,76,33
 positivity,hospital,Influenza,Germany,DE,2022-W40,2022-10-09,total,1.1,%,647,7
 positivity,hospital,Influenza,Germany,DE,2022-W41,2022-10-16,total,3.1,%,735,23
@@ -2144,11 +2144,11 @@ positivity,hospital,Influenza,Ireland,IE,2026-W39,2026-09-27,total,6.0,%,84,5
 positivity,hospital,Influenza,Ireland,IE,2026-W40,2026-10-04,total,3.8,%,53,2
 positivity,hospital,Influenza,Ireland,IE,2026-W41,2026-10-11,total,4.9,%,81,4
 positivity,hospital,Influenza,Ireland,IE,2026-W42,2026-10-18,total,8.8,%,57,5
-positivity,hospital,Influenza,Ireland,IE,2026-W43,2026-10-25,total,8.0,%,87,7
+positivity,hospital,Influenza,Ireland,IE,2026-W43,2026-10-25,total,8.1,%,86,7
 positivity,hospital,Influenza,Ireland,IE,2026-W44,2026-11-01,total,11.4,%,70,8
 positivity,hospital,Influenza,Ireland,IE,2026-W45,2026-11-08,total,16.1,%,87,14
-positivity,hospital,Influenza,Ireland,IE,2026-W46,2026-11-15,total,12.4,%,97,12
-positivity,hospital,Influenza,Ireland,IE,2026-W47,2026-11-22,total,22.4,%,107,24
+positivity,hospital,Influenza,Ireland,IE,2026-W46,2026-11-15,total,12.6,%,95,12
+positivity,hospital,Influenza,Ireland,IE,2026-W47,2026-11-22,total,23.4,%,107,25
 positivity,hospital,Influenza,Ireland,IE,2026-W48,2026-11-29,total,21.0,%,124,26
 positivity,hospital,Influenza,Ireland,IE,2026-W49,2026-12-06,total,15.2,%,125,19
 positivity,hospital,Influenza,Ireland,IE,2026-W50,2026-12-13,total,24.1,%,145,35
@@ -2485,7 +2485,7 @@ positivity,hospital,Influenza,Malta,MT,2023-W02,2023-01-15,total,11.1,%,36,4
 positivity,hospital,Influenza,Malta,MT,2023-W03,2023-01-22,total,3.4,%,29,1
 positivity,hospital,Influenza,Malta,MT,2023-W04,2023-01-29,total,6.5,%,31,2
 positivity,hospital,Influenza,Malta,MT,2023-W05,2023-02-05,total,6.2,%,32,2
-positivity,hospital,Influenza,Malta,MT,2023-W06,2023-02-12,total,9.1,%,44,4
+positivity,hospital,Influenza,Malta,MT,2023-W06,2023-02-12,total,8.9,%,45,4
 positivity,hospital,Influenza,Malta,MT,2023-W07,2023-02-19,total,13.5,%,52,7
 positivity,hospital,Influenza,Malta,MT,2023-W08,2023-02-26,total,8.2,%,49,4
 positivity,hospital,Influenza,Malta,MT,2023-W09,2023-03-05,total,7.5,%,40,3
@@ -2500,7 +2500,7 @@ positivity,hospital,Influenza,Malta,MT,2023-W17,2023-04-30,total,2.9,%,34,1
 positivity,hospital,Influenza,Malta,MT,2023-W18,2023-05-07,total,3.3,%,30,1
 positivity,hospital,Influenza,Malta,MT,2023-W19,2023-05-14,total,0.0,%,20,0
 positivity,hospital,Influenza,Malta,MT,2023-W20,2023-05-21,total,0.0,%,34,0
-positivity,hospital,Influenza,Malta,MT,2023-W21,2023-05-28,total,0.0,%,24,0
+positivity,hospital,Influenza,Malta,MT,2023-W21,2023-05-28,total,0.0,%,23,0
 positivity,hospital,Influenza,Malta,MT,2023-W22,2023-06-04,total,0.0,%,40,0
 positivity,hospital,Influenza,Malta,MT,2023-W23,2023-06-11,total,0.0,%,31,0
 positivity,hospital,Influenza,Malta,MT,2023-W24,2023-06-18,total,0.0,%,30,0
@@ -2542,7 +2542,7 @@ positivity,hospital,Influenza,Malta,MT,2024-W07,2024-02-18,total,20.8,%,53,11
 positivity,hospital,Influenza,Malta,MT,2024-W08,2024-02-25,total,2.0,%,49,1
 positivity,hospital,Influenza,Malta,MT,2024-W09,2024-03-03,total,2.6,%,39,1
 positivity,hospital,Influenza,Malta,MT,2024-W10,2024-03-10,total,7.5,%,40,3
-positivity,hospital,Influenza,Malta,MT,2024-W11,2024-03-17,total,6.5,%,46,3
+positivity,hospital,Influenza,Malta,MT,2024-W11,2024-03-17,total,6.4,%,47,3
 positivity,hospital,Influenza,Malta,MT,2024-W12,2024-03-24,total,2.3,%,43,1
 positivity,hospital,Influenza,Malta,MT,2024-W13,2024-03-31,total,2.3,%,44,1
 positivity,hospital,Influenza,Malta,MT,2024-W14,2024-04-07,total,0.0,%,62,0
@@ -2555,7 +2555,7 @@ positivity,hospital,Influenza,Malta,MT,2024-W20,2024-05-19,total,4.3,%,47,2
 positivity,hospital,Influenza,Malta,MT,2024-W21,2024-05-26,total,2.1,%,48,1
 positivity,hospital,Influenza,Malta,MT,2024-W22,2024-06-02,total,0.0,%,29,0
 positivity,hospital,Influenza,Malta,MT,2024-W23,2024-06-09,total,0.0,%,52,0
-positivity,hospital,Influenza,Malta,MT,2024-W24,2024-06-16,total,5.6,%,36,2
+positivity,hospital,Influenza,Malta,MT,2024-W24,2024-06-16,total,5.4,%,37,2
 positivity,hospital,Influenza,Malta,MT,2024-W25,2024-06-23,total,2.2,%,45,1
 positivity,hospital,Influenza,Malta,MT,2024-W26,2024-06-30,total,8.9,%,45,4
 positivity,hospital,Influenza,Malta,MT,2024-W27,2024-07-07,total,8.9,%,56,5
@@ -2685,7 +2685,7 @@ positivity,hospital,Influenza,Malta,MT,2026-W46,2026-11-15,total,12.8,%,39,5
 positivity,hospital,Influenza,Malta,MT,2026-W47,2026-11-22,total,30.4,%,23,7
 positivity,hospital,Influenza,Malta,MT,2026-W48,2026-11-29,total,27.3,%,11,3
 positivity,hospital,Influenza,Malta,MT,2026-W49,2026-12-06,total,37.5,%,16,6
-positivity,hospital,Influenza,Malta,MT,2026-W50,2026-12-13,total,25.0,%,16,4
+positivity,hospital,Influenza,Malta,MT,2026-W50,2026-12-13,total,25.0,%,24,6
 positivity,hospital,Influenza,Malta,MT,2026-W51,2026-12-20,total,7.7,%,39,3
 positivity,hospital,Influenza,Norway,NO,2022-W25,2022-06-26,total,0.0,%,1470,0
 positivity,hospital,Influenza,Norway,NO,2022-W26,2022-07-03,total,0.0,%,1437,0
@@ -3069,7 +3069,7 @@ positivity,hospital,Influenza,Romania,RO,2026-W46,2026-11-15,total,13.3,%,15,2
 positivity,hospital,Influenza,Romania,RO,2026-W47,2026-11-22,total,33.3,%,15,5
 positivity,hospital,Influenza,Romania,RO,2026-W48,2026-11-29,total,5.6,%,18,1
 positivity,hospital,Influenza,Romania,RO,2026-W49,2026-12-06,total,47.1,%,17,8
-positivity,hospital,Influenza,Romania,RO,2026-W50,2026-12-13,total,20.0,%,20,4
+positivity,hospital,Influenza,Romania,RO,2026-W50,2026-12-13,total,22.7,%,22,5
 positivity,hospital,Influenza,Romania,RO,2026-W51,2026-12-20,total,39.1,%,23,9
 positivity,hospital,Influenza,Slovakia,SK,2022-W47,2022-11-27,total,50.0,%,2,1
 positivity,hospital,Influenza,Slovakia,SK,2022-W48,2022-12-04,total,33.3,%,3,1
@@ -3364,17 +3364,17 @@ positivity,hospital,Influenza,Spain,ES,2026-W36,2026-09-06,total,9.1,%,275,25
 positivity,hospital,Influenza,Spain,ES,2026-W37,2026-09-13,total,6.5,%,325,21
 positivity,hospital,Influenza,Spain,ES,2026-W38,2026-09-20,total,9.9,%,314,31
 positivity,hospital,Influenza,Spain,ES,2026-W39,2026-09-27,total,6.2,%,339,21
-positivity,hospital,Influenza,Spain,ES,2026-W40,2026-10-04,total,5.2,%,365,19
-positivity,hospital,Influenza,Spain,ES,2026-W41,2026-10-11,total,3.4,%,358,12
-positivity,hospital,Influenza,Spain,ES,2026-W42,2026-10-18,total,2.4,%,378,9
-positivity,hospital,Influenza,Spain,ES,2026-W43,2026-10-25,total,4.9,%,369,18
-positivity,hospital,Influenza,Spain,ES,2026-W44,2026-11-01,total,5.6,%,408,23
-positivity,hospital,Influenza,Spain,ES,2026-W45,2026-11-08,total,6.6,%,469,31
-positivity,hospital,Influenza,Spain,ES,2026-W46,2026-11-15,total,11.0,%,436,48
-positivity,hospital,Influenza,Spain,ES,2026-W47,2026-11-22,total,6.9,%,419,29
-positivity,hospital,Influenza,Spain,ES,2026-W48,2026-11-29,total,8.9,%,406,36
-positivity,hospital,Influenza,Spain,ES,2026-W49,2026-12-06,total,10.8,%,415,45
-positivity,hospital,Influenza,Spain,ES,2026-W50,2026-12-13,total,13.2,%,418,55
+positivity,hospital,Influenza,Spain,ES,2026-W40,2026-10-04,total,5.2,%,364,19
+positivity,hospital,Influenza,Spain,ES,2026-W41,2026-10-11,total,3.4,%,356,12
+positivity,hospital,Influenza,Spain,ES,2026-W42,2026-10-18,total,2.4,%,376,9
+positivity,hospital,Influenza,Spain,ES,2026-W43,2026-10-25,total,4.9,%,368,18
+positivity,hospital,Influenza,Spain,ES,2026-W44,2026-11-01,total,5.7,%,405,23
+positivity,hospital,Influenza,Spain,ES,2026-W45,2026-11-08,total,6.7,%,464,31
+positivity,hospital,Influenza,Spain,ES,2026-W46,2026-11-15,total,11.1,%,434,48
+positivity,hospital,Influenza,Spain,ES,2026-W47,2026-11-22,total,7.2,%,418,30
+positivity,hospital,Influenza,Spain,ES,2026-W48,2026-11-29,total,8.9,%,405,36
+positivity,hospital,Influenza,Spain,ES,2026-W49,2026-12-06,total,10.8,%,435,47
+positivity,hospital,Influenza,Spain,ES,2026-W50,2026-12-13,total,13.7,%,467,64
 positivity,hospital,Influenza,Spain,ES,2026-W51,2026-12-20,total,21.9,%,553,121
 positivity,hospital,RSV,Belgium,BE,2021-W03,2021-01-24,total,0.0,%,3,0
 positivity,hospital,RSV,Belgium,BE,2021-W04,2021-01-31,total,7.1,%,14,1
@@ -4723,22 +4723,22 @@ positivity,hospital,RSV,Estonia,EE,2026-W31,2026-08-02,total,0.0,%,66,0
 positivity,hospital,RSV,Estonia,EE,2026-W32,2026-08-09,total,0.0,%,71,0
 positivity,hospital,RSV,Estonia,EE,2026-W33,2026-08-16,total,0.0,%,75,0
 positivity,hospital,RSV,Estonia,EE,2026-W34,2026-08-23,total,0.0,%,63,0
-positivity,hospital,RSV,Estonia,EE,2026-W35,2026-08-30,total,1.5,%,67,1
+positivity,hospital,RSV,Estonia,EE,2026-W35,2026-08-30,total,1.5,%,68,1
 positivity,hospital,RSV,Estonia,EE,2026-W36,2026-09-06,total,1.3,%,76,1
 positivity,hospital,RSV,Estonia,EE,2026-W37,2026-09-13,total,0.0,%,87,0
 positivity,hospital,RSV,Estonia,EE,2026-W38,2026-09-20,total,1.2,%,85,1
-positivity,hospital,RSV,Estonia,EE,2026-W39,2026-09-27,total,0.0,%,116,0
+positivity,hospital,RSV,Estonia,EE,2026-W39,2026-09-27,total,0.0,%,118,0
 positivity,hospital,RSV,Estonia,EE,2026-W40,2026-10-04,total,0.0,%,132,0
-positivity,hospital,RSV,Estonia,EE,2026-W41,2026-10-11,total,0.0,%,111,0
-positivity,hospital,RSV,Estonia,EE,2026-W42,2026-10-18,total,0.9,%,115,1
-positivity,hospital,RSV,Estonia,EE,2026-W43,2026-10-25,total,0.9,%,117,1
-positivity,hospital,RSV,Estonia,EE,2026-W44,2026-11-01,total,0.0,%,129,0
-positivity,hospital,RSV,Estonia,EE,2026-W45,2026-11-08,total,2.2,%,93,2
-positivity,hospital,RSV,Estonia,EE,2026-W46,2026-11-15,total,1.6,%,125,2
-positivity,hospital,RSV,Estonia,EE,2026-W47,2026-11-22,total,5.3,%,132,7
-positivity,hospital,RSV,Estonia,EE,2026-W48,2026-11-29,total,1.4,%,140,2
-positivity,hospital,RSV,Estonia,EE,2026-W49,2026-12-06,total,1.0,%,102,1
-positivity,hospital,RSV,Estonia,EE,2026-W50,2026-12-13,total,0.0,%,54,0
+positivity,hospital,RSV,Estonia,EE,2026-W41,2026-10-11,total,0.0,%,113,0
+positivity,hospital,RSV,Estonia,EE,2026-W42,2026-10-18,total,0.9,%,117,1
+positivity,hospital,RSV,Estonia,EE,2026-W43,2026-10-25,total,0.8,%,120,1
+positivity,hospital,RSV,Estonia,EE,2026-W44,2026-11-01,total,0.0,%,130,0
+positivity,hospital,RSV,Estonia,EE,2026-W45,2026-11-08,total,2.1,%,96,2
+positivity,hospital,RSV,Estonia,EE,2026-W46,2026-11-15,total,1.6,%,127,2
+positivity,hospital,RSV,Estonia,EE,2026-W47,2026-11-22,total,5.1,%,137,7
+positivity,hospital,RSV,Estonia,EE,2026-W48,2026-11-29,total,1.3,%,159,2
+positivity,hospital,RSV,Estonia,EE,2026-W49,2026-12-06,total,0.7,%,134,1
+positivity,hospital,RSV,Estonia,EE,2026-W50,2026-12-13,total,0.9,%,113,1
 positivity,hospital,RSV,Estonia,EE,2026-W51,2026-12-20,total,1.8,%,56,1
 positivity,hospital,RSV,Germany,DE,2022-W40,2022-10-09,total,2.5,%,647,16
 positivity,hospital,RSV,Germany,DE,2022-W41,2022-10-16,total,2.9,%,735,21
@@ -5458,10 +5458,10 @@ positivity,hospital,RSV,Ireland,IE,2026-W39,2026-09-27,total,0.0,%,84,0
 positivity,hospital,RSV,Ireland,IE,2026-W40,2026-10-04,total,1.9,%,53,1
 positivity,hospital,RSV,Ireland,IE,2026-W41,2026-10-11,total,2.5,%,81,2
 positivity,hospital,RSV,Ireland,IE,2026-W42,2026-10-18,total,3.5,%,57,2
-positivity,hospital,RSV,Ireland,IE,2026-W43,2026-10-25,total,4.6,%,87,4
+positivity,hospital,RSV,Ireland,IE,2026-W43,2026-10-25,total,4.7,%,86,4
 positivity,hospital,RSV,Ireland,IE,2026-W44,2026-11-01,total,4.3,%,70,3
 positivity,hospital,RSV,Ireland,IE,2026-W45,2026-11-08,total,5.7,%,87,5
-positivity,hospital,RSV,Ireland,IE,2026-W46,2026-11-15,total,10.3,%,97,10
+positivity,hospital,RSV,Ireland,IE,2026-W46,2026-11-15,total,10.5,%,95,10
 positivity,hospital,RSV,Ireland,IE,2026-W47,2026-11-22,total,17.9,%,106,19
 positivity,hospital,RSV,Ireland,IE,2026-W48,2026-11-29,total,23.4,%,124,29
 positivity,hospital,RSV,Ireland,IE,2026-W49,2026-12-06,total,28.0,%,125,35
@@ -5799,7 +5799,7 @@ positivity,hospital,RSV,Malta,MT,2023-W02,2023-01-15,total,11.1,%,36,4
 positivity,hospital,RSV,Malta,MT,2023-W03,2023-01-22,total,27.6,%,29,8
 positivity,hospital,RSV,Malta,MT,2023-W04,2023-01-29,total,19.4,%,31,6
 positivity,hospital,RSV,Malta,MT,2023-W05,2023-02-05,total,0.0,%,32,0
-positivity,hospital,RSV,Malta,MT,2023-W06,2023-02-12,total,0.0,%,44,0
+positivity,hospital,RSV,Malta,MT,2023-W06,2023-02-12,total,2.2,%,45,1
 positivity,hospital,RSV,Malta,MT,2023-W07,2023-02-19,total,0.0,%,52,0
 positivity,hospital,RSV,Malta,MT,2023-W08,2023-02-26,total,2.0,%,49,1
 positivity,hospital,RSV,Malta,MT,2023-W09,2023-03-05,total,2.5,%,40,1
@@ -5814,7 +5814,7 @@ positivity,hospital,RSV,Malta,MT,2023-W17,2023-04-30,total,0.0,%,34,0
 positivity,hospital,RSV,Malta,MT,2023-W18,2023-05-07,total,0.0,%,30,0
 positivity,hospital,RSV,Malta,MT,2023-W19,2023-05-14,total,0.0,%,20,0
 positivity,hospital,RSV,Malta,MT,2023-W20,2023-05-21,total,8.8,%,34,3
-positivity,hospital,RSV,Malta,MT,2023-W21,2023-05-28,total,16.7,%,24,4
+positivity,hospital,RSV,Malta,MT,2023-W21,2023-05-28,total,17.4,%,23,4
 positivity,hospital,RSV,Malta,MT,2023-W22,2023-06-04,total,2.5,%,40,1
 positivity,hospital,RSV,Malta,MT,2023-W23,2023-06-11,total,3.2,%,31,1
 positivity,hospital,RSV,Malta,MT,2023-W24,2023-06-18,total,3.3,%,30,1
@@ -5856,7 +5856,7 @@ positivity,hospital,RSV,Malta,MT,2024-W07,2024-02-18,total,1.9,%,53,1
 positivity,hospital,RSV,Malta,MT,2024-W08,2024-02-25,total,4.1,%,49,2
 positivity,hospital,RSV,Malta,MT,2024-W09,2024-03-03,total,2.6,%,39,1
 positivity,hospital,RSV,Malta,MT,2024-W10,2024-03-10,total,2.5,%,40,1
-positivity,hospital,RSV,Malta,MT,2024-W11,2024-03-17,total,0.0,%,46,0
+positivity,hospital,RSV,Malta,MT,2024-W11,2024-03-17,total,0.0,%,47,0
 positivity,hospital,RSV,Malta,MT,2024-W12,2024-03-24,total,0.0,%,43,0
 positivity,hospital,RSV,Malta,MT,2024-W13,2024-03-31,total,0.0,%,44,0
 positivity,hospital,RSV,Malta,MT,2024-W14,2024-04-07,total,0.0,%,62,0
@@ -5869,7 +5869,7 @@ positivity,hospital,RSV,Malta,MT,2024-W20,2024-05-19,total,0.0,%,47,0
 positivity,hospital,RSV,Malta,MT,2024-W21,2024-05-26,total,0.0,%,48,0
 positivity,hospital,RSV,Malta,MT,2024-W22,2024-06-02,total,0.0,%,29,0
 positivity,hospital,RSV,Malta,MT,2024-W23,2024-06-09,total,0.0,%,52,0
-positivity,hospital,RSV,Malta,MT,2024-W24,2024-06-16,total,0.0,%,36,0
+positivity,hospital,RSV,Malta,MT,2024-W24,2024-06-16,total,0.0,%,37,0
 positivity,hospital,RSV,Malta,MT,2024-W25,2024-06-23,total,0.0,%,45,0
 positivity,hospital,RSV,Malta,MT,2024-W26,2024-06-30,total,0.0,%,45,0
 positivity,hospital,RSV,Malta,MT,2024-W27,2024-07-07,total,0.0,%,56,0
@@ -5950,24 +5950,24 @@ positivity,hospital,RSV,Malta,MT,2025-W49,2025-12-07,total,15.1,%,53,8
 positivity,hospital,RSV,Malta,MT,2025-W50,2025-12-14,total,13.8,%,80,11
 positivity,hospital,RSV,Malta,MT,2025-W51,2025-12-21,total,11.3,%,97,11
 positivity,hospital,RSV,Malta,MT,2025-W52,2025-12-28,total,11.9,%,101,12
-positivity,hospital,RSV,Malta,MT,2026-W01,2026-01-04,total,2.3,%,86,2
-positivity,hospital,RSV,Malta,MT,2026-W02,2026-01-11,total,4.7,%,64,3
-positivity,hospital,RSV,Malta,MT,2026-W03,2026-01-18,total,11.9,%,59,7
-positivity,hospital,RSV,Malta,MT,2026-W04,2026-01-25,total,7.2,%,69,5
-positivity,hospital,RSV,Malta,MT,2026-W05,2026-02-01,total,11.1,%,45,5
-positivity,hospital,RSV,Malta,MT,2026-W06,2026-02-08,total,11.1,%,54,6
-positivity,hospital,RSV,Malta,MT,2026-W07,2026-02-15,total,10.9,%,64,7
-positivity,hospital,RSV,Malta,MT,2026-W08,2026-02-22,total,8.1,%,37,3
-positivity,hospital,RSV,Malta,MT,2026-W09,2026-03-01,total,11.1,%,45,5
-positivity,hospital,RSV,Malta,MT,2026-W10,2026-03-08,total,4.1,%,49,2
-positivity,hospital,RSV,Malta,MT,2026-W11,2026-03-15,total,3.1,%,32,1
-positivity,hospital,RSV,Malta,MT,2026-W12,2026-03-22,total,1.9,%,53,1
-positivity,hospital,RSV,Malta,MT,2026-W13,2026-03-29,total,0.0,%,52,0
+positivity,hospital,RSV,Malta,MT,2026-W01,2026-01-04,total,12.8,%,86,11
+positivity,hospital,RSV,Malta,MT,2026-W02,2026-01-11,total,21.9,%,64,14
+positivity,hospital,RSV,Malta,MT,2026-W03,2026-01-18,total,33.9,%,59,20
+positivity,hospital,RSV,Malta,MT,2026-W04,2026-01-25,total,30.4,%,69,21
+positivity,hospital,RSV,Malta,MT,2026-W05,2026-02-01,total,26.7,%,45,12
+positivity,hospital,RSV,Malta,MT,2026-W06,2026-02-08,total,33.3,%,54,18
+positivity,hospital,RSV,Malta,MT,2026-W07,2026-02-15,total,32.8,%,64,21
+positivity,hospital,RSV,Malta,MT,2026-W08,2026-02-22,total,29.7,%,37,11
+positivity,hospital,RSV,Malta,MT,2026-W09,2026-03-01,total,24.4,%,45,11
+positivity,hospital,RSV,Malta,MT,2026-W10,2026-03-08,total,12.2,%,49,6
+positivity,hospital,RSV,Malta,MT,2026-W11,2026-03-15,total,12.5,%,32,4
+positivity,hospital,RSV,Malta,MT,2026-W12,2026-03-22,total,5.7,%,53,3
+positivity,hospital,RSV,Malta,MT,2026-W13,2026-03-29,total,9.6,%,52,5
 positivity,hospital,RSV,Malta,MT,2026-W14,2026-04-05,total,3.4,%,29,1
 positivity,hospital,RSV,Malta,MT,2026-W15,2026-04-12,total,0.0,%,25,0
 positivity,hospital,RSV,Malta,MT,2026-W16,2026-04-19,total,0.0,%,36,0
 positivity,hospital,RSV,Malta,MT,2026-W17,2026-04-26,total,0.0,%,18,0
-positivity,hospital,RSV,Malta,MT,2026-W18,2026-05-03,total,5.0,%,20,1
+positivity,hospital,RSV,Malta,MT,2026-W18,2026-05-03,total,10.0,%,20,2
 positivity,hospital,RSV,Malta,MT,2026-W19,2026-05-10,total,0.0,%,24,0
 positivity,hospital,RSV,Malta,MT,2026-W20,2026-05-17,total,0.0,%,19,0
 positivity,hospital,RSV,Malta,MT,2026-W21,2026-05-24,total,0.0,%,29,0
@@ -5999,7 +5999,7 @@ positivity,hospital,RSV,Malta,MT,2026-W46,2026-11-15,total,0.0,%,39,0
 positivity,hospital,RSV,Malta,MT,2026-W47,2026-11-22,total,0.0,%,23,0
 positivity,hospital,RSV,Malta,MT,2026-W48,2026-11-29,total,0.0,%,11,0
 positivity,hospital,RSV,Malta,MT,2026-W49,2026-12-06,total,0.0,%,16,0
-positivity,hospital,RSV,Malta,MT,2026-W50,2026-12-13,total,0.0,%,16,0
+positivity,hospital,RSV,Malta,MT,2026-W50,2026-12-13,total,0.0,%,24,0
 positivity,hospital,RSV,Malta,MT,2026-W51,2026-12-20,total,7.7,%,39,3
 positivity,hospital,RSV,Norway,NO,2024-W27,2024-07-07,total,0.0,%,598,0
 positivity,hospital,RSV,Norway,NO,2024-W28,2024-07-14,total,0.0,%,575,0
@@ -6277,7 +6277,7 @@ positivity,hospital,RSV,Romania,RO,2026-W46,2026-11-15,total,0.0,%,15,0
 positivity,hospital,RSV,Romania,RO,2026-W47,2026-11-22,total,0.0,%,15,0
 positivity,hospital,RSV,Romania,RO,2026-W48,2026-11-29,total,0.0,%,18,0
 positivity,hospital,RSV,Romania,RO,2026-W49,2026-12-06,total,0.0,%,17,0
-positivity,hospital,RSV,Romania,RO,2026-W50,2026-12-13,total,0.0,%,20,0
+positivity,hospital,RSV,Romania,RO,2026-W50,2026-12-13,total,0.0,%,22,0
 positivity,hospital,RSV,Romania,RO,2026-W51,2026-12-20,total,0.0,%,23,0
 positivity,hospital,RSV,Slovakia,SK,2022-W47,2022-11-27,total,50.0,%,2,1
 positivity,hospital,RSV,Slovakia,SK,2022-W48,2022-12-04,total,33.3,%,3,1
@@ -6572,17 +6572,17 @@ positivity,hospital,RSV,Spain,ES,2026-W36,2026-09-06,total,0.0,%,265,0
 positivity,hospital,RSV,Spain,ES,2026-W37,2026-09-13,total,0.0,%,311,0
 positivity,hospital,RSV,Spain,ES,2026-W38,2026-09-20,total,0.0,%,302,0
 positivity,hospital,RSV,Spain,ES,2026-W39,2026-09-27,total,0.3,%,331,1
-positivity,hospital,RSV,Spain,ES,2026-W40,2026-10-04,total,0.3,%,358,1
-positivity,hospital,RSV,Spain,ES,2026-W41,2026-10-11,total,1.1,%,351,4
-positivity,hospital,RSV,Spain,ES,2026-W42,2026-10-18,total,0.3,%,366,1
-positivity,hospital,RSV,Spain,ES,2026-W43,2026-10-25,total,0.8,%,368,3
-positivity,hospital,RSV,Spain,ES,2026-W44,2026-11-01,total,1.0,%,402,4
-positivity,hospital,RSV,Spain,ES,2026-W45,2026-11-08,total,1.9,%,462,9
-positivity,hospital,RSV,Spain,ES,2026-W46,2026-11-15,total,1.2,%,432,5
+positivity,hospital,RSV,Spain,ES,2026-W40,2026-10-04,total,0.3,%,357,1
+positivity,hospital,RSV,Spain,ES,2026-W41,2026-10-11,total,1.1,%,350,4
+positivity,hospital,RSV,Spain,ES,2026-W42,2026-10-18,total,0.3,%,364,1
+positivity,hospital,RSV,Spain,ES,2026-W43,2026-10-25,total,0.8,%,367,3
+positivity,hospital,RSV,Spain,ES,2026-W44,2026-11-01,total,1.0,%,399,4
+positivity,hospital,RSV,Spain,ES,2026-W45,2026-11-08,total,2.0,%,457,9
+positivity,hospital,RSV,Spain,ES,2026-W46,2026-11-15,total,1.2,%,430,5
 positivity,hospital,RSV,Spain,ES,2026-W47,2026-11-22,total,2.4,%,416,10
-positivity,hospital,RSV,Spain,ES,2026-W48,2026-11-29,total,4.0,%,404,16
-positivity,hospital,RSV,Spain,ES,2026-W49,2026-12-06,total,7.3,%,410,30
-positivity,hospital,RSV,Spain,ES,2026-W50,2026-12-13,total,9.5,%,401,38
+positivity,hospital,RSV,Spain,ES,2026-W48,2026-11-29,total,4.0,%,403,16
+positivity,hospital,RSV,Spain,ES,2026-W49,2026-12-06,total,7.0,%,430,30
+positivity,hospital,RSV,Spain,ES,2026-W50,2026-12-13,total,8.4,%,452,38
 positivity,hospital,RSV,Spain,ES,2026-W51,2026-12-20,total,6.4,%,543,35
 positivity,hospital,SARS-CoV-2,Belgium,BE,2021-W03,2021-01-24,total,33.3,%,3,1
 positivity,hospital,SARS-CoV-2,Belgium,BE,2021-W04,2021-01-31,total,21.4,%,14,3
@@ -7880,22 +7880,22 @@ positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W31,2026-08-02,total,0.0,%,64,0
 positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W32,2026-08-09,total,1.4,%,72,1
 positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W33,2026-08-16,total,1.4,%,72,1
 positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W34,2026-08-23,total,1.5,%,65,1
-positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W35,2026-08-30,total,8.7,%,69,6
+positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W35,2026-08-30,total,8.6,%,70,6
 positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W36,2026-09-06,total,2.6,%,76,2
 positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W37,2026-09-13,total,13.4,%,97,13
 positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W38,2026-09-20,total,3.1,%,97,3
-positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W39,2026-09-27,total,2.5,%,121,3
+positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W39,2026-09-27,total,3.3,%,123,4
 positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W40,2026-10-04,total,6.2,%,146,9
-positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W41,2026-10-11,total,4.0,%,124,5
-positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W42,2026-10-18,total,3.3,%,120,4
-positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W43,2026-10-25,total,11.4,%,132,15
-positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W44,2026-11-01,total,14.0,%,143,20
-positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W45,2026-11-08,total,14.2,%,106,15
-positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W46,2026-11-15,total,11.3,%,150,17
-positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W47,2026-11-22,total,10.8,%,148,16
-positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W48,2026-11-29,total,13.2,%,159,21
-positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W49,2026-12-06,total,16.2,%,117,19
-positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W50,2026-12-13,total,19.4,%,62,12
+positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W41,2026-10-11,total,4.0,%,126,5
+positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W42,2026-10-18,total,3.3,%,121,4
+positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W43,2026-10-25,total,12.5,%,136,17
+positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W44,2026-11-01,total,13.8,%,145,20
+positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W45,2026-11-08,total,13.8,%,109,15
+positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W46,2026-11-15,total,11.1,%,153,17
+positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W47,2026-11-22,total,10.5,%,152,16
+positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W48,2026-11-29,total,14.4,%,181,26
+positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W49,2026-12-06,total,15.2,%,151,23
+positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W50,2026-12-13,total,18.6,%,129,24
 positivity,hospital,SARS-CoV-2,Estonia,EE,2026-W51,2026-12-20,total,18.9,%,74,14
 positivity,hospital,SARS-CoV-2,Germany,DE,2020-W40,2020-10-04,total,10.1,%,306,31
 positivity,hospital,SARS-CoV-2,Germany,DE,2020-W41,2020-10-11,total,14.2,%,337,48
@@ -8720,10 +8720,10 @@ positivity,hospital,SARS-CoV-2,Ireland,IE,2026-W39,2026-09-27,total,6.0,%,84,5
 positivity,hospital,SARS-CoV-2,Ireland,IE,2026-W40,2026-10-04,total,15.1,%,53,8
 positivity,hospital,SARS-CoV-2,Ireland,IE,2026-W41,2026-10-11,total,9.9,%,81,8
 positivity,hospital,SARS-CoV-2,Ireland,IE,2026-W42,2026-10-18,total,10.5,%,57,6
-positivity,hospital,SARS-CoV-2,Ireland,IE,2026-W43,2026-10-25,total,5.7,%,87,5
+positivity,hospital,SARS-CoV-2,Ireland,IE,2026-W43,2026-10-25,total,5.8,%,86,5
 positivity,hospital,SARS-CoV-2,Ireland,IE,2026-W44,2026-11-01,total,8.6,%,70,6
 positivity,hospital,SARS-CoV-2,Ireland,IE,2026-W45,2026-11-08,total,6.9,%,87,6
-positivity,hospital,SARS-CoV-2,Ireland,IE,2026-W46,2026-11-15,total,7.2,%,97,7
+positivity,hospital,SARS-CoV-2,Ireland,IE,2026-W46,2026-11-15,total,7.4,%,95,7
 positivity,hospital,SARS-CoV-2,Ireland,IE,2026-W47,2026-11-22,total,3.8,%,106,4
 positivity,hospital,SARS-CoV-2,Ireland,IE,2026-W48,2026-11-29,total,6.5,%,124,8
 positivity,hospital,SARS-CoV-2,Ireland,IE,2026-W49,2026-12-06,total,6.4,%,125,8
@@ -9175,7 +9175,7 @@ positivity,hospital,SARS-CoV-2,Malta,MT,2023-W17,2023-04-30,total,0.0,%,35,0
 positivity,hospital,SARS-CoV-2,Malta,MT,2023-W18,2023-05-07,total,6.7,%,30,2
 positivity,hospital,SARS-CoV-2,Malta,MT,2023-W19,2023-05-14,total,5.0,%,20,1
 positivity,hospital,SARS-CoV-2,Malta,MT,2023-W20,2023-05-21,total,2.9,%,35,1
-positivity,hospital,SARS-CoV-2,Malta,MT,2023-W21,2023-05-28,total,8.0,%,25,2
+positivity,hospital,SARS-CoV-2,Malta,MT,2023-W21,2023-05-28,total,8.3,%,24,2
 positivity,hospital,SARS-CoV-2,Malta,MT,2023-W22,2023-06-04,total,5.4,%,37,2
 positivity,hospital,SARS-CoV-2,Malta,MT,2023-W23,2023-06-11,total,10.3,%,29,3
 positivity,hospital,SARS-CoV-2,Malta,MT,2023-W24,2023-06-18,total,6.7,%,30,2
@@ -9217,7 +9217,7 @@ positivity,hospital,SARS-CoV-2,Malta,MT,2024-W07,2024-02-18,total,0.0,%,52,0
 positivity,hospital,SARS-CoV-2,Malta,MT,2024-W08,2024-02-25,total,2.0,%,49,1
 positivity,hospital,SARS-CoV-2,Malta,MT,2024-W09,2024-03-03,total,0.0,%,39,0
 positivity,hospital,SARS-CoV-2,Malta,MT,2024-W10,2024-03-10,total,0.0,%,39,0
-positivity,hospital,SARS-CoV-2,Malta,MT,2024-W11,2024-03-17,total,0.0,%,42,0
+positivity,hospital,SARS-CoV-2,Malta,MT,2024-W11,2024-03-17,total,0.0,%,43,0
 positivity,hospital,SARS-CoV-2,Malta,MT,2024-W12,2024-03-24,total,0.0,%,42,0
 positivity,hospital,SARS-CoV-2,Malta,MT,2024-W13,2024-03-31,total,0.0,%,44,0
 positivity,hospital,SARS-CoV-2,Malta,MT,2024-W14,2024-04-07,total,1.6,%,62,1
@@ -9360,7 +9360,7 @@ positivity,hospital,SARS-CoV-2,Malta,MT,2026-W46,2026-11-15,total,10.5,%,38,4
 positivity,hospital,SARS-CoV-2,Malta,MT,2026-W47,2026-11-22,total,8.7,%,23,2
 positivity,hospital,SARS-CoV-2,Malta,MT,2026-W48,2026-11-29,total,9.1,%,11,1
 positivity,hospital,SARS-CoV-2,Malta,MT,2026-W49,2026-12-06,total,6.2,%,16,1
-positivity,hospital,SARS-CoV-2,Malta,MT,2026-W50,2026-12-13,total,6.2,%,16,1
+positivity,hospital,SARS-CoV-2,Malta,MT,2026-W50,2026-12-13,total,4.2,%,24,1
 positivity,hospital,SARS-CoV-2,Malta,MT,2026-W51,2026-12-20,total,5.3,%,38,2
 positivity,hospital,SARS-CoV-2,Romania,RO,2021-W45,2021-11-14,total,0.0,%,1,0
 positivity,hospital,SARS-CoV-2,Romania,RO,2021-W46,2021-11-21,total,85.7,%,7,6
@@ -9512,7 +9512,7 @@ positivity,hospital,SARS-CoV-2,Romania,RO,2026-W46,2026-11-15,total,0.0,%,15,0
 positivity,hospital,SARS-CoV-2,Romania,RO,2026-W47,2026-11-22,total,13.3,%,15,2
 positivity,hospital,SARS-CoV-2,Romania,RO,2026-W48,2026-11-29,total,5.6,%,18,1
 positivity,hospital,SARS-CoV-2,Romania,RO,2026-W49,2026-12-06,total,0.0,%,17,0
-positivity,hospital,SARS-CoV-2,Romania,RO,2026-W50,2026-12-13,total,5.0,%,20,1
+positivity,hospital,SARS-CoV-2,Romania,RO,2026-W50,2026-12-13,total,4.5,%,22,1
 positivity,hospital,SARS-CoV-2,Romania,RO,2026-W51,2026-12-20,total,0.0,%,22,0
 positivity,hospital,SARS-CoV-2,Slovakia,SK,2022-W47,2022-11-27,total,0.0,%,2,0
 positivity,hospital,SARS-CoV-2,Slovakia,SK,2022-W48,2022-12-04,total,66.7,%,3,2
@@ -9807,17 +9807,17 @@ positivity,hospital,SARS-CoV-2,Spain,ES,2026-W36,2026-09-06,total,9.8,%,275,27
 positivity,hospital,SARS-CoV-2,Spain,ES,2026-W37,2026-09-13,total,13.2,%,326,43
 positivity,hospital,SARS-CoV-2,Spain,ES,2026-W38,2026-09-20,total,14.0,%,314,44
 positivity,hospital,SARS-CoV-2,Spain,ES,2026-W39,2026-09-27,total,18.3,%,339,62
-positivity,hospital,SARS-CoV-2,Spain,ES,2026-W40,2026-10-04,total,23.3,%,365,85
-positivity,hospital,SARS-CoV-2,Spain,ES,2026-W41,2026-10-11,total,21.2,%,359,76
-positivity,hospital,SARS-CoV-2,Spain,ES,2026-W42,2026-10-18,total,21.1,%,380,80
-positivity,hospital,SARS-CoV-2,Spain,ES,2026-W43,2026-10-25,total,13.5,%,370,50
-positivity,hospital,SARS-CoV-2,Spain,ES,2026-W44,2026-11-01,total,14.0,%,406,57
-positivity,hospital,SARS-CoV-2,Spain,ES,2026-W45,2026-11-08,total,9.6,%,469,45
-positivity,hospital,SARS-CoV-2,Spain,ES,2026-W46,2026-11-15,total,8.3,%,435,36
-positivity,hospital,SARS-CoV-2,Spain,ES,2026-W47,2026-11-22,total,6.7,%,421,28
-positivity,hospital,SARS-CoV-2,Spain,ES,2026-W48,2026-11-29,total,5.2,%,406,21
-positivity,hospital,SARS-CoV-2,Spain,ES,2026-W49,2026-12-06,total,4.8,%,415,20
-positivity,hospital,SARS-CoV-2,Spain,ES,2026-W50,2026-12-13,total,6.9,%,418,29
+positivity,hospital,SARS-CoV-2,Spain,ES,2026-W40,2026-10-04,total,23.4,%,364,85
+positivity,hospital,SARS-CoV-2,Spain,ES,2026-W41,2026-10-11,total,21.3,%,357,76
+positivity,hospital,SARS-CoV-2,Spain,ES,2026-W42,2026-10-18,total,21.2,%,378,80
+positivity,hospital,SARS-CoV-2,Spain,ES,2026-W43,2026-10-25,total,13.6,%,369,50
+positivity,hospital,SARS-CoV-2,Spain,ES,2026-W44,2026-11-01,total,14.1,%,403,57
+positivity,hospital,SARS-CoV-2,Spain,ES,2026-W45,2026-11-08,total,9.7,%,464,45
+positivity,hospital,SARS-CoV-2,Spain,ES,2026-W46,2026-11-15,total,8.3,%,433,36
+positivity,hospital,SARS-CoV-2,Spain,ES,2026-W47,2026-11-22,total,6.7,%,420,28
+positivity,hospital,SARS-CoV-2,Spain,ES,2026-W48,2026-11-29,total,5.2,%,405,21
+positivity,hospital,SARS-CoV-2,Spain,ES,2026-W49,2026-12-06,total,5.1,%,435,22
+positivity,hospital,SARS-CoV-2,Spain,ES,2026-W50,2026-12-13,total,7.3,%,468,34
 positivity,hospital,SARS-CoV-2,Spain,ES,2026-W51,2026-12-20,total,4.9,%,550,27
 positivity,primary care,Influenza,Austria,AT,2014-W45,2014-11-09,total,0.0,%,1,0
 positivity,primary care,Influenza,Austria,AT,2014-W46,2014-11-16,total,0.0,%,2,0
@@ -9973,15 +9973,15 @@ positivity,primary care,Influenza,Austria,AT,2023-W47,2023-11-26,total,2.4,%,207
 positivity,primary care,Influenza,Austria,AT,2023-W48,2023-12-03,total,2.7,%,258,7
 positivity,primary care,Influenza,Austria,AT,2023-W49,2023-12-10,total,8.6,%,222,19
 positivity,primary care,Influenza,Austria,AT,2023-W50,2023-12-17,total,7.3,%,289,21
-positivity,primary care,Influenza,Austria,AT,2023-W51,2023-12-24,total,9.3,%,334,31
-positivity,primary care,Influenza,Austria,AT,2023-W52,2023-12-31,total,25.4,%,126,32
-positivity,primary care,Influenza,Austria,AT,2024-W01,2024-01-07,total,17.3,%,231,40
-positivity,primary care,Influenza,Austria,AT,2024-W02,2024-01-14,total,18.8,%,309,58
-positivity,primary care,Influenza,Austria,AT,2024-W03,2024-01-21,total,25.6,%,301,77
-positivity,primary care,Influenza,Austria,AT,2024-W04,2024-01-28,total,30.8,%,321,99
-positivity,primary care,Influenza,Austria,AT,2024-W05,2024-02-04,total,33.9,%,330,112
-positivity,primary care,Influenza,Austria,AT,2024-W06,2024-02-11,total,34.0,%,341,116
-positivity,primary care,Influenza,Austria,AT,2024-W07,2024-02-18,total,24.1,%,294,71
+positivity,primary care,Influenza,Austria,AT,2023-W51,2023-12-24,total,9.6,%,334,32
+positivity,primary care,Influenza,Austria,AT,2023-W52,2023-12-31,total,26.2,%,126,33
+positivity,primary care,Influenza,Austria,AT,2024-W01,2024-01-07,total,17.7,%,231,41
+positivity,primary care,Influenza,Austria,AT,2024-W02,2024-01-14,total,19.4,%,309,60
+positivity,primary care,Influenza,Austria,AT,2024-W03,2024-01-21,total,26.6,%,301,80
+positivity,primary care,Influenza,Austria,AT,2024-W04,2024-01-28,total,31.5,%,321,101
+positivity,primary care,Influenza,Austria,AT,2024-W05,2024-02-04,total,34.8,%,330,115
+positivity,primary care,Influenza,Austria,AT,2024-W06,2024-02-11,total,35.8,%,341,122
+positivity,primary care,Influenza,Austria,AT,2024-W07,2024-02-18,total,26.9,%,294,79
 positivity,primary care,Influenza,Austria,AT,2024-W08,2024-02-25,total,26.2,%,206,54
 positivity,primary care,Influenza,Austria,AT,2024-W09,2024-03-03,total,13.5,%,171,23
 positivity,primary care,Influenza,Austria,AT,2024-W10,2024-03-10,total,13.3,%,158,21
@@ -10530,8 +10530,8 @@ positivity,primary care,Influenza,Belgium,BE,2026-W45,2026-11-08,total,22.2,%,9,
 positivity,primary care,Influenza,Belgium,BE,2026-W46,2026-11-15,total,0.0,%,1,0
 positivity,primary care,Influenza,Belgium,BE,2026-W47,2026-11-22,total,100.0,%,1,1
 positivity,primary care,Influenza,Belgium,BE,2026-W48,2026-11-29,total,25.0,%,4,1
-positivity,primary care,Influenza,Belgium,BE,2026-W49,2026-12-06,total,33.3,%,3,1
-positivity,primary care,Influenza,Belgium,BE,2026-W50,2026-12-13,total,50.0,%,2,1
+positivity,primary care,Influenza,Belgium,BE,2026-W49,2026-12-06,total,66.7,%,3,2
+positivity,primary care,Influenza,Belgium,BE,2026-W50,2026-12-13,total,25.0,%,4,1
 positivity,primary care,Influenza,Belgium,BE,2026-W51,2026-12-20,total,0.0,%,3,0
 positivity,primary care,Influenza,Bulgaria,BG,2015-W03,2015-01-18,total,27.3,%,11,3
 positivity,primary care,Influenza,Bulgaria,BG,2015-W04,2015-01-25,total,58.6,%,29,17
@@ -11763,7 +11763,7 @@ positivity,primary care,Influenza,Denmark,DK,2026-W46,2026-11-15,total,6.7,%,149
 positivity,primary care,Influenza,Denmark,DK,2026-W47,2026-11-22,total,6.6,%,167,11
 positivity,primary care,Influenza,Denmark,DK,2026-W48,2026-11-29,total,7.6,%,158,12
 positivity,primary care,Influenza,Denmark,DK,2026-W49,2026-12-06,total,17.0,%,182,31
-positivity,primary care,Influenza,Denmark,DK,2026-W50,2026-12-13,total,19.7,%,178,35
+positivity,primary care,Influenza,Denmark,DK,2026-W50,2026-12-13,total,22.0,%,246,54
 positivity,primary care,Influenza,Denmark,DK,2026-W51,2026-12-20,total,22.6,%,190,43
 positivity,primary care,Influenza,EU/EEA,EU,2014-W25,2014-06-22,total,0.0,%,30,0
 positivity,primary care,Influenza,EU/EEA,EU,2014-W26,2014-06-29,total,4.0,%,25,1
@@ -13772,9 +13772,9 @@ positivity,primary care,Influenza,France,FR,2026-W43,2026-10-25,total,2.2,%,181,
 positivity,primary care,Influenza,France,FR,2026-W44,2026-11-01,total,6.7,%,149,10
 positivity,primary care,Influenza,France,FR,2026-W45,2026-11-08,total,7.7,%,207,16
 positivity,primary care,Influenza,France,FR,2026-W46,2026-11-15,total,7.5,%,213,16
-positivity,primary care,Influenza,France,FR,2026-W47,2026-11-22,total,14.9,%,249,37
-positivity,primary care,Influenza,France,FR,2026-W48,2026-11-29,total,13.5,%,281,38
-positivity,primary care,Influenza,France,FR,2026-W49,2026-12-06,total,17.4,%,235,41
+positivity,primary care,Influenza,France,FR,2026-W47,2026-11-22,total,15.2,%,250,38
+positivity,primary care,Influenza,France,FR,2026-W48,2026-11-29,total,13.4,%,284,38
+positivity,primary care,Influenza,France,FR,2026-W49,2026-12-06,total,17.1,%,275,47
 positivity,primary care,Influenza,France,FR,2026-W50,2026-12-13,total,25.9,%,328,85
 positivity,primary care,Influenza,France,FR,2026-W51,2026-12-20,total,32.0,%,228,73
 positivity,primary care,Influenza,Germany,DE,2014-W25,2014-06-22,total,0.0,%,12,0
@@ -14733,7 +14733,7 @@ positivity,primary care,Influenza,Greece,GR,2026-W45,2026-11-08,total,8.6,%,70,6
 positivity,primary care,Influenza,Greece,GR,2026-W46,2026-11-15,total,12.3,%,114,14
 positivity,primary care,Influenza,Greece,GR,2026-W47,2026-11-22,total,8.3,%,84,7
 positivity,primary care,Influenza,Greece,GR,2026-W48,2026-11-29,total,11.2,%,98,11
-positivity,primary care,Influenza,Greece,GR,2026-W49,2026-12-06,total,15.5,%,97,15
+positivity,primary care,Influenza,Greece,GR,2026-W49,2026-12-06,total,14.0,%,107,15
 positivity,primary care,Influenza,Greece,GR,2026-W50,2026-12-13,total,34.3,%,137,47
 positivity,primary care,Influenza,Greece,GR,2026-W51,2026-12-20,total,36.8,%,185,68
 positivity,primary care,Influenza,Hungary,HU,2014-W51,2014-12-21,total,5.9,%,17,1
@@ -15552,9 +15552,9 @@ positivity,primary care,Influenza,Ireland,IE,2026-W44,2026-11-01,total,11.9,%,10
 positivity,primary care,Influenza,Ireland,IE,2026-W45,2026-11-08,total,15.7,%,153,24
 positivity,primary care,Influenza,Ireland,IE,2026-W46,2026-11-15,total,9.3,%,162,15
 positivity,primary care,Influenza,Ireland,IE,2026-W47,2026-11-22,total,14.6,%,212,31
-positivity,primary care,Influenza,Ireland,IE,2026-W48,2026-11-29,total,21.1,%,213,45
-positivity,primary care,Influenza,Ireland,IE,2026-W49,2026-12-06,total,23.6,%,212,50
-positivity,primary care,Influenza,Ireland,IE,2026-W50,2026-12-13,total,22.8,%,136,31
+positivity,primary care,Influenza,Ireland,IE,2026-W48,2026-11-29,total,21.9,%,215,47
+positivity,primary care,Influenza,Ireland,IE,2026-W49,2026-12-06,total,24.5,%,216,53
+positivity,primary care,Influenza,Ireland,IE,2026-W50,2026-12-13,total,24.7,%,239,59
 positivity,primary care,Influenza,Ireland,IE,2026-W51,2026-12-20,total,21.9,%,137,30
 positivity,primary care,Influenza,Italy,IT,2014-W46,2014-11-16,total,0.0,%,10,0
 positivity,primary care,Influenza,Italy,IT,2014-W47,2014-11-23,total,5.0,%,20,1
@@ -15818,8 +15818,8 @@ positivity,primary care,Influenza,Italy,IT,2026-W45,2026-11-08,total,6.0,%,84,5
 positivity,primary care,Influenza,Italy,IT,2026-W46,2026-11-15,total,5.5,%,128,7
 positivity,primary care,Influenza,Italy,IT,2026-W47,2026-11-22,total,9.2,%,173,16
 positivity,primary care,Influenza,Italy,IT,2026-W48,2026-11-29,total,15.0,%,214,32
-positivity,primary care,Influenza,Italy,IT,2026-W49,2026-12-06,total,14.2,%,338,48
-positivity,primary care,Influenza,Italy,IT,2026-W50,2026-12-13,total,28.1,%,121,34
+positivity,primary care,Influenza,Italy,IT,2026-W49,2026-12-06,total,14.9,%,342,51
+positivity,primary care,Influenza,Italy,IT,2026-W50,2026-12-13,total,20.5,%,288,59
 positivity,primary care,Influenza,Italy,IT,2026-W51,2026-12-20,total,28.0,%,232,65
 positivity,primary care,Influenza,Latvia,LV,2014-W52,2014-12-28,total,100.0,%,1,1
 positivity,primary care,Influenza,Latvia,LV,2015-W03,2015-01-18,total,70.0,%,10,7
@@ -17155,8 +17155,8 @@ positivity,primary care,Influenza,Netherlands,NL,2026-W45,2026-11-08,total,3.6,%
 positivity,primary care,Influenza,Netherlands,NL,2026-W46,2026-11-15,total,6.4,%,47,3
 positivity,primary care,Influenza,Netherlands,NL,2026-W47,2026-11-22,total,13.2,%,68,9
 positivity,primary care,Influenza,Netherlands,NL,2026-W48,2026-11-29,total,7.7,%,65,5
-positivity,primary care,Influenza,Netherlands,NL,2026-W49,2026-12-06,total,30.1,%,93,28
-positivity,primary care,Influenza,Netherlands,NL,2026-W50,2026-12-13,total,20.0,%,85,17
+positivity,primary care,Influenza,Netherlands,NL,2026-W49,2026-12-06,total,30.5,%,95,29
+positivity,primary care,Influenza,Netherlands,NL,2026-W50,2026-12-13,total,19.0,%,105,20
 positivity,primary care,Influenza,Netherlands,NL,2026-W51,2026-12-20,total,20.0,%,65,13
 positivity,primary care,Influenza,Norway,NO,2014-W40,2014-10-05,total,0.0,%,3,0
 positivity,primary care,Influenza,Norway,NO,2014-W41,2014-10-12,total,0.0,%,3,0
@@ -17592,9 +17592,9 @@ positivity,primary care,Influenza,Norway,NO,2026-W44,2026-11-01,total,8.3,%,24,2
 positivity,primary care,Influenza,Norway,NO,2026-W45,2026-11-08,total,4.0,%,25,1
 positivity,primary care,Influenza,Norway,NO,2026-W46,2026-11-15,total,23.1,%,26,6
 positivity,primary care,Influenza,Norway,NO,2026-W47,2026-11-22,total,7.7,%,26,2
-positivity,primary care,Influenza,Norway,NO,2026-W48,2026-11-29,total,20.0,%,40,8
+positivity,primary care,Influenza,Norway,NO,2026-W48,2026-11-29,total,22.5,%,40,9
 positivity,primary care,Influenza,Norway,NO,2026-W49,2026-12-06,total,20.4,%,49,10
-positivity,primary care,Influenza,Norway,NO,2026-W50,2026-12-13,total,17.3,%,52,9
+positivity,primary care,Influenza,Norway,NO,2026-W50,2026-12-13,total,18.5,%,54,10
 positivity,primary care,Influenza,Norway,NO,2026-W51,2026-12-20,total,14.9,%,74,11
 positivity,primary care,Influenza,Poland,PL,2014-W38,2014-09-21,total,0.0,%,2,0
 positivity,primary care,Influenza,Poland,PL,2014-W39,2014-09-28,total,0.0,%,2,0
@@ -18469,9 +18469,9 @@ positivity,primary care,Influenza,Portugal,PT,2026-W44,2026-11-01,total,0.0,%,17
 positivity,primary care,Influenza,Portugal,PT,2026-W45,2026-11-08,total,0.0,%,15,0
 positivity,primary care,Influenza,Portugal,PT,2026-W46,2026-11-15,total,0.0,%,19,0
 positivity,primary care,Influenza,Portugal,PT,2026-W47,2026-11-22,total,0.0,%,19,0
-positivity,primary care,Influenza,Portugal,PT,2026-W48,2026-11-29,total,0.0,%,14,0
-positivity,primary care,Influenza,Portugal,PT,2026-W49,2026-12-06,total,0.0,%,9,0
-positivity,primary care,Influenza,Portugal,PT,2026-W50,2026-12-13,total,6.2,%,0,0
+positivity,primary care,Influenza,Portugal,PT,2026-W48,2026-11-29,total,0.0,%,15,0
+positivity,primary care,Influenza,Portugal,PT,2026-W49,2026-12-06,total,0.0,%,14,0
+positivity,primary care,Influenza,Portugal,PT,2026-W50,2026-12-13,total,6.2,%,16,1
 positivity,primary care,Influenza,Portugal,PT,2026-W51,2026-12-20,total,20.0,%,5,1
 positivity,primary care,Influenza,Romania,RO,2014-W51,2014-12-21,total,25.0,%,4,1
 positivity,primary care,Influenza,Romania,RO,2015-W01,2015-01-04,total,11.1,%,9,1
@@ -18814,8 +18814,8 @@ positivity,primary care,Influenza,Slovakia,SK,2026-W45,2026-11-08,total,0.0,%,26
 positivity,primary care,Influenza,Slovakia,SK,2026-W46,2026-11-15,total,1.4,%,71,1
 positivity,primary care,Influenza,Slovakia,SK,2026-W47,2026-11-22,total,0.0,%,69,0
 positivity,primary care,Influenza,Slovakia,SK,2026-W48,2026-11-29,total,8.2,%,49,4
-positivity,primary care,Influenza,Slovakia,SK,2026-W49,2026-12-06,total,2.4,%,41,1
-positivity,primary care,Influenza,Slovakia,SK,2026-W50,2026-12-13,total,25.6,%,39,10
+positivity,primary care,Influenza,Slovakia,SK,2026-W49,2026-12-06,total,2.3,%,43,1
+positivity,primary care,Influenza,Slovakia,SK,2026-W50,2026-12-13,total,15.1,%,73,11
 positivity,primary care,Influenza,Slovakia,SK,2026-W51,2026-12-20,total,23.2,%,56,13
 positivity,primary care,Influenza,Slovenia,SI,2014-W25,2014-06-22,total,0.0,%,6,0
 positivity,primary care,Influenza,Slovenia,SI,2014-W26,2014-06-29,total,33.3,%,3,1
@@ -19376,7 +19376,7 @@ positivity,primary care,Influenza,Slovenia,SI,2026-W46,2026-11-15,total,10.3,%,5
 positivity,primary care,Influenza,Slovenia,SI,2026-W47,2026-11-22,total,14.3,%,49,7
 positivity,primary care,Influenza,Slovenia,SI,2026-W48,2026-11-29,total,8.6,%,58,5
 positivity,primary care,Influenza,Slovenia,SI,2026-W49,2026-12-06,total,18.2,%,55,10
-positivity,primary care,Influenza,Slovenia,SI,2026-W50,2026-12-13,total,16.9,%,59,10
+positivity,primary care,Influenza,Slovenia,SI,2026-W50,2026-12-13,total,16.7,%,60,10
 positivity,primary care,Influenza,Slovenia,SI,2026-W51,2026-12-20,total,35.7,%,56,20
 positivity,primary care,Influenza,Spain,ES,2014-W40,2014-10-05,total,3.7,%,27,1
 positivity,primary care,Influenza,Spain,ES,2014-W41,2014-10-12,total,4.0,%,50,2
@@ -19793,16 +19793,16 @@ positivity,primary care,Influenza,Spain,ES,2026-W37,2026-09-13,total,10.2,%,402,
 positivity,primary care,Influenza,Spain,ES,2026-W38,2026-09-20,total,8.1,%,583,47
 positivity,primary care,Influenza,Spain,ES,2026-W39,2026-09-27,total,3.9,%,665,26
 positivity,primary care,Influenza,Spain,ES,2026-W40,2026-10-04,total,3.5,%,855,30
-positivity,primary care,Influenza,Spain,ES,2026-W41,2026-10-11,total,3.6,%,851,31
-positivity,primary care,Influenza,Spain,ES,2026-W42,2026-10-18,total,4.1,%,654,27
+positivity,primary care,Influenza,Spain,ES,2026-W41,2026-10-11,total,3.6,%,850,31
+positivity,primary care,Influenza,Spain,ES,2026-W42,2026-10-18,total,4.1,%,655,27
 positivity,primary care,Influenza,Spain,ES,2026-W43,2026-10-25,total,3.4,%,831,28
-positivity,primary care,Influenza,Spain,ES,2026-W44,2026-11-01,total,5.7,%,835,48
+positivity,primary care,Influenza,Spain,ES,2026-W44,2026-11-01,total,5.9,%,836,49
 positivity,primary care,Influenza,Spain,ES,2026-W45,2026-11-08,total,4.3,%,819,35
-positivity,primary care,Influenza,Spain,ES,2026-W46,2026-11-15,total,6.5,%,836,54
+positivity,primary care,Influenza,Spain,ES,2026-W46,2026-11-15,total,6.5,%,837,54
 positivity,primary care,Influenza,Spain,ES,2026-W47,2026-11-22,total,8.5,%,821,70
-positivity,primary care,Influenza,Spain,ES,2026-W48,2026-11-29,total,8.1,%,768,62
-positivity,primary care,Influenza,Spain,ES,2026-W49,2026-12-06,total,14.2,%,859,122
-positivity,primary care,Influenza,Spain,ES,2026-W50,2026-12-13,total,12.5,%,503,63
+positivity,primary care,Influenza,Spain,ES,2026-W48,2026-11-29,total,8.7,%,782,68
+positivity,primary care,Influenza,Spain,ES,2026-W49,2026-12-06,total,14.4,%,887,128
+positivity,primary care,Influenza,Spain,ES,2026-W50,2026-12-13,total,16.7,%,603,101
 positivity,primary care,Influenza,Spain,ES,2026-W51,2026-12-20,total,26.3,%,920,242
 positivity,primary care,Influenza,Sweden,SE,2014-W40,2014-10-05,total,0.0,%,17,0
 positivity,primary care,Influenza,Sweden,SE,2014-W41,2014-10-12,total,0.0,%,21,0
@@ -21592,7 +21592,7 @@ positivity,primary care,RSV,Denmark,DK,2026-W46,2026-11-15,total,1.3,%,149,2
 positivity,primary care,RSV,Denmark,DK,2026-W47,2026-11-22,total,0.6,%,167,1
 positivity,primary care,RSV,Denmark,DK,2026-W48,2026-11-29,total,1.9,%,158,3
 positivity,primary care,RSV,Denmark,DK,2026-W49,2026-12-06,total,1.1,%,182,2
-positivity,primary care,RSV,Denmark,DK,2026-W50,2026-12-13,total,1.1,%,177,2
+positivity,primary care,RSV,Denmark,DK,2026-W50,2026-12-13,total,0.8,%,245,2
 positivity,primary care,RSV,Denmark,DK,2026-W51,2026-12-20,total,2.1,%,190,4
 positivity,primary care,RSV,EU/EEA,EU,2016-W40,2016-10-09,total,1.0,%,99,1
 positivity,primary care,RSV,EU/EEA,EU,2016-W41,2016-10-16,total,0.7,%,142,1
@@ -23255,9 +23255,9 @@ positivity,primary care,RSV,France,FR,2026-W43,2026-10-25,total,1.1,%,181,2
 positivity,primary care,RSV,France,FR,2026-W44,2026-11-01,total,1.3,%,149,2
 positivity,primary care,RSV,France,FR,2026-W45,2026-11-08,total,1.4,%,207,3
 positivity,primary care,RSV,France,FR,2026-W46,2026-11-15,total,0.9,%,213,2
-positivity,primary care,RSV,France,FR,2026-W47,2026-11-22,total,2.0,%,249,5
-positivity,primary care,RSV,France,FR,2026-W48,2026-11-29,total,5.7,%,281,16
-positivity,primary care,RSV,France,FR,2026-W49,2026-12-06,total,4.3,%,235,10
+positivity,primary care,RSV,France,FR,2026-W47,2026-11-22,total,2.0,%,250,5
+positivity,primary care,RSV,France,FR,2026-W48,2026-11-29,total,5.6,%,284,16
+positivity,primary care,RSV,France,FR,2026-W49,2026-12-06,total,5.1,%,275,14
 positivity,primary care,RSV,France,FR,2026-W50,2026-12-13,total,5.8,%,328,19
 positivity,primary care,RSV,France,FR,2026-W51,2026-12-20,total,9.6,%,228,22
 positivity,primary care,RSV,Germany,DE,2016-W40,2016-10-09,total,0.0,%,42,0
@@ -24012,7 +24012,7 @@ positivity,primary care,RSV,Greece,GR,2026-W45,2026-11-08,total,0.0,%,70,0
 positivity,primary care,RSV,Greece,GR,2026-W46,2026-11-15,total,0.0,%,114,0
 positivity,primary care,RSV,Greece,GR,2026-W47,2026-11-22,total,0.0,%,84,0
 positivity,primary care,RSV,Greece,GR,2026-W48,2026-11-29,total,0.0,%,98,0
-positivity,primary care,RSV,Greece,GR,2026-W49,2026-12-06,total,0.0,%,97,0
+positivity,primary care,RSV,Greece,GR,2026-W49,2026-12-06,total,0.0,%,107,0
 positivity,primary care,RSV,Greece,GR,2026-W50,2026-12-13,total,0.0,%,137,0
 positivity,primary care,RSV,Greece,GR,2026-W51,2026-12-20,total,0.5,%,185,1
 positivity,primary care,RSV,Hungary,HU,2021-W40,2021-10-10,total,42.9,%,7,3
@@ -24661,9 +24661,9 @@ positivity,primary care,RSV,Ireland,IE,2026-W44,2026-11-01,total,2.8,%,109,3
 positivity,primary care,RSV,Ireland,IE,2026-W45,2026-11-08,total,2.0,%,153,3
 positivity,primary care,RSV,Ireland,IE,2026-W46,2026-11-15,total,2.5,%,162,4
 positivity,primary care,RSV,Ireland,IE,2026-W47,2026-11-22,total,2.4,%,212,5
-positivity,primary care,RSV,Ireland,IE,2026-W48,2026-11-29,total,5.2,%,213,11
-positivity,primary care,RSV,Ireland,IE,2026-W49,2026-12-06,total,4.7,%,212,10
-positivity,primary care,RSV,Ireland,IE,2026-W50,2026-12-13,total,11.8,%,136,16
+positivity,primary care,RSV,Ireland,IE,2026-W48,2026-11-29,total,5.1,%,215,11
+positivity,primary care,RSV,Ireland,IE,2026-W49,2026-12-06,total,4.6,%,216,10
+positivity,primary care,RSV,Ireland,IE,2026-W50,2026-12-13,total,9.2,%,239,22
 positivity,primary care,RSV,Ireland,IE,2026-W51,2026-12-20,total,9.5,%,137,13
 positivity,primary care,RSV,Italy,IT,2024-W46,2024-11-17,total,0.5,%,189,1
 positivity,primary care,RSV,Italy,IT,2024-W47,2024-11-24,total,1.6,%,250,4
@@ -24718,7 +24718,7 @@ positivity,primary care,RSV,Italy,IT,2026-W45,2026-11-08,total,1.2,%,84,1
 positivity,primary care,RSV,Italy,IT,2026-W46,2026-11-15,total,1.6,%,128,2
 positivity,primary care,RSV,Italy,IT,2026-W47,2026-11-22,total,0.6,%,173,1
 positivity,primary care,RSV,Italy,IT,2026-W48,2026-11-29,total,0.5,%,214,1
-positivity,primary care,RSV,Italy,IT,2026-W49,2026-12-06,total,0.6,%,338,2
+positivity,primary care,RSV,Italy,IT,2026-W49,2026-12-06,total,0.6,%,342,2
 positivity,primary care,RSV,Italy,IT,2026-W51,2026-12-20,total,0.9,%,232,2
 positivity,primary care,RSV,Latvia,LV,2017-W05,2017-02-05,total,0.0,%,3,0
 positivity,primary care,RSV,Latvia,LV,2017-W07,2017-02-19,total,20.0,%,5,1
@@ -25714,8 +25714,8 @@ positivity,primary care,RSV,Netherlands,NL,2026-W45,2026-11-08,total,0.0,%,55,0
 positivity,primary care,RSV,Netherlands,NL,2026-W46,2026-11-15,total,2.1,%,47,1
 positivity,primary care,RSV,Netherlands,NL,2026-W47,2026-11-22,total,4.4,%,68,3
 positivity,primary care,RSV,Netherlands,NL,2026-W48,2026-11-29,total,4.6,%,65,3
-positivity,primary care,RSV,Netherlands,NL,2026-W49,2026-12-06,total,3.2,%,93,3
-positivity,primary care,RSV,Netherlands,NL,2026-W50,2026-12-13,total,8.2,%,85,7
+positivity,primary care,RSV,Netherlands,NL,2026-W49,2026-12-06,total,3.2,%,95,3
+positivity,primary care,RSV,Netherlands,NL,2026-W50,2026-12-13,total,7.6,%,105,8
 positivity,primary care,RSV,Netherlands,NL,2026-W51,2026-12-20,total,3.1,%,65,2
 positivity,primary care,RSV,Norway,NO,2022-W40,2022-10-09,total,0.0,%,31,0
 positivity,primary care,RSV,Norway,NO,2022-W41,2022-10-16,total,0.0,%,44,0
@@ -25935,7 +25935,7 @@ positivity,primary care,RSV,Norway,NO,2026-W46,2026-11-15,total,0.0,%,26,0
 positivity,primary care,RSV,Norway,NO,2026-W47,2026-11-22,total,0.0,%,26,0
 positivity,primary care,RSV,Norway,NO,2026-W48,2026-11-29,total,0.0,%,40,0
 positivity,primary care,RSV,Norway,NO,2026-W49,2026-12-06,total,0.0,%,49,0
-positivity,primary care,RSV,Norway,NO,2026-W50,2026-12-13,total,0.0,%,52,0
+positivity,primary care,RSV,Norway,NO,2026-W50,2026-12-13,total,0.0,%,54,0
 positivity,primary care,RSV,Norway,NO,2026-W51,2026-12-20,total,0.0,%,74,0
 positivity,primary care,RSV,Poland,PL,2016-W49,2016-12-11,total,0.0,%,2,0
 positivity,primary care,RSV,Poland,PL,2016-W51,2016-12-25,total,0.0,%,3,0
@@ -26473,9 +26473,9 @@ positivity,primary care,RSV,Portugal,PT,2026-W44,2026-11-01,total,0.0,%,17,0
 positivity,primary care,RSV,Portugal,PT,2026-W45,2026-11-08,total,0.0,%,15,0
 positivity,primary care,RSV,Portugal,PT,2026-W46,2026-11-15,total,5.3,%,19,1
 positivity,primary care,RSV,Portugal,PT,2026-W47,2026-11-22,total,0.0,%,19,0
-positivity,primary care,RSV,Portugal,PT,2026-W48,2026-11-29,total,0.0,%,14,0
-positivity,primary care,RSV,Portugal,PT,2026-W49,2026-12-06,total,33.3,%,9,3
-positivity,primary care,RSV,Portugal,PT,2026-W50,2026-12-13,total,12.5,%,0,0
+positivity,primary care,RSV,Portugal,PT,2026-W48,2026-11-29,total,0.0,%,15,0
+positivity,primary care,RSV,Portugal,PT,2026-W49,2026-12-06,total,42.9,%,14,6
+positivity,primary care,RSV,Portugal,PT,2026-W50,2026-12-13,total,12.5,%,16,2
 positivity,primary care,RSV,Portugal,PT,2026-W51,2026-12-20,total,20.0,%,5,1
 positivity,primary care,RSV,Romania,RO,2026-W40,2026-10-04,total,0.0,%,15,0
 positivity,primary care,RSV,Romania,RO,2026-W41,2026-10-11,total,0.0,%,11,0
@@ -26655,8 +26655,8 @@ positivity,primary care,RSV,Slovakia,SK,2026-W45,2026-11-08,total,0.0,%,17,0
 positivity,primary care,RSV,Slovakia,SK,2026-W46,2026-11-15,total,0.0,%,56,0
 positivity,primary care,RSV,Slovakia,SK,2026-W47,2026-11-22,total,0.0,%,59,0
 positivity,primary care,RSV,Slovakia,SK,2026-W48,2026-11-29,total,0.0,%,35,0
-positivity,primary care,RSV,Slovakia,SK,2026-W49,2026-12-06,total,0.0,%,34,0
-positivity,primary care,RSV,Slovakia,SK,2026-W50,2026-12-13,total,0.0,%,33,0
+positivity,primary care,RSV,Slovakia,SK,2026-W49,2026-12-06,total,0.0,%,36,0
+positivity,primary care,RSV,Slovakia,SK,2026-W50,2026-12-13,total,0.0,%,61,0
 positivity,primary care,RSV,Slovakia,SK,2026-W51,2026-12-20,total,2.3,%,44,1
 positivity,primary care,RSV,Slovenia,SI,2016-W40,2016-10-09,total,0.0,%,3,0
 positivity,primary care,RSV,Slovenia,SI,2016-W41,2016-10-16,total,0.0,%,6,0
@@ -27116,7 +27116,7 @@ positivity,primary care,RSV,Slovenia,SI,2026-W46,2026-11-15,total,0.0,%,58,0
 positivity,primary care,RSV,Slovenia,SI,2026-W47,2026-11-22,total,0.0,%,49,0
 positivity,primary care,RSV,Slovenia,SI,2026-W48,2026-11-29,total,0.0,%,58,0
 positivity,primary care,RSV,Slovenia,SI,2026-W49,2026-12-06,total,0.0,%,55,0
-positivity,primary care,RSV,Slovenia,SI,2026-W50,2026-12-13,total,0.0,%,59,0
+positivity,primary care,RSV,Slovenia,SI,2026-W50,2026-12-13,total,0.0,%,60,0
 positivity,primary care,RSV,Slovenia,SI,2026-W51,2026-12-20,total,0.0,%,56,0
 positivity,primary care,RSV,Spain,ES,2022-W40,2022-10-09,total,0.5,%,556,3
 positivity,primary care,RSV,Spain,ES,2022-W41,2022-10-16,total,3.4,%,566,19
@@ -27327,16 +27327,16 @@ positivity,primary care,RSV,Spain,ES,2026-W37,2026-09-13,total,0.0,%,398,0
 positivity,primary care,RSV,Spain,ES,2026-W38,2026-09-20,total,0.0,%,582,0
 positivity,primary care,RSV,Spain,ES,2026-W39,2026-09-27,total,0.2,%,664,1
 positivity,primary care,RSV,Spain,ES,2026-W40,2026-10-04,total,0.0,%,848,0
-positivity,primary care,RSV,Spain,ES,2026-W41,2026-10-11,total,0.5,%,836,4
-positivity,primary care,RSV,Spain,ES,2026-W42,2026-10-18,total,0.5,%,643,3
+positivity,primary care,RSV,Spain,ES,2026-W41,2026-10-11,total,0.4,%,835,3
+positivity,primary care,RSV,Spain,ES,2026-W42,2026-10-18,total,0.5,%,644,3
 positivity,primary care,RSV,Spain,ES,2026-W43,2026-10-25,total,0.6,%,817,5
-positivity,primary care,RSV,Spain,ES,2026-W44,2026-11-01,total,0.4,%,820,3
+positivity,primary care,RSV,Spain,ES,2026-W44,2026-11-01,total,0.4,%,821,3
 positivity,primary care,RSV,Spain,ES,2026-W45,2026-11-08,total,1.9,%,802,15
-positivity,primary care,RSV,Spain,ES,2026-W46,2026-11-15,total,1.2,%,811,10
+positivity,primary care,RSV,Spain,ES,2026-W46,2026-11-15,total,1.2,%,812,10
 positivity,primary care,RSV,Spain,ES,2026-W47,2026-11-22,total,2.1,%,776,16
-positivity,primary care,RSV,Spain,ES,2026-W48,2026-11-29,total,3.3,%,726,24
-positivity,primary care,RSV,Spain,ES,2026-W49,2026-12-06,total,5.0,%,818,41
-positivity,primary care,RSV,Spain,ES,2026-W50,2026-12-13,total,4.6,%,453,21
+positivity,primary care,RSV,Spain,ES,2026-W48,2026-11-29,total,3.4,%,761,26
+positivity,primary care,RSV,Spain,ES,2026-W49,2026-12-06,total,5.0,%,863,43
+positivity,primary care,RSV,Spain,ES,2026-W50,2026-12-13,total,5.7,%,594,34
 positivity,primary care,RSV,Spain,ES,2026-W51,2026-12-20,total,6.9,%,884,61
 positivity,primary care,RSV,Sweden,SE,2024-W40,2024-10-06,total,0.0,%,21,0
 positivity,primary care,RSV,Sweden,SE,2024-W41,2024-10-13,total,0.0,%,31,0
@@ -27670,7 +27670,7 @@ positivity,primary care,SARS-CoV-2,Belgium,BE,2026-W46,2026-11-15,total,0.0,%,1,
 positivity,primary care,SARS-CoV-2,Belgium,BE,2026-W47,2026-11-22,total,0.0,%,1,0
 positivity,primary care,SARS-CoV-2,Belgium,BE,2026-W48,2026-11-29,total,25.0,%,4,1
 positivity,primary care,SARS-CoV-2,Belgium,BE,2026-W49,2026-12-06,total,33.3,%,3,1
-positivity,primary care,SARS-CoV-2,Belgium,BE,2026-W50,2026-12-13,total,0.0,%,2,0
+positivity,primary care,SARS-CoV-2,Belgium,BE,2026-W50,2026-12-13,total,0.0,%,4,0
 positivity,primary care,SARS-CoV-2,Belgium,BE,2026-W51,2026-12-20,total,66.7,%,3,2
 positivity,primary care,SARS-CoV-2,Bulgaria,BG,2022-W04,2022-01-30,total,30.3,%,33,10
 positivity,primary care,SARS-CoV-2,Bulgaria,BG,2022-W05,2022-02-06,total,36.4,%,33,12
@@ -28298,7 +28298,7 @@ positivity,primary care,SARS-CoV-2,Denmark,DK,2026-W46,2026-11-15,total,6.7,%,14
 positivity,primary care,SARS-CoV-2,Denmark,DK,2026-W47,2026-11-22,total,5.4,%,167,9
 positivity,primary care,SARS-CoV-2,Denmark,DK,2026-W48,2026-11-29,total,3.8,%,158,6
 positivity,primary care,SARS-CoV-2,Denmark,DK,2026-W49,2026-12-06,total,7.7,%,182,14
-positivity,primary care,SARS-CoV-2,Denmark,DK,2026-W50,2026-12-13,total,9.0,%,177,16
+positivity,primary care,SARS-CoV-2,Denmark,DK,2026-W50,2026-12-13,total,9.4,%,245,23
 positivity,primary care,SARS-CoV-2,Denmark,DK,2026-W51,2026-12-20,total,10.0,%,190,19
 positivity,primary care,SARS-CoV-2,EU/EEA,EU,2020-W03,2020-01-19,total,0.0,%,10,0
 positivity,primary care,SARS-CoV-2,EU/EEA,EU,2020-W05,2020-02-02,total,0.0,%,1,0
@@ -29369,9 +29369,9 @@ positivity,primary care,SARS-CoV-2,France,FR,2026-W43,2026-10-25,total,17.1,%,18
 positivity,primary care,SARS-CoV-2,France,FR,2026-W44,2026-11-01,total,14.8,%,149,22
 positivity,primary care,SARS-CoV-2,France,FR,2026-W45,2026-11-08,total,19.3,%,207,40
 positivity,primary care,SARS-CoV-2,France,FR,2026-W46,2026-11-15,total,28.6,%,213,61
-positivity,primary care,SARS-CoV-2,France,FR,2026-W47,2026-11-22,total,22.9,%,249,57
-positivity,primary care,SARS-CoV-2,France,FR,2026-W48,2026-11-29,total,17.8,%,281,50
-positivity,primary care,SARS-CoV-2,France,FR,2026-W49,2026-12-06,total,22.1,%,235,52
+positivity,primary care,SARS-CoV-2,France,FR,2026-W47,2026-11-22,total,22.8,%,250,57
+positivity,primary care,SARS-CoV-2,France,FR,2026-W48,2026-11-29,total,18.0,%,284,51
+positivity,primary care,SARS-CoV-2,France,FR,2026-W49,2026-12-06,total,22.2,%,275,61
 positivity,primary care,SARS-CoV-2,France,FR,2026-W50,2026-12-13,total,19.5,%,328,64
 positivity,primary care,SARS-CoV-2,France,FR,2026-W51,2026-12-20,total,14.5,%,228,33
 positivity,primary care,SARS-CoV-2,Germany,DE,2020-W40,2020-10-04,total,1.9,%,54,1
@@ -29962,9 +29962,9 @@ positivity,primary care,SARS-CoV-2,Greece,GR,2026-W43,2026-10-25,total,7.9,%,89,
 positivity,primary care,SARS-CoV-2,Greece,GR,2026-W44,2026-11-01,total,20.6,%,68,14
 positivity,primary care,SARS-CoV-2,Greece,GR,2026-W45,2026-11-08,total,14.3,%,70,10
 positivity,primary care,SARS-CoV-2,Greece,GR,2026-W46,2026-11-15,total,28.1,%,114,32
-positivity,primary care,SARS-CoV-2,Greece,GR,2026-W47,2026-11-22,total,8.3,%,84,7
-positivity,primary care,SARS-CoV-2,Greece,GR,2026-W48,2026-11-29,total,14.3,%,98,14
-positivity,primary care,SARS-CoV-2,Greece,GR,2026-W49,2026-12-06,total,14.4,%,97,14
+positivity,primary care,SARS-CoV-2,Greece,GR,2026-W47,2026-11-22,total,6.0,%,84,5
+positivity,primary care,SARS-CoV-2,Greece,GR,2026-W48,2026-11-29,total,20.4,%,98,20
+positivity,primary care,SARS-CoV-2,Greece,GR,2026-W49,2026-12-06,total,16.8,%,107,18
 positivity,primary care,SARS-CoV-2,Greece,GR,2026-W50,2026-12-13,total,20.4,%,137,28
 positivity,primary care,SARS-CoV-2,Greece,GR,2026-W51,2026-12-20,total,18.4,%,185,34
 positivity,primary care,SARS-CoV-2,Hungary,HU,2021-W05,2021-02-07,total,5.9,%,17,1
@@ -30384,9 +30384,9 @@ positivity,primary care,SARS-CoV-2,Ireland,IE,2026-W44,2026-11-01,total,11.0,%,1
 positivity,primary care,SARS-CoV-2,Ireland,IE,2026-W45,2026-11-08,total,9.8,%,153,15
 positivity,primary care,SARS-CoV-2,Ireland,IE,2026-W46,2026-11-15,total,8.6,%,162,14
 positivity,primary care,SARS-CoV-2,Ireland,IE,2026-W47,2026-11-22,total,9.4,%,212,20
-positivity,primary care,SARS-CoV-2,Ireland,IE,2026-W48,2026-11-29,total,6.1,%,213,13
-positivity,primary care,SARS-CoV-2,Ireland,IE,2026-W49,2026-12-06,total,10.8,%,212,23
-positivity,primary care,SARS-CoV-2,Ireland,IE,2026-W50,2026-12-13,total,6.6,%,136,9
+positivity,primary care,SARS-CoV-2,Ireland,IE,2026-W48,2026-11-29,total,6.0,%,215,13
+positivity,primary care,SARS-CoV-2,Ireland,IE,2026-W49,2026-12-06,total,10.6,%,216,23
+positivity,primary care,SARS-CoV-2,Ireland,IE,2026-W50,2026-12-13,total,7.9,%,239,19
 positivity,primary care,SARS-CoV-2,Ireland,IE,2026-W51,2026-12-20,total,5.8,%,137,8
 positivity,primary care,SARS-CoV-2,Italy,IT,2020-W46,2020-11-15,total,37.5,%,16,6
 positivity,primary care,SARS-CoV-2,Italy,IT,2020-W47,2020-11-22,total,36.4,%,22,8
@@ -30535,8 +30535,8 @@ positivity,primary care,SARS-CoV-2,Italy,IT,2026-W45,2026-11-08,total,6.0,%,84,5
 positivity,primary care,SARS-CoV-2,Italy,IT,2026-W46,2026-11-15,total,9.4,%,128,12
 positivity,primary care,SARS-CoV-2,Italy,IT,2026-W47,2026-11-22,total,11.0,%,173,19
 positivity,primary care,SARS-CoV-2,Italy,IT,2026-W48,2026-11-29,total,16.8,%,214,36
-positivity,primary care,SARS-CoV-2,Italy,IT,2026-W49,2026-12-06,total,13.0,%,338,44
-positivity,primary care,SARS-CoV-2,Italy,IT,2026-W50,2026-12-13,total,14.9,%,121,18
+positivity,primary care,SARS-CoV-2,Italy,IT,2026-W49,2026-12-06,total,14.0,%,342,48
+positivity,primary care,SARS-CoV-2,Italy,IT,2026-W50,2026-12-13,total,11.8,%,288,34
 positivity,primary care,SARS-CoV-2,Italy,IT,2026-W51,2026-12-20,total,18.1,%,232,42
 positivity,primary care,SARS-CoV-2,Latvia,LV,2023-W08,2023-02-26,total,0.0,%,6,0
 positivity,primary care,SARS-CoV-2,Latvia,LV,2023-W09,2023-03-05,total,0.0,%,2,0
@@ -31335,8 +31335,8 @@ positivity,primary care,SARS-CoV-2,Netherlands,NL,2026-W45,2026-11-08,total,10.9
 positivity,primary care,SARS-CoV-2,Netherlands,NL,2026-W46,2026-11-15,total,8.5,%,47,4
 positivity,primary care,SARS-CoV-2,Netherlands,NL,2026-W47,2026-11-22,total,11.8,%,68,8
 positivity,primary care,SARS-CoV-2,Netherlands,NL,2026-W48,2026-11-29,total,13.8,%,65,9
-positivity,primary care,SARS-CoV-2,Netherlands,NL,2026-W49,2026-12-06,total,20.4,%,93,19
-positivity,primary care,SARS-CoV-2,Netherlands,NL,2026-W50,2026-12-13,total,20.0,%,85,17
+positivity,primary care,SARS-CoV-2,Netherlands,NL,2026-W49,2026-12-06,total,21.1,%,95,20
+positivity,primary care,SARS-CoV-2,Netherlands,NL,2026-W50,2026-12-13,total,23.8,%,105,25
 positivity,primary care,SARS-CoV-2,Netherlands,NL,2026-W51,2026-12-20,total,12.3,%,65,8
 positivity,primary care,SARS-CoV-2,Norway,NO,2020-W45,2020-11-08,total,33.3,%,3,1
 positivity,primary care,SARS-CoV-2,Norway,NO,2020-W46,2020-11-15,total,0.0,%,7,0
@@ -32026,9 +32026,9 @@ positivity,primary care,SARS-CoV-2,Portugal,PT,2026-W44,2026-11-01,total,11.8,%,
 positivity,primary care,SARS-CoV-2,Portugal,PT,2026-W45,2026-11-08,total,26.7,%,15,4
 positivity,primary care,SARS-CoV-2,Portugal,PT,2026-W46,2026-11-15,total,15.8,%,19,3
 positivity,primary care,SARS-CoV-2,Portugal,PT,2026-W47,2026-11-22,total,0.0,%,19,0
-positivity,primary care,SARS-CoV-2,Portugal,PT,2026-W48,2026-11-29,total,0.0,%,14,0
-positivity,primary care,SARS-CoV-2,Portugal,PT,2026-W49,2026-12-06,total,0.0,%,9,0
-positivity,primary care,SARS-CoV-2,Portugal,PT,2026-W50,2026-12-13,total,18.8,%,0,0
+positivity,primary care,SARS-CoV-2,Portugal,PT,2026-W48,2026-11-29,total,0.0,%,15,0
+positivity,primary care,SARS-CoV-2,Portugal,PT,2026-W49,2026-12-06,total,7.1,%,14,1
+positivity,primary care,SARS-CoV-2,Portugal,PT,2026-W50,2026-12-13,total,18.8,%,16,3
 positivity,primary care,SARS-CoV-2,Portugal,PT,2026-W51,2026-12-20,total,0.0,%,5,0
 positivity,primary care,SARS-CoV-2,Slovakia,SK,2021-W45,2021-11-14,total,10.4,%,48,5
 positivity,primary care,SARS-CoV-2,Slovakia,SK,2021-W46,2021-11-21,total,2.4,%,41,1
@@ -32245,8 +32245,8 @@ positivity,primary care,SARS-CoV-2,Slovakia,SK,2026-W45,2026-11-08,total,6.7,%,1
 positivity,primary care,SARS-CoV-2,Slovakia,SK,2026-W46,2026-11-15,total,2.6,%,38,1
 positivity,primary care,SARS-CoV-2,Slovakia,SK,2026-W47,2026-11-22,total,13.9,%,36,5
 positivity,primary care,SARS-CoV-2,Slovakia,SK,2026-W48,2026-11-29,total,42.9,%,28,12
-positivity,primary care,SARS-CoV-2,Slovakia,SK,2026-W49,2026-12-06,total,82.6,%,23,19
-positivity,primary care,SARS-CoV-2,Slovakia,SK,2026-W50,2026-12-13,total,47.6,%,21,10
+positivity,primary care,SARS-CoV-2,Slovakia,SK,2026-W49,2026-12-06,total,79.2,%,24,19
+positivity,primary care,SARS-CoV-2,Slovakia,SK,2026-W50,2026-12-13,total,28.2,%,39,11
 positivity,primary care,SARS-CoV-2,Slovakia,SK,2026-W51,2026-12-20,total,57.1,%,35,20
 positivity,primary care,SARS-CoV-2,Slovenia,SI,2020-W50,2020-12-13,total,33.3,%,3,1
 positivity,primary care,SARS-CoV-2,Slovenia,SI,2020-W51,2020-12-20,total,40.0,%,5,2
@@ -32559,7 +32559,7 @@ positivity,primary care,SARS-CoV-2,Slovenia,SI,2026-W46,2026-11-15,total,10.3,%,
 positivity,primary care,SARS-CoV-2,Slovenia,SI,2026-W47,2026-11-22,total,16.3,%,49,8
 positivity,primary care,SARS-CoV-2,Slovenia,SI,2026-W48,2026-11-29,total,17.2,%,58,10
 positivity,primary care,SARS-CoV-2,Slovenia,SI,2026-W49,2026-12-06,total,10.9,%,55,6
-positivity,primary care,SARS-CoV-2,Slovenia,SI,2026-W50,2026-12-13,total,20.3,%,59,12
+positivity,primary care,SARS-CoV-2,Slovenia,SI,2026-W50,2026-12-13,total,20.0,%,60,12
 positivity,primary care,SARS-CoV-2,Slovenia,SI,2026-W51,2026-12-20,total,23.2,%,56,13
 positivity,primary care,SARS-CoV-2,Spain,ES,2022-W40,2022-10-09,total,10.8,%,586,63
 positivity,primary care,SARS-CoV-2,Spain,ES,2022-W41,2022-10-16,total,13.4,%,613,82
@@ -32770,16 +32770,16 @@ positivity,primary care,SARS-CoV-2,Spain,ES,2026-W37,2026-09-13,total,19.0,%,401
 positivity,primary care,SARS-CoV-2,Spain,ES,2026-W38,2026-09-20,total,26.2,%,584,153
 positivity,primary care,SARS-CoV-2,Spain,ES,2026-W39,2026-09-27,total,25.9,%,664,172
 positivity,primary care,SARS-CoV-2,Spain,ES,2026-W40,2026-10-04,total,23.1,%,854,197
-positivity,primary care,SARS-CoV-2,Spain,ES,2026-W41,2026-10-11,total,19.0,%,851,162
-positivity,primary care,SARS-CoV-2,Spain,ES,2026-W42,2026-10-18,total,17.4,%,654,114
+positivity,primary care,SARS-CoV-2,Spain,ES,2026-W41,2026-10-11,total,19.1,%,850,162
+positivity,primary care,SARS-CoV-2,Spain,ES,2026-W42,2026-10-18,total,17.4,%,655,114
 positivity,primary care,SARS-CoV-2,Spain,ES,2026-W43,2026-10-25,total,11.2,%,831,93
-positivity,primary care,SARS-CoV-2,Spain,ES,2026-W44,2026-11-01,total,11.7,%,835,98
+positivity,primary care,SARS-CoV-2,Spain,ES,2026-W44,2026-11-01,total,11.7,%,836,98
 positivity,primary care,SARS-CoV-2,Spain,ES,2026-W45,2026-11-08,total,8.6,%,818,70
-positivity,primary care,SARS-CoV-2,Spain,ES,2026-W46,2026-11-15,total,7.8,%,836,65
+positivity,primary care,SARS-CoV-2,Spain,ES,2026-W46,2026-11-15,total,7.9,%,837,66
 positivity,primary care,SARS-CoV-2,Spain,ES,2026-W47,2026-11-22,total,6.5,%,820,53
-positivity,primary care,SARS-CoV-2,Spain,ES,2026-W48,2026-11-29,total,5.5,%,768,42
-positivity,primary care,SARS-CoV-2,Spain,ES,2026-W49,2026-12-06,total,4.3,%,859,37
-positivity,primary care,SARS-CoV-2,Spain,ES,2026-W50,2026-12-13,total,4.4,%,503,22
+positivity,primary care,SARS-CoV-2,Spain,ES,2026-W48,2026-11-29,total,5.8,%,782,45
+positivity,primary care,SARS-CoV-2,Spain,ES,2026-W49,2026-12-06,total,4.4,%,887,39
+positivity,primary care,SARS-CoV-2,Spain,ES,2026-W50,2026-12-13,total,5.3,%,603,32
 positivity,primary care,SARS-CoV-2,Spain,ES,2026-W51,2026-12-20,total,3.6,%,920,33
 positivity,primary care,SARS-CoV-2,Sweden,SE,2020-W10,2020-03-08,total,1.4,%,70,1
 positivity,primary care,SARS-CoV-2,Sweden,SE,2020-W11,2020-03-15,total,2.3,%,216,5
